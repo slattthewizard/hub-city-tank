@@ -546,7 +546,8 @@
   },
   {
     "draft": "drafts/oil-tank-warranty-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-03T16:57:22.646430Z"
   },
   {
     "draft": "drafts/fibreglass-oil-tank-leak-2026-11-23.md",
