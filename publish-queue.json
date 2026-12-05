@@ -556,7 +556,8 @@
   },
   {
     "draft": "drafts/ultrasonic-oil-tank-testing-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-05T22:04:45.877489Z"
   },
   {
     "draft": "drafts/oil-tank-removal-before-demolition-2026-11-23.md",
