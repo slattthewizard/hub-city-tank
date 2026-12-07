@@ -112,7 +112,7 @@ Next comes the new tank, installed to code on a proper base, with new fittings, 
 
 Finally, if oil got into concrete or soil, we'll tell you straight what needs professional remediation and help you coordinate with your insurer and the province. No scare tactics, just a clear written scope so you know what's necessary and what isn't.
 
-Every estimate is free, written, and honoured. We're licensed and insured, and we work across Westmorland, Albert, and Kent counties, from Sackville to Salisbury to Shediac and everywhere between.
+Every estimate is free, written, and honoured. We work across Westmorland, Albert, and Kent counties, from Sackville to Salisbury to Shediac and everywhere between.
 
 **Ready for a straight answer about your tank? [Request your free written estimate](/#contact) or call [(506) 806-0900](tel:+15068060900). If it's leaking right now, say so, and we'll treat it as the emergency it is.**
 

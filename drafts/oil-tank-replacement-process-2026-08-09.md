@@ -124,7 +124,7 @@ Now the other side of it. Do not drain the tank yourself, and don't loosen a sin
 
 Same goes for moving a partly full tank, cutting up an old one, or reusing the old oil line to save a few dollars. The tools are cheap. The mistakes aren't. This is one of those jobs where paying a licensed and insured crew is genuinely the frugal choice.
 
-When you're ready, call [(506) 806-0900](tel:+15068060900). Free written estimates, licensed and insured, and a 24/7 emergency line if your tank is leaking right now. We cover Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville.
+When you're ready, call [(506) 806-0900](tel:+15068060900). Free written estimates and a 24/7 emergency line if your tank is leaking right now. We cover Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville.
 
 ## Frequently Asked Questions
 

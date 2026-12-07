@@ -93,7 +93,7 @@ The cheapest quote in your inbox isn't always the cheapest job on your final inv
 
 **Beware the too-good number.** A $200 removal quote usually means the sludge, the fuel, or the disposal fee is missing from it, or the tank is headed somewhere it shouldn't go. In a province where improper disposal can land back on the homeowner, that's no bargain at all.
 
-We keep it simple: one written estimate, licensed and insured crews, and the price we quote is the price you pay. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact), and we'll give you a real number for your tank, usually within a day or two.
+We keep it simple: one written estimate, and the price we quote is the price you pay. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact), and we'll give you a real number for your tank, usually within a day or two.
 
 ## Frequently Asked Questions
 

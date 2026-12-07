@@ -25,7 +25,7 @@ The real differences boil down to three things:
 
 So when people ask about furnace oil vs diesel, they're mostly asking about colour, tax, and a few small specs, not two completely different fuels.
 
-The fuel is only half the story, though. The tank holding it matters just as much. If yours is old, rusty, or making your insurance company nervous, call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate. We're licensed, insured, and local to Greater Moncton.
+The fuel is only half the story, though. The tank holding it matters just as much. If yours is old, rusty, or making your insurance company nervous, call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate.
 
 ## What Is Furnace Oil, Exactly?
 
@@ -97,7 +97,7 @@ Kevin Melanson in Salisbury learned that the expensive way. He topped up his 24-
 
 Two things feed that bottom layer. The first is [sludge buildup](/blog/oil-tank-sludge/), which every steel tank grows with age. The second is [water in the tank](/blog/water-in-oil-tank/), mostly from condensation, which sits under the oil and quietly rusts the steel where you can't see it. Fuel type matters far less than tank condition. A clean, sound tank shrugs off a weekend of diesel. A corroded 25-year-old tank can be pushed over the edge by any disturbance.
 
-If your tank is past its 20th birthday, showing rust at the seams, or your insurance company has started asking pointed questions about its age, it's time to deal with it on your schedule instead of during a February emergency. Our [oil tank replacement](/oil-tank-replacement-moncton/) crew handles the whole job, including hauling away the old tank. Request a free written estimate through our [contact form](/#contact) and we'll give you a firm number, in writing, before any work starts.
+If your tank is past its 20th birthday, showing rust at the seams, or your insurance company has started asking pointed questions about its age, it's time to deal with it on your schedule instead of during a February emergency. Our [oil tank replacement](/oil-tank-replacement-moncton/) service covers the whole job, including hauling away the old tank. Request a free written estimate through our [contact form](/#contact) and we'll give you a firm number, in writing, before any work starts.
 
 ## Which Fuel Should You Actually Buy?
 

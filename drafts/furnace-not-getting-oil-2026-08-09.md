@@ -94,7 +94,7 @@ A few signs the tank is the real problem:
 - Your oil company or insurer has flagged the tank or asked for its age
 - The furnace acts up after every delivery or every cold snap
 
-If several of those sound familiar, it's worth having someone look at the whole system instead of chasing parts. We're licensed and insured, we do this every day across Moncton, Dieppe, Riverview, and out to Shediac and Sackville, and our [oil tank replacement service](/oil-tank-replacement-moncton/) includes hauling away the old tank and setting up the new one to current code.
+If several of those sound familiar, it's worth having someone look at the whole system instead of chasing parts. We do this every day across Moncton, Dieppe, Riverview, and out to Shediac and Sackville, and our [oil tank replacement service](/oil-tank-replacement-moncton/) includes hauling away the old tank and setting up the new one to current code.
 
 One more thing, because it matters. If you ever find a wet stain, a drip, or a strong oil smell at the tank while you're tracing a no-heat problem, stop troubleshooting. That's not a furnace issue anymore, it's a leak. Close the shut-off valve if you can do it safely, keep ignition sources away, and call our [24/7 emergency oil tank line](/emergency-oil-tank-service-moncton/) at (506) 806-0900. Spills in New Brunswick must be reported to the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html), and acting fast is the difference between a cleanup measured in hundreds of dollars and one measured in tens of thousands.
 

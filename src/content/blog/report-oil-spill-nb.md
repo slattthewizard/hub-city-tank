@@ -37,7 +37,7 @@ Think of the report as your paper trail. It proves you acted responsibly the day
 
 For any spill in New Brunswick, the reporting number is 1-800-565-1633. It's answered 24 hours a day by the [Canadian Coast Guard](https://www.ccg-gcc.gc.ca/) regional operations centre, which takes spill reports for the Maritimes and notifies the New Brunswick [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html). One call covers your provincial reporting duty.
 
-And if oil is on the floor right now, deal with the tank at the same time you make that call. Our crew handles leaking tanks across Greater Moncton around the clock. Call [(506) 806-0900](tel:+15068060900) and we'll talk you through the first steps, then get a truck moving. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) page explains how those calls work.
+And if oil is on the floor right now, deal with the tank at the same time you make that call. We take leaking-tank calls across Greater Moncton around the clock. Call [(506) 806-0900](tel:+15068060900) and we'll talk you through the first steps, then get a truck moving. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) page explains how those calls work.
 
 When you dial the spill line, have a few basics ready:
 

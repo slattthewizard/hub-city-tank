@@ -124,7 +124,7 @@ Choose removal when the tank is accessible, when a sale or refinance is anywhere
 
 Choose neither, and the tank will eventually make the choice for you, on its schedule and at its price.
 
-Hub City Tank Co does both closures and removals across Moncton, Dieppe, Riverview, and all of Westmorland, Albert, and Kent counties. We're licensed and insured, our estimates are free and in writing, and we'll recommend the cheaper option when it's genuinely the right one. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact) and get a real answer about the tank under your yard.
+Hub City Tank Co does both closures and removals across Moncton, Dieppe, Riverview, and all of Westmorland, Albert, and Kent counties. Our estimates are free and in writing, and we'll recommend the cheaper option when it's genuinely the right one. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact) and get a real answer about the tank under your yard.
 
 ## Frequently Asked Questions
 

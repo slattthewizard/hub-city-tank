@@ -96,7 +96,7 @@ Second, demand the paperwork. Ask the sellers for the tank's installation receip
 
 Third, get your insurance answer in writing before you waive conditions. A quick email from your broker confirming they'll cover the home with the existing tank, or stating what they require, is your safety net.
 
-Fourth, if the tank fails any of these checks, negotiate rather than walk. Ask for a price reduction, a closing credit, or a replacement completed before possession. Sellers know every other buyer will hit the same wall, so a reasonable ask usually lands. And if you end up dealing with a buried tank, our [buried oil tank removal crew in Moncton](/buried-oil-tank-removal-moncton/) handles the dig, the disposal, and the paperwork insurers want to see.
+Fourth, if the tank fails any of these checks, negotiate rather than walk. Ask for a price reduction, a closing credit, or a replacement completed before possession. Sellers know every other buyer will hit the same wall, so a reasonable ask usually lands. And if you end up dealing with a buried tank, our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) covers the dig, the disposal, and the paperwork insurers want to see.
 
 Buying in the Moncton area and not sure what you're looking at? [Send us a photo of the tank and its data plate](/#contact), or call [(506) 806-0900](tel:+15068060900). We'll tell you the age, the condition, and what it should cost to fix, in writing, for free. It's the cheapest insurance you'll buy all year.
 

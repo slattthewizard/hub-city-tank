@@ -111,7 +111,7 @@ Every cleanup story in this article started with a tank that was past its best-b
 
 While you're doing that walk-around, know what you're looking for. A damp or oily patch on the ground under the tank, rust blisters along the bottom seam, a leg that's started to lean, an oily smell near the fill pipe, or a gauge reading that drops faster than your furnace can explain are all early warnings. Any one of them is worth a phone call the same week, not next season. Catching a weep before it becomes a leak is the difference between Marcel's bill and Donna's.
 
-That's exactly the work we do at Hub City Tank Co. We handle [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) and across Westmorland, Albert, and Kent counties, we're licensed and insured, and every estimate is free and in writing. [Request your free estimate here](/#contact) and know your number before winter does its worst.
+That's exactly the work we do at Hub City Tank Co. We handle [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) and across Westmorland, Albert, and Kent counties, and every estimate is free and in writing. [Request your free estimate here](/#contact) and know your number before winter does its worst.
 
 ## Frequently Asked Questions
 

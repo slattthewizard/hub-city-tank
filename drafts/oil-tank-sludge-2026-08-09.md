@@ -97,7 +97,7 @@ Whichever fix you land on, the same habits keep the new fuel clean.
 
 A clean tank also feeds an efficient burner. The U.S. Department of Energy points to regular maintenance as one of the biggest factors in [home heating system efficiency](https://www.energy.gov/energysaver/home-heating-systems), and for oil heat, maintenance starts with fuel quality.
 
-If sludge is costing you filters, service calls, or sleep, we can end it. Call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate. We're licensed, insured, and local, serving Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville, and the rest of Southeast New Brunswick.
+If sludge is costing you filters, service calls, or sleep, we can end it. Call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate. We serve Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville, and the rest of Southeast New Brunswick.
 
 ## Frequently Asked Questions
 

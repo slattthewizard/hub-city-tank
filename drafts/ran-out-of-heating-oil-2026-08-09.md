@@ -90,7 +90,7 @@ Third, take repeated run-outs seriously, because sometimes the tank is the probl
 
 If that story sounds familiar, it's worth getting eyes on your tank. We do free written estimates across Moncton, Dieppe, Riverview, and the surrounding counties, and our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) can usually swap a tank within days, not weeks. [Request your free estimate here](/#contact) and we'll tell you straight whether your tank has years left or is due.
 
-A dry tank on a cold night feels like a crisis, but it's one with a clear fix: confirm it's empty, get fuel in, restart once, and deal with the filter. Then spend twenty minutes making sure it never happens again. And if your run-out came with an oil smell, a wet spot, or a tank you don't trust anymore, don't wait on it. Call us any time at [(506) 806-0900](tel:+15068060900). We're local, we're licensed and insured, and we answer the phone in the middle of the night for a reason.
+A dry tank on a cold night feels like a crisis, but it's one with a clear fix: confirm it's empty, get fuel in, restart once, and deal with the filter. Then spend twenty minutes making sure it never happens again. And if your run-out came with an oil smell, a wet spot, or a tank you don't trust anymore, don't wait on it. Call us any time at [(506) 806-0900](tel:+15068060900). We answer the phone in the middle of the night for a reason.
 
 ## Frequently Asked Questions
 

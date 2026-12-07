@@ -108,7 +108,7 @@ Don't sand rust, don't tighten fittings on a full tank, and don't test your luck
 
 **Keep every receipt.** Installation paperwork from a licensed installer, inspection notes, and delivery records are exactly the proof an adjuster asks for when a claim lands on their desk. A shoebox of paper has saved more than one claim.
 
-A proactive replacement is a half day job for our crew, and most swaps in the Moncton area land between $3,500 and $6,400 installed, old tank hauled away. You can see exactly how the day goes on our [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) page. Ready for a number for your own home? [Request a free written estimate](/#contact) and we'll get you a firm price, not a guess.
+A proactive replacement is usually a half day job, and most swaps in the Moncton area land between $3,500 and $6,400 installed, old tank hauled away. You can see exactly how the day goes on our [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) page. Ready for a number for your own home? [Request a free written estimate](/#contact) and we'll get you a firm price, not a guess.
 
 ## Frequently Asked Questions
 

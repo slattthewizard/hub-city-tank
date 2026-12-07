@@ -108,7 +108,7 @@ Upgrading to a fibreglass or composite double-wall tank usually lands between $3
 
 Compare either number to the downside. A leak that reaches soil starts around $5,000 to $10,000 to clean up, and coastal properties with high water tables can climb far past that. Marcel's neighbour would tell you the $3,000 tank was the bargain of the decade.
 
-Every job starts with a free written estimate, and we're licensed and insured. If your tank is coastal and double digits in age, let's look at it before winter. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact). If you've got oil on the ground right now, use our 24/7 emergency line instead and we'll walk you through the first steps on the phone.
+Every job starts with a free written estimate. If your tank is coastal and double digits in age, let's look at it before winter. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact). If you've got oil on the ground right now, use our 24/7 emergency line instead and we'll walk you through the first steps on the phone.
 
 ## Frequently Asked Questions
 

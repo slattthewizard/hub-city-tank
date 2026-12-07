@@ -35,7 +35,7 @@ Since no insurer can look inside every tank in New Brunswick, they use age as a 
 
 So the age limit isn't personal. It's math. If you want the full picture on tank lifespans, our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) breaks it down by tank type and location.
 
-If you've already got a deadline from your insurer and the clock is ticking, [call us at (506) 806-0900](tel:+15068060900). We give free written estimates, we're licensed and insured, and we can usually get a replacement done well inside a 30 day window.
+If you've already got a deadline from your insurer and the clock is ticking, [call us at (506) 806-0900](tel:+15068060900). We give free written estimates, and we can usually get a replacement done well inside a 30 day window.
 
 ## Oil Tank Age Insurance Limits: What NB Companies Actually Use
 

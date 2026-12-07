@@ -114,7 +114,7 @@ And one more that people wait too long on: an insurance letter about your tank's
 
 An inspection with us is straightforward. We check the tank, line, filter, fittings, and venting, find the source of the smell, and give you a free written estimate for whatever it needs, whether that's a $200 fix or a full [oil tank replacement in Moncton](/oil-tank-replacement-moncton/). No pressure, no scare tactics, just photos and numbers you can make a decision with.
 
-We're licensed and insured, we work across Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville, and we answer the phone at [(506) 806-0900](tel:+15068060900) around the clock for leak emergencies. Or [request your free estimate online](/#contact) and we'll get back to you fast.
+We work across Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville, and we answer the phone at [(506) 806-0900](tel:+15068060900) around the clock for leak emergencies. Or [request your free estimate online](/#contact) and we'll get back to you fast.
 
 Your basement shouldn't smell like a fuel depot. Find the source, fix it small, and you'll never have to find out what the right side of that cost table feels like.
 

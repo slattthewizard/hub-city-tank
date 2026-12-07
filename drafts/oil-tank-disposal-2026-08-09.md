@@ -45,7 +45,7 @@ The whole chain exists for one reason: heating oil is a hydrocarbon, and hydroca
 
 This is the part people underestimate. The steel is easy. The liquid is the problem.
 
-Take Monique in Shediac. She bought a summer place near Parlee Beach with an old 700-litre tank sitting in the garage, supposedly empty. When our crew tipped it, 60 litres of sour, watery oil sloshed toward the outlet. Left alone, that tank would have eventually rusted through and drained onto the garage slab and into the sandy soil below. Her removal and disposal, including pumping and handling that liquid, came to $475. A spill cleanup on the same property could easily have run into five figures.
+Picture a summer place near Parlee Beach with an old 700-litre tank in the garage, supposedly empty. Tip a tank like that and there can still be 60 litres of sour, watery oil sloshing toward the outlet. Left alone, it eventually rusts through and drains onto the garage slab and into the sandy soil below, and a spill cleanup on a property like that can easily run into five figures.
 
 Here's what happens to each type of liquid.
 

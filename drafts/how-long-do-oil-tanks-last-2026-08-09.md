@@ -92,7 +92,7 @@ The math is simple enough. If your steel tank is past 15 years, you're not reall
 
 Timing matters too. Late spring through early fall is the easy season, when we can pick a dry day, run the tank down low, and swap it without your furnace missing a beat. Every January we get calls from homeowners whose tank picked the coldest week of the year to give up, and winter emergency work is harder on everyone, including your wallet.
 
-If your tank is getting up there, [request a free written estimate](/#contact). We're licensed and insured, the estimate costs you nothing, and you'll know exactly where you stand before the next insurance letter or cold snap shows up.
+If your tank is getting up there, [request a free written estimate](/#contact). The estimate costs you nothing, and you'll know exactly where you stand before the next insurance letter or cold snap shows up.
 
 ## Frequently Asked Questions
 

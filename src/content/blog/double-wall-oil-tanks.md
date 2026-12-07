@@ -2,7 +2,7 @@
 title: "Double Wall Oil Tanks: What They Are and Who Needs One"
 navTitle: "Double Wall Oil Tanks: What"
 metaTitle: "Double Wall Oil Tanks: What They Are and Who Needs One"
-metaDescription: "Wondering if you need a double wall oil tank? Here's what they are, what they cost in Greater Moncton, and who really needs one, from a local NB tank crew."
+metaDescription: "Wondering if you need a double wall oil tank? Here's what they are, what they cost in Greater Moncton, and who really needs one."
 primaryKeyword: "double wall oil tank"
 secondaryKeywords: "double wall vs single wall oil tank, double bottom oil tank, Roth double wall tank, double wall heating oil tank cost, secondary containment oil tank"
 publishedDate: "2026-08-14"
