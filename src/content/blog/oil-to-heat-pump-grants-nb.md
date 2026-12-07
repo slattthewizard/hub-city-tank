@@ -17,13 +17,13 @@ faq:
   - question: "How long does approval take, and is the money really upfront?"
     answer: "Plan on several weeks to a few months from application to approval, which is why applying in spring or summer beats scrambling in November. OHPA is unusual in that the payment is issued upfront once you're approved, before installation. NB Power rebates work the traditional way, paid out after the work is done and verified."
   - question: "What if my tank starts leaking while I'm waiting on grant approval?"
-    answer: "Stop everything and deal with the leak first, because a spill can cost more than ten conversions. Shut off the tank valve if it's safe to reach, keep ignition sources away, and call our 24/7 line at (506) 806-0900. Our emergency oil tank service covers leaking and failing tanks across Greater Moncton, and a controlled same-week removal is always cheaper than a cleanup."
+    answer: "Stop everything and deal with the leak first, because a spill can cost more than ten conversions. Shut off the tank valve if it's safe to reach, keep ignition sources away, and call (506) 806-0900. A controlled removal is always cheaper than a cleanup."
 ---
 Ottawa will pay you up to $10,000 to stop heating your home with oil. That's not a tax credit you'd see two springs from now. It's an upfront payment, sent before the installers even show up, and thousands of oil-heated homes across Greater Moncton qualify without their owners knowing it.
 
 If you've been hunting for an oil to heat pump grant New Brunswick homeowners can actually use, this guide covers the whole picture. The big federal program, the NB Power rebates that stack on top, the interest-free loan that fills the gap, and the one cost nobody budgets for: dealing with the old oil tank once the heat pump is humming.
 
-We're Hub City Tank Co. We replace and remove oil tanks around Moncton for a living, so we see both sides of this decision every single week. Here's the straight goods.
+Here's the straight goods.
 
 ## Why All This Grant Money Exists
 
@@ -31,7 +31,7 @@ Heating oil is one of the most expensive ways to keep a house warm in New Brunsw
 
 Governments want people off oil for climate reasons. Homeowners want off oil for wallet reasons. Insurance companies are pushing from a third direction, sending those letters demanding proof your tank is under 15 or 20 years old. Put all three together and you get the richest pile of conversion money this province has ever seen.
 
-One honest note before we get into the programs. Grant paperwork takes weeks, sometimes months, and rusty tanks don't wait politely. If your tank is leaning, weeping at a seam, or pushing 25 years old, get it looked at now, grants or no grants. [Call us at (506) 806-0900](tel:+15068060900) and we'll give you a free written estimate, no pressure attached.
+One honest note before we get into the programs. Grant paperwork takes weeks, sometimes months, and rusty tanks don't wait politely. If your tank is leaning, weeping at a seam, or pushing 25 years old, get it looked at now, grants or no grants. [Call (506) 806-0900](tel:+15068060900) for a free written estimate.
 
 ## The Oil to Heat Pump Affordability Grant: The Big Federal One
 
@@ -45,7 +45,7 @@ Here's what makes OHPA different from every rebate you've heard of before:
 
 To qualify, the home has to be your primary residence, you have to own it, and oil has to be your main heat source. You'll need proof, usually oil delivery receipts from the past 12 months, so start a folder now. The heat pump itself must be an eligible cold-climate model installed by a contractor, not a weekend DIY special.
 
-Denise in Riverview is a good example of how this plays out. Her insurance company flagged her 1998 tank last fall, and rather than replace it she priced out a switch. A ducted cold-climate heat pump for her bungalow came in at $16,900. OHPA approved her for the full $10,000 upfront, an interest-free federal loan covered the balance, and we hauled her old tank out for $700 once the new system was commissioned. Her only real cost that month was patience with the paperwork.
+If an insurer flags your old tank, you may prefer to price out a switch rather than replace it. When OHPA approves the full amount upfront and an interest-free federal loan covers the balance, the real cost is patience with the paperwork.
 
 Program amounts and rules do get adjusted, so confirm the current numbers on the government page before you plan around them.
 
@@ -74,23 +74,23 @@ Let's put real numbers side by side. Prices vary by home and installer, but thes
 
 Notice that last row. OHPA counts the safe removal of your oil tank as an eligible cost, so if you qualify, fold the removal into your application from day one. The NB Power rebate programs don't pay for tank removal, so on that route it's a real cost to budget for.
 
-The savings side is where the story gets good. Marc and Chantal in Shediac made the jump two winters after doing the math on their oil bills, which averaged $3,600 a year. Their three-head mini-split system cost $11,400 installed. OHPA covered $10,000 of it, they paid $1,400 plus $650 for us to remove the tank, and their power bill went up about $1,300 a year. That's roughly $2,300 a year staying in their pockets, every year, and the salt air off the Northumberland Strait can't rust a heat pump's fuel supply.
+The savings side is where the story gets good. When a household's oil bill disappears and the power bill rises by a smaller amount, the difference stays in your pocket every year, and the salt air off the Northumberland Strait can't rust a heat pump's fuel supply.
 
 If you want the deeper dive on operating costs, we've broken it all down in our [oil heat versus heat pump cost comparison](/blog/oil-heat-vs-heat-pump-cost/).
 
 ## The Step Everyone Forgets: Your Old Oil Tank
 
-Here's the part of the conversion that lands in our lap. The heat pump crew installs your new system, shakes your hand, and leaves. The oil tank is still sitting in your basement or beside your house, often with 300 litres of oil in it.
+Here's the part of the conversion that lands on the homeowner. The heat pump crew installs your new system, shakes your hand, and leaves. The oil tank is still sitting in your basement or beside your house, often with 300 litres of oil in it.
 
 That leftover tank is not a harmless souvenir. A tank that's no longer being used and inspected is exactly the kind that quietly rusts from the inside out, and a leak from a "retired" tank is treated the same as any other spill. Cleanup can run into six figures, and insurers get very interested in whether the tank was properly decommissioned. A disused tank can also complicate selling your house later, because buyers and their lawyers ask questions.
 
-Proper removal means pumping out and reclaiming the leftover oil, disconnecting and capping the lines, hauling the tank away, and disposing of it at a licensed facility. For a standard basement or outdoor tank in the Moncton area, [professional oil tank removal](/oil-tank-removal-moncton/) typically runs $500 to $1,500, and we credit you for recoverable oil when there's enough to reclaim. Buried tanks are a different animal with different costs, which we cover in our full [oil tank removal cost guide](/blog/oil-tank-removal-cost/).
+Proper removal means pumping out and reclaiming the leftover oil, disconnecting and capping the lines, hauling the tank away, and disposing of it at a licensed facility. For a standard basement or outdoor tank in the Moncton area, [professional oil tank removal](/oil-tank-removal-moncton/) typically runs $500 to $1,500, and it's worth asking about a credit for recoverable oil when there's enough to reclaim. Buried tanks are a different animal with different costs, which we cover in our full [oil tank removal cost guide](/oil-tank-replacement-cost/).
 
-Whatever you do, don't cut up a tank yourself or tip it over to drain it on the lawn. One sheared fitting can turn a $700 job into an environmental claim. When your conversion date is booked, [request a free written removal estimate](/#contact) and we'll schedule the pickup for the week after your heat pump is commissioned.
+Whatever you do, don't cut up a tank yourself or tip it over to drain it on the lawn. One sheared fitting can turn a $700 job into an environmental claim. When your conversion date is booked, [request a free written removal estimate](/#contact) and book the pickup for the week after your heat pump is commissioned.
 
 ## How to Apply Without Tripping Up
 
-The single biggest mistake we see is homeowners signing an install contract before their grant approval comes through. Most programs will not pay for work that started early. Follow this order and you'll keep every dollar you're entitled to.
+The single biggest mistake is homeowners signing an install contract before their grant approval comes through. Most programs will not pay for work that started early. Follow this order and you'll keep every dollar you're entitled to.
 
 1. **Check your income eligibility first.** Look up the current OHPA threshold for your household size. If you're under it, that's your anchor program. If you're over it, focus on NB Power rebates and the interest-free loan.
 2. **Gather your oil paper trail.** Twelve months of delivery receipts or account statements from your fuel supplier prove you heat with oil.
@@ -99,9 +99,9 @@ The single biggest mistake we see is homeowners signing an install contract befo
 5. **Book the energy audit if you're going the NB Power rebate route.** The pre-audit has to happen before upgrades begin.
 6. **Install, commission, keep everything.** Invoices, model numbers, photos. Then deal with the tank.
 
-And if the numbers just don't work for you this year, that's a legitimate outcome too. Roland in Sackville ran the math last winter, landed a bit over the income threshold, and decided a panel upgrade plus a heat pump wasn't in the cards yet. He replaced his 26-year-old tank with a new double-bottom model for $3,300 installed, kept his insurer happy, and plans to revisit the grants in a few years. A safe, insurable [oil tank replacement](/oil-tank-replacement-moncton/) buys you a decade or more to convert on your own schedule. If you're weighing that same fork in the road, our guide to [converting from oil to a heat pump in Moncton](/blog/oil-to-heat-pump-conversion-moncton/) walks through the local details.
+And if the numbers just don't work for you this year, that's a legitimate outcome too. If you land a bit over the income threshold, or a panel upgrade plus a heat pump isn't in the cards yet, replacing an aging tank and revisiting the grants in a few years is a reasonable plan. A safe, insurable [oil tank replacement](/oil-tank-replacement-moncton/) buys you a decade or more to convert on your own schedule. If you're weighing that same fork in the road, our guide to [converting from oil to a heat pump in Moncton](/blog/oil-to-heat-pump-conversion-moncton/) walks through the local details.
 
-Either way, the wrong move is doing nothing while an old tank keeps aging over your basement floor. [Call (506) 806-0900](tel:+15068060900) or [request a free written estimate](/#contact) and we'll help you figure out which path fits, with real numbers for your house.
+Either way, the wrong move is doing nothing while an old tank keeps aging over your basement floor. [Call (506) 806-0900](tel:+15068060900) or [request a free written estimate](/#contact) to figure out which path fits, with real numbers for your house.
 
 ## Frequently Asked Questions
 
@@ -119,4 +119,4 @@ Plan on several weeks to a few months from application to approval, which is why
 
 ### What if my tank starts leaking while I'm waiting on grant approval?
 
-Stop everything and deal with the leak first, because a spill can cost more than ten conversions. Shut off the tank valve if it's safe to reach, keep ignition sources away, and call our 24/7 line at (506) 806-0900. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) covers leaking and failing tanks across Greater Moncton, and a controlled same-week removal is always cheaper than a cleanup.
+Stop everything and deal with the leak first, because a spill can cost more than ten conversions. Shut off the tank valve if it's safe to reach, keep ignition sources away, and call (506) 806-0900. See [leaking oil tank help](/emergency-oil-tank-service-moncton/), and remember that a controlled removal is always cheaper than a cleanup.

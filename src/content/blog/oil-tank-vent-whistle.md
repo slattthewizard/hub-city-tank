@@ -23,7 +23,7 @@ Every oil delivery driver in Greater Moncton fills your tank by ear. Not by the 
 
 That hum is your oil tank vent whistle doing its job. Most homeowners have never heard of it, it costs less than a family dinner out, and it's the only thing standing between a normal delivery and a driveway full of heating oil. When it goes silent at the wrong time, good drivers walk away. Careless fills turn into five-figure cleanups.
 
-Here's how the whistle works, what silence really means, and what it's cost real homeowners around Southeast New Brunswick when nobody was listening.
+Here's how the whistle works, what silence really means, and what it can cost when nobody is listening.
 
 ## How the Oil Tank Vent Whistle Works
 
@@ -37,7 +37,7 @@ As the oil level rises, it reaches the bottom of the whistle's tube and blocks i
 
 So the whistle isn't a gimmick. It's the driver's only real-time signal of what's happening inside your tank. If you'd like a tour of the rest of the fittings up there, our guide to [oil tank parts](/blog/oil-tank-parts-explained/) walks through every one of them.
 
-Not sure whether your tank even has a vent alarm? Send us a photo of the top of your tank through [our contact form](/#contact) and we'll tell you what you're looking at. No charge, no sales pitch.
+Not sure whether your tank even has a vent alarm? Ask your fuel company or a tank technician to point it out, or [request a free written estimate](/#contact).
 
 ## Why Drivers Won't Fill a Silent Tank
 
@@ -45,29 +45,24 @@ Canada's installation code for oil-burning equipment, CSA B139, calls for a vent
 
 That feels harsh when you're low on oil in January, but it's the driver protecting you. With a tight connection on the fill pipe, oil moves at well over 100 litres a minute, and the driver can't see inside your tank. If the whistle never sounds, they've got no way of knowing whether the tank is empty, half full, or already topped up with a stuck gauge lying about it. Pumping blind into a full tank forces oil up and out the vent, over your siding, and into the ground in under a minute.
 
-Marc, a homeowner in Dieppe, found this out last November. His delivery came while he was at work, and instead of a full tank he came home to a tag on the fill pipe: no vent signal, no delivery. He called us annoyed, figuring the driver was being fussy. Our tech found the vent cap screen packed solid with a paper wasp nest built over the summer. No air movement, no whistle.
+A common result is a tag on the fill pipe when you get home: no vent signal, no delivery. The cause is often a vent cap screen packed solid with a paper wasp nest built over the summer. No air movement, no whistle. Clearing the vent, testing the alarm, and fitting a new screened cap is a small job next to a second-trip fee and a few chilly nights, and it's far better to find out in November than in a February cold snap.
 
-Clearing the vent, testing the alarm, and fitting a new screened cap cost Marc $185. The fuel company charged him another $95 for the second trip. Two hundred and eighty dollars and two chilly nights, all over a wasp nest the size of a golf ball. He was lucky it happened in November instead of a February cold snap.
-
-If a driver has tagged your tank and refused to fill, don't wait for the next storm. Call us at [(506) 806-0900](tel:+15068060900) and we'll usually have the vent sorted within a day or two.
+If a driver has tagged your tank and refused to fill, don't wait for the next storm. Call [(506) 806-0900](tel:+15068060900) to get the vent looked at.
 
 ## What Makes an Oil Tank Whistle Go Quiet
 
 A vent whistle has no motor, no wiring, and no moving parts beyond air itself. When it goes silent, something is physically in the way. Around Southeast New Brunswick, these are the usual suspects:
 
 - **Snow and ice over the vent cap.** The top cause from December through March. Freezing rain glazes the screen shut, or drifting snow buries a low vent on an outdoor tank.
-- **Insect nests.** Paper wasps and mud daubers treat an open vent screen like a starter home. We pull nests out of vents every fall.
-- **Rust flakes and sludge.** Inside an aging steel tank, rust scales off the walls and sediment builds on the bottom. Splashing during a fill can plug the whistle's tube, and it's often the first hint the tank itself is corroding.
+- **Insect nests.** Paper wasps and mud daubers treat an open vent screen like a starter home.- **Rust flakes and sludge.** Inside an aging steel tank, rust scales off the walls and sediment builds on the bottom. Splashing during a fill can plug the whistle's tube, and it's often the first hint the tank itself is corroding.
 - **A kinked, crushed, or corroded vent line.** Ladders, snow sliding off the roof, and plain rust can all choke the pipe.
 - **A tank that's already nearly full.** Sometimes silence means exactly what it's supposed to mean, even when the gauge disagrees.
 
-That last one trips up more people than you'd think. Heather in Salisbury called her fuel company certain something was broken. The driver had stopped after barely 40 litres because the whistle cut out, yet her gauge showed just over a quarter of a tank. She wanted him to keep pumping. He refused, and good on him.
-
-We checked the tank with a dipstick and found it sitting at about 90 percent full. The gauge float had seized months earlier and slowly drifted down, and the whistle was the only honest instrument left on the tank. Replacing the gauge and confirming the vent alarm cost Heather $210. If the driver had trusted the gauge over the silence, she'd have been paying for a cleanup instead. If your needle hasn't budged in a while, our post on [a stuck oil tank gauge](/blog/oil-tank-gauge-not-working/) covers how to catch it early.
+That last one trips up more people than you'd think. If a driver stops after a small amount because the whistle cuts out while your gauge shows a quarter of a tank, don't ask them to keep pumping. A gauge float that has seized can drift down and read low while the tank is nearly full, and the whistle is the only honest instrument left. If the driver trusted the gauge over the silence, you'd be paying for a cleanup. If your needle hasn't budged in a while, our post on [a stuck oil tank gauge](/blog/oil-tank-gauge-not-working/) covers how to catch it early.
 
 ## What a Silent Vent Whistle Can Cost You
 
-The repair side of a whistle problem is honestly cheap. The disaster side isn't. Here's the range we see across Greater Moncton:
+The repair side of a whistle problem is honestly cheap. The disaster side isn't. Here's the typical range across Greater Moncton:
 
 | Problem | Typical fix | Typical cost (CAD) |
 |---|---|---|
@@ -93,7 +88,7 @@ What you can do yourself:
 - **Keep it clear in winter.** Gently brush snow away from the vent and fill pipes after storms, and knock down icicles forming above them. Never hammer on the pipes themselves.
 - **Ask your fuel company.** Delivery slips often note vent alarm problems long before anyone mentions them to you.
 
-Where you stop is the moment a wrench gets involved. Vent alarms thread into the top of the tank, and on a 20-year-old steel tank those fittings can be brittle and rust-welded in place. Force one and you can crack a fitting or twist the whole vent assembly, turning a $200 fix into a leaking tank. Testing a new alarm properly also means being there under real fill conditions, which is our job, not yours.
+Where you stop is the moment a wrench gets involved. Vent alarms thread into the top of the tank, and on a 20-year-old steel tank those fittings can be brittle and rust-welded in place. Force one and you can crack a fitting or twist the whole vent assembly, turning a $200 fix into a leaking tank. Testing a new alarm properly also means being there under real fill conditions, which is a technician's job, not yours.
 
 And if you smell oil or spot a wet patch while you're looking around up there, stop entirely. That's not a whistle problem anymore. Treat it as an [emergency tank situation](/emergency-oil-tank-service-moncton/) and get a professional on site before the next delivery, not after.
 
@@ -103,13 +98,11 @@ One more habit worth building: the [U.S. Department of Energy](https://www.energ
 
 Sometimes the whistle is the messenger, not the problem. Vent alarm failures cluster hard on older tanks. Rust flakes plugging the tube come from tank walls that are actively corroding. Sludge splashing into the whistle means years of water and sediment sitting on the tank floor, and that's exactly where steel tanks rot from the inside out.
 
-Roger in Shediac learned that the useful way. His cottage tank hadn't whistled in years, and a new driver on the route finally refused the fill. We went out expecting a ten-minute vent fix. The vent line was indeed kinked where a ladder had knocked it, but while our tech was up there he noticed heavy pitting along the tank's bottom seam, the kind you can flake off with a thumbnail. Salt air off the Northumberland Strait is hard on outdoor tanks.
+A vent fix can also turn up a bigger problem. A kinked vent line is one thing, but a technician up there may also notice heavy pitting along the tank's bottom seam, the kind you can flake off with a thumbnail. Salt air off the Northumberland Strait is hard on outdoor tanks, and a tank like that is worth replacing rather than gambling another season on it. A silent whistle can be the cheapest warning you ever get.
 
-Roger chose to replace the tank rather than gamble another season on it. His new double-bottom tank, installed with a fresh vent alarm, gauge, and stand, came to $3,200 all in. Six weeks later a neighbour two streets over, with the same vintage of tank, had a bottom leak soak into the ground and paid many times that to clean it up. Roger's silent whistle turned out to be the cheapest warning he ever got.
+That's the pattern worth remembering. If your tank is past 15 years old and the whistle, gauge, or fittings keep acting up, patching parts is treating symptoms. A written estimate for an [oil tank replacement](/oil-tank-replacement-moncton/) is free, and a swap is typically a one-day job.
 
-That's the pattern worth remembering. If your tank is past 15 years old and the whistle, gauge, or fittings keep acting up, patching parts is treating symptoms. Our [oil tank replacement service](/oil-tank-replacement-moncton/) comes with a free written estimate, and most swaps are done in a single day, so you're never left without heat.
-
-Whether it's a silent vent or a tank on its last legs, we look after homeowners in Moncton, Dieppe, Riverview, and everywhere between Salisbury and Sackville. Call [(506) 806-0900](tel:+15068060900), day or night on the emergency line, or [request your free estimate](/#contact) and we'll listen to what your tank is telling you.
+Whether it's a silent vent or a tank on its last legs, we serve Moncton, Dieppe, Riverview, and everywhere between Salisbury and Sackville. Call [(506) 806-0900](tel:+15068060900) or [request your free estimate](/#contact).
 
 ## Frequently Asked Questions
 

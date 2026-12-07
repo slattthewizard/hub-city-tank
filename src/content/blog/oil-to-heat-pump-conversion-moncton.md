@@ -21,7 +21,7 @@ faq:
 ---
 Plenty of Greater Moncton homeowners spent more than $3,000 on heating oil last winter. That number, more than any flyer or sales pitch, is why the oil to heat pump conversion question comes up at so many kitchen tables in Moncton, Dieppe, and Riverview right now.
 
-Here's something you might not expect. We're a tank company. We replace and remove oil tanks for a living, so you'd think we'd try to talk you out of a heat pump. We won't. We see the tail end of every oil to heat pump conversion in the Moncton area anyway, because somebody still has to deal with the tank, the leftover oil, and the furnace that's now a 400 pound paperweight. So here's the honest, start to finish picture: what it costs, how it works, and the one step almost everyone forgets.
+Here's something you might not expect. This is a site about oil tanks, so you'd think it would try to talk you out of a heat pump. It won't. Every oil to heat pump conversion ends the same way, because somebody still has to deal with the tank, the leftover oil, and the furnace that's now a 400 pound paperweight. So here's the honest, start to finish picture: what it costs, how it works, and the one step almost everyone forgets.
 
 ## Why Half of Greater Moncton Is Thinking About This Right Now
 
@@ -33,7 +33,7 @@ Insurance companies are getting stricter. If your tank is past 15 or 20 years ol
 
 And the grant money is real. Federal and provincial programs have made this the cheapest window in years to switch, especially for households that qualify for income tested funding. We'll get into the details further down.
 
-None of that means a heat pump is automatically right for your house. It means the question deserves real numbers instead of guesswork. If part of your decision is what to do with an aging tank, [request a free written estimate](/#contact) or call us at [(506) 806-0900](tel:+15068060900). We'll give you a straight answer on the tank side either way, whether you're replacing it or getting rid of it.
+None of that means a heat pump is automatically right for your house. It means the question deserves real numbers instead of guesswork. If part of your decision is what to do with an aging tank, [request a free written estimate](/#contact) or call [(506) 806-0900](tel:+15068060900). Ask for a straight answer on the tank side either way, whether you're replacing it or getting rid of it.
 
 ## What an Oil to Heat Pump Conversion in Moncton Actually Costs
 
@@ -53,9 +53,9 @@ Here's what homeowners in our area typically pay before any rebates:
 | Above ground oil tank removal | $300 to $800 |
 | Buried oil tank removal | $2,500 to $10,000 or more |
 
-Diane in Riverview went the partial route two winters ago. She put $8,600 into a two head mini split and kept her oil furnace for the coldest stretches. Her oil use dropped from about 2,300 litres a year to under 900. At recent prices that's roughly $1,800 a year staying in her pocket, and the mini splits gave her air conditioning in July as a bonus.
+The partial route is a common one: a multi head mini split carries much of the load while the oil furnace covers the coldest stretches, and the mini splits give you air conditioning in July as a bonus.
 
-A full conversion costs more up front but ends the oil bill completely. The catch is the extras people don't budget for: the panel upgrade if your electrical service is older, and the tank work at the end. A surprising number of quotes from HVAC companies stop at the heat pump itself and leave the tank as "somebody else's problem." That somebody is usually us, and it's better to price it in from day one.
+A full conversion costs more up front but ends the oil bill completely. The catch is the extras people don't budget for: the panel upgrade if your electrical service is older, and the tank work at the end. A surprising number of quotes from HVAC companies stop at the heat pump itself and leave the tank as "somebody else's problem." That somebody is usually a tank contractor, and it's better to price it in from day one.
 
 ## The Oil to Heat Pump Conversion Process, Step by Step
 
@@ -73,7 +73,7 @@ A proper conversion follows a predictable path. Here's the version with no surpr
 
 **6. Tank removal.** The tank itself gets drained, disconnected, removed, and disposed of according to New Brunswick rules. This is licensed work, not a weekend project, because one dropped or tipped tank can turn into a spill that costs more than the entire conversion.
 
-Steps 1 through 4 belong to your HVAC contractor and electrician. Steps 5 and 6 are where a tank company earns its keep.
+Steps 1 through 4 belong to your HVAC contractor and electrician. Steps 5 and 6 belong to a tank contractor.
 
 ## Full Switch or Hybrid: Should You Keep the Oil?
 
@@ -83,21 +83,21 @@ Still, plenty of local homeowners choose the hybrid route, and it's not paranoia
 
 A hybrid setup lets the heat pump carry 80 to 90 percent of the season while the oil furnace handles the deep freeze in January and February, when heat pumps work hardest and electricity use peaks. It also means a power outage with a generator, or an ice storm week, doesn't leave you scrambling. We wrote a full comparison in our [oil heat versus heat pump cost breakdown](/blog/oil-heat-vs-heat-pump-cost/) if you want to see the seasonal numbers side by side.
 
-The hybrid route has one catch: your tank still has to be insurable. Gérald in Memramcook learned that the hard way. He'd budgeted $9,000 for mini splits and planned to keep his oil furnace as backup, then his insurer flagged his 26 year old tank during renewal. Keeping the hybrid plan meant a new tank at $3,100 on top of the heat pump money. He did both, and his total oil use is now about 600 litres a year, but the tank was not an optional line item. If you're keeping any oil in the picture, check [how old your tank is](/blog/how-long-do-oil-tanks-last/) before you build the budget, and price a [tank replacement](/oil-tank-replacement-moncton/) into the plan if it's past 15 years.
+The hybrid route has one catch: your tank still has to be insurable. If you budget for mini splits and plan to keep your oil furnace as backup, and your insurer then flags an old tank at renewal, keeping the hybrid plan means a new tank on top of the heat pump money. The tank is not an optional line item. If you're keeping any oil in the picture, check [how old your tank is](/blog/how-long-do-oil-tanks-last/) before you build the budget, and price a [tank replacement](/oil-tank-replacement-moncton/) into the plan if it's past 15 years.
 
 If you're going fully electric, the calculation flips. There's no reason to keep an aging tank around, and a few good reasons not to.
 
 ## The Step Everyone Forgets: Dealing With the Old Tank
 
-Here's the pattern we see every spring. The heat pump went in over the winter, it worked beautifully, and now there's a tank in the basement with 400 litres of oil in it that nobody has a plan for.
+Here's a common pattern. The heat pump went in over the winter, it worked beautifully, and now there's a tank in the basement with 400 litres of oil in it that nobody has a plan for.
 
 An idle oil tank isn't harmless. It keeps rusting from the inside whether you burn oil or not, condensation builds in a tank that's no longer being refilled, and a slow leak from a forgotten tank can cost tens of thousands in cleanup. Your insurer may also keep charging you for it, or ask pointed questions at renewal time. And when you eventually sell, a dead tank in the basement is a red flag that buyers' home inspectors love to write up.
 
-Marc and Lise Cormier in Shediac did it right. After their full conversion, a $16,800 ducted system before rebates, they had the leftover 300 litres pumped out, got a partial credit from their fuel supplier, and paid $650 to have the empty 910 litre tank removed and documented. That paperwork mattered: their insurer dropped the oil surcharge, and when they listed the house two years later, the file answered every question before it was asked.
+Doing it right means having the leftover oil pumped out, asking your fuel supplier about a partial credit for clean oil, and having the empty tank removed and documented. That paperwork matters: it can answer your insurer's questions, and a buyer's when you eventually sell.
 
-Above ground tank removal is usually a few hundred dollars and a couple of hours. Buried tanks are a different story, with excavation and soil checks involved, which is why they run $2,500 and up. Our [oil tank removal cost guide](/blog/oil-tank-removal-cost/) breaks down what drives the price in either case.
+Above ground tank removal is usually a few hundred dollars and a couple of hours. Buried tanks are a different story, with excavation and soil checks involved, which is why they run $2,500 and up. Our [oil tank removal cost guide](/oil-tank-replacement-cost/) breaks down what drives the price in either case.
 
-One safety note. Never cut up, drain, or move a tank yourself. Even an "empty" tank holds residual oil and vapour, and one slip means a contaminated basement floor or worse. This is exactly the point where DIY should stop and a licensed crew should take over. Our [oil tank removal service](/oil-tank-removal-moncton/) covers Moncton and everywhere from Sackville to Shediac, and the estimate is free and in writing. Call [(506) 806-0900](tel:+15068060900) and we'll tell you exactly what your removal would cost.
+One safety note. Never cut up, drain, or move a tank yourself. Even an "empty" tank holds residual oil and vapour, and one slip means a contaminated basement floor or worse. This is exactly the point where DIY should stop and a licensed crew should take over. See [oil tank removal in Moncton](/oil-tank-removal-moncton/) for the service area from Sackville to Shediac. Call [(506) 806-0900](tel:+15068060900) for a written estimate on your removal.
 
 ## Grants and Rebates for New Brunswick Homeowners
 

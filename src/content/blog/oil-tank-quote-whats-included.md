@@ -63,7 +63,7 @@ If you're staying on oil, the quote should say what happens to the fuel already 
 
 ## Removing and Disposing of the Old Tank
 
-A full swap should include taking the old tank away, and that line item is exactly why a bundled removal-plus-replacement job (the $3,500 to $6,400 full-swap range) usually makes more sense than booking removal and installation as two separate calls: one crew, one visit, and one stretch with the heat off instead of two. Our [oil tank removal cost](/blog/oil-tank-removal-cost/) guide has the standalone removal ranges if you're only removing a tank and not replacing it, say you're switching off oil entirely. Either way, ask where the old tank goes. A legitimate quote includes proper draining and disposal, not a tank left in a driveway or a scrapyard with no paperwork trail. We've written more on [what happens to an old tank after removal](/blog/oil-tank-disposal/) if you want the fuller answer.
+A full swap should include taking the old tank away, and that line item is exactly why a bundled removal-plus-replacement job (the $3,500 to $6,400 full-swap range) usually makes more sense than booking removal and installation as two separate calls: one crew, one visit, and one stretch with the heat off instead of two. Our [oil tank removal cost](/oil-tank-replacement-cost/) guide has the standalone removal ranges if you're only removing a tank and not replacing it, say you're switching off oil entirely. Either way, ask where the old tank goes. A legitimate quote includes proper draining and disposal, not a tank left in a driveway or a scrapyard with no paperwork trail. We've written more on [what happens to an old tank after removal](/blog/oil-tank-disposal/) if you want the fuller answer.
 
 ## The Paperwork
 

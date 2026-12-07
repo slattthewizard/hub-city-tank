@@ -25,7 +25,7 @@ This guide breaks down realistic lifespans by tank type and location, explains w
 
 ## The Short Answer: Oil Tank Lifespan at a Glance
 
-If you just want the numbers, here they are. These ranges reflect what we actually see in basements and backyards across Westmorland, Albert and Kent counties, not what the sales sheet promises.
+If you just want the numbers, here they are. These ranges are typical for basements and backyards across Westmorland, Albert and Kent counties, not what the sales sheet promises.
 
 | Tank type and location | Typical lifespan | What usually ends it |
 |---|---|---|
@@ -46,15 +46,15 @@ The part that surprises people is that steel tanks rust from the inside out. Eve
 
 Newer double-bottom steel tanks last longer because the design puts a second layer of protection exactly where tanks fail first. Many carry warranties in the 25 to 30 year range. Just know that a warranty and an insurance policy are two different documents, and your insurer's age limit usually wins.
 
-Denise LeBlanc in Riverview learned how that plays out. Her 1998 single-wall tank had never leaked a drop, but her renewal arrived with a letter: replace the tank within 30 days or lose coverage. We swapped it for a new double-bottom steel tank for about $2,900 installed, and her renewal went through without a hitch. She had a month to work with. Some letters give two weeks. If one lands in your mailbox, don't panic, but don't sit on it either. We handle [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) and the surrounding towns every week, and we've covered how insurers treat tank age in our post on [oil tank age and insurance](/blog/oil-tank-age-insurance/).
+A tank that has never leaked a drop can still draw a renewal letter telling you to replace it or lose coverage, and some letters give only a few weeks. If one lands in your mailbox, don't panic, but don't sit on it either. See our [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) page and our post on [oil tank age and insurance](/blog/oil-tank-age-insurance/).
 
 ## How Long Do Fibreglass and Double-Wall Oil Tanks Last?
 
-This is where the lifespan story gets a lot better. Fibreglass and double-wall tanks routinely last 25 to 30 years or more, and most of the ones we remove are being replaced for insurance paperwork or renovations, not failure.
+This is where the lifespan story gets a lot better. Fibreglass and double-wall tanks routinely last 25 to 30 years or more, and most replaced tanks come out for insurance paperwork or renovations, not failure.
 
 A Roth style double-wall tank pairs a seam-free polyethylene inner tank with a galvanized steel outer shell that can hold 110 percent of the contents if the inner tank ever fails. The plastic inner tank can't rust, which removes the single biggest killer of steel tanks. Manufacturers typically back them for 30 years. Granby's double-bottom steel tanks take a different approach to the same problem and also carry long warranties.
 
-You'll pay more upfront, usually $500 to $1,000 over a basic steel tank. In our experience it's money well spent if you plan to stay in the house, because you buy a longer service life, a built-in leak backstop, and an easier conversation with your insurance company at every renewal.
+You'll pay more upfront, usually $500 to $1,000 over a basic steel tank. It's money well spent if you plan to stay in the house, because you buy a longer service life, a built-in leak backstop, and an easier conversation with your insurance company at every renewal.
 
 One caution: a 30 year tank doesn't mean 30 years of ignoring it. Oil lines, filters, gauges, vents and fittings all age on their own schedule, and a $40 fitting can cause the same mess as a rusted seam. An annual look-over still matters, whatever your tank is made of.
 
@@ -66,15 +66,15 @@ Outdoor tanks in our climate get worked hard. They cycle from minus 25 in Januar
 
 Buried tanks are their own category, and the honest answer on lifespan is that nobody knows, because nobody can see them. Steel in wet soil corrodes from the outside as well as the inside, and the U.S. Environmental Protection Agency's [underground storage tank program](https://www.epa.gov/ust) exists precisely because buried tanks fail quietly and contaminate soil and groundwater before anyone notices. If your house went up before the 1980s anywhere in Southeast New Brunswick, there's a real chance a steel tank is sleeping under the lawn.
 
-Paulette Melanson found that out after buying a 1962 house in Memramcook. Her home inspector spotted an old fill pipe beside the foundation. The buried tank had supposedly been retired decades ago, but it still held about 200 litres of oil and sludge. The dig-out, disposal and soil testing came to roughly $6,800. That stung, but a buried tank that's actively leaking can cost several times that once contaminated soil starts leaving in dump trucks. If you suspect there's one on your property, our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) starts with an assessment, not an excavator.
+An old fill pipe beside the foundation is the usual clue that a retired buried tank is still in the ground, and it may still hold oil and sludge. The dig-out, disposal and soil testing can be costly, and a buried tank that's actively leaking can cost far more once contaminated soil starts leaving in dump trucks. If you suspect there's one on your property, our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) starts with an assessment, not an excavator.
 
 ## Why Tanks Age Faster in Southeast New Brunswick
 
 Manufacturer lifespan estimates are written for an average climate. We don't live in one.
 
-Along the Northumberland Strait, salt air is the big accelerator. Homes in Shediac, Pointe-du-Chene and Cap-Pele sit in a fine salt mist for much of the year, and salt makes steel corrode noticeably faster. We regularly see outdoor tanks near the shore showing exterior pitting at 10 or 12 years that an inland tank wouldn't show until year 18.
+Along the Northumberland Strait, salt air is the big accelerator. Homes in Shediac, Pointe-du-Chene and Cap-Pele sit in a fine salt mist for much of the year, and salt makes steel corrode noticeably faster. Outdoor tanks near the shore can show exterior pitting years before an inland tank would.
 
-Marc Cormier's place in Shediac is a good example. His outdoor tank was 12 years old, well within the normal range, but the seaward side was pitted like a gravel road and there was a damp stain under the outlet. We replaced the tank and the oil line for about $3,300. A neighbour two streets over ignored the same warning signs the winter before and ended up with oil in his crawl space and a cleanup bill north of $14,000.
+A tank that is well within its normal age but pitted on the seaward side, with a damp stain under the outlet, is a warning worth acting on. Ignoring signs like that can end with oil in a crawl space and a cleanup bill that dwarfs the cost of a replacement.
 
 Inland, the freeze-thaw cycle does the damage. Greater Moncton winters flip back and forth across the freezing mark dozens of times, and every flip drives another round of condensation inside the tank. Add wet springs, humid summers and the odd storm surge in low-lying areas, and it's fair to knock a few years off any lifespan estimate you read.
 
@@ -94,7 +94,7 @@ Age is the biggest predictor, but tanks usually give warnings before they let go
 
 Any one of these on a tank past ten years is a reason to get a professional opinion. If you're not sure of the age, the manufacturer's plate usually tells you, and our guide on [how old your oil tank is](/blog/how-old-is-my-oil-tank/) shows exactly where to look. Surface rust isn't always fatal either, and we've broken down which kinds matter in our post on [rust on your oil tank](/blog/rust-on-oil-tank/).
 
-Here's the safety line: if a tank is weeping, dripping or smells strongly of oil, stop there. Don't sand it, patch it, or put a wrench on the fittings, because one wrong turn can open a seep into a steady stream. Put a pan under the drip, keep ignition sources away, and call a professional. Our emergency line runs 24/7 for exactly this. And if oil has reached soil, a drain or a waterway, New Brunswick's [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) requires spills to be reported.
+Here's the safety line: if a tank is weeping, dripping or smells strongly of oil, stop there. Don't sand it, patch it, or put a wrench on the fittings, because one wrong turn can open a seep into a steady stream. Put a pan under the drip, keep ignition sources away, and call a professional at [(506) 806-0900](tel:+15068060900). And if oil has reached soil, a drain or a waterway, New Brunswick's [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) requires spills to be reported.
 
 ## When to Replace, What It Costs, and How to Time It
 
@@ -102,7 +102,7 @@ A straightforward like-for-like replacement in Greater Moncton typically runs $3
 
 The math is simple enough. If your steel tank is past 15 years, you're not really deciding whether to replace it. You're deciding whether it happens on your schedule or the tank's.
 
-Timing matters too. Late spring through early fall is the easy season, when we can pick a dry day, run the tank down low, and swap it without your furnace missing a beat. Every January we get calls from homeowners whose tank picked the coldest week of the year to give up, and winter emergency work is harder on everyone, including your wallet.
+Timing matters too. Late spring through early fall is the easy season, when we can pick a dry day, run the tank down low, and swap it without your furnace missing a beat. A tank that gives up in the coldest week of January means winter emergency work, which is harder on everyone, including your wallet.
 
 If your tank is getting up there, [request a free written estimate](/#contact). The estimate costs you nothing, and you'll know exactly where you stand before the next insurance letter or cold snap shows up.
 

@@ -11,17 +11,17 @@ subtitle: "Picture this. Your home insurance renewal shows up in the mail, and t
 canonical: "https://hubcitytank.ca/blog/does-insurance-cover-oil-tank-leaks/"
 faq:
   - question: "Will my insurance company really cancel me over an old oil tank?"
-    answer: "Yes, non renewal over tank age happens regularly in New Brunswick, and it's the most common reason people call us. Most insurers set a limit somewhere between 15 and 25 years, and some now ask for photos or an inspection report at renewal. Replacing the tank before the deadline almost always resolves it, and your broker can confirm the exact requirement in writing."
+    answer: "Yes, non renewal over tank age happens regularly in New Brunswick, and it's a common reason homeowners start looking at replacement. Most insurers set a limit somewhere between 15 and 25 years, and some now ask for photos or an inspection report at renewal. Replacing the tank before the deadline almost always resolves it, and your broker can confirm the exact requirement in writing."
   - question: "Does insurance pay for a new oil tank when the old one wears out?"
     answer: "No. A worn out tank is considered normal aging, like an old roof, so replacement is a maintenance cost that's on you. Insurance is there for sudden, accidental damage, not for parts of the home reaching the end of their life. Budgeting $3,500 to $6,400 once every couple of decades is the trade off for keeping coverage intact."
   - question: "What should I do the moment I find a leak or smell oil?"
-    answer: "Shut off the tank's supply valve if you can reach it safely, keep people and pets away, and don't run fans or spread the oil around. Then call a professional right away, because containment in the first few hours is what separates a $2,000 problem from a $60,000 one. Our emergency line at (506) 806-0900 answers 24/7. Significant spills must also be reported to the province."
+    answer: "Shut off the tank's supply valve if you can reach it safely, keep people and pets away, and don't run fans or spread the oil around. Then call a professional right away, because containment in the first few hours is what separates a $2,000 problem from a $60,000 one. Call (506) 806-0900. Significant spills must also be reported to the province."
   - question: "Do indoor tanks face the same insurance rules as outdoor tanks?"
     answer: "Mostly yes, because age limits and the sudden and accidental rule apply either way. Indoor tanks are protected from weather so they often last longer, but a basement leak can be worse when it happens, since oil soaks into concrete and living space. Insurers treat both seriously, so the age letter can arrive no matter where your tank sits."
 ---
 Picture this. Your home insurance renewal shows up in the mail, and tucked inside is a letter saying your oil tank is too old and you have 30 days to replace it or lose your coverage. If that just happened to you, take a breath. You're not alone, and it's fixable.
 
-We hear the same question from homeowners across Greater Moncton every single week: does insurance cover oil tank leaks? The honest answer is sometimes, but far less often than people assume. And when a claim gets denied, the cleanup bill lands squarely on you. That bill can run from $25,000 to well past $250,000, which is why insurers have become so picky about oil tanks in the first place.
+Homeowners across Greater Moncton ask the same question: does insurance cover oil tank leaks? The honest answer is sometimes, but far less often than people assume. And when a claim gets denied, the cleanup bill lands squarely on you. That bill can run from $25,000 to well past $250,000, which is why insurers have become so picky about oil tanks in the first place.
 
 This article walks through what home insurance actually covers when an oil tank leaks, why claims get denied, what the age letters really mean, and what you can do right now to make sure you're never the homeowner writing a six figure cheque.
 
@@ -31,7 +31,7 @@ Most standard home insurance policies in New Brunswick will cover an oil leak on
 
 A tank that splits open overnight because a snowplow clipped it? That's sudden and accidental. A tank that's been quietly weeping oil through a pinhole for two years because it rusted from the inside out? Insurers call that gradual damage or wear and tear, and most policies exclude it outright.
 
-Here's the part that catches people off guard. Even a genuinely sudden leak can be denied if the tank broke a policy condition. The most common conditions we see in the Moncton area are:
+Here's the part that catches people off guard. Even a genuinely sudden leak can be denied if the tank broke a policy condition. Common conditions in the Moncton area are:
 
 - The tank was older than the insurer's age limit, usually 15 to 25 years depending on the company
 - The tank wasn't installed by a licensed technician to code
@@ -40,7 +40,7 @@ Here's the part that catches people off guard. Even a genuinely sudden leak can 
 
 So the real answer to "does insurance cover oil tank leaks" is this: yes, if the leak is sudden, the tank meets your policy's conditions, and you can prove it. That's a lot of ifs. The good news is that every one of those ifs is within your control before a leak ever happens.
 
-If you've received an insurance letter about your tank's age, or you're just not sure where your tank stands, [call us at (506) 806-0900](tel:+15068060900) for a free written estimate. We'll tell you straight whether your tank needs replacing or whether it's got years left in it.
+If you've received an insurance letter about your tank's age, or you're just not sure where your tank stands, [call (506) 806-0900](tel:+15068060900) to talk through whether your tank needs replacing or has years left in it.
 
 ## Why Your Insurer Keeps Asking About Your Tank's Age
 
@@ -48,11 +48,9 @@ Insurance companies aren't being difficult for fun. Residential oil spills are a
 
 Steel tanks corrode from the inside, where condensation collects at the bottom and mixes with sludge. That means a tank can look fine on the outside while it's paper thin at the base. Since insurers can't see inside your tank, they use age as a proxy for risk. Once a tank crosses their age threshold, the odds of an interior failure jump, so they either demand a replacement, add an exclusion, or decline to renew.
 
-Take Gilles in Memramcook. His renewal arrived last October with a note saying his 26 year old steel tank had to go within 30 days or his policy wouldn't renew. He was frustrated, and fair enough, the tank had never leaked a drop.
+A renewal letter saying a 26 year old steel tank has to go within 30 days is frustrating, especially when the tank has never leaked a drop. But corrosion starts inside, at the bottom, where you can't see it, and an old tank can look fine from the outside while the bottom is flaking away.
 
-But when we cut the old tank apart after removal, the bottom third was flaking rust you could crumble with your fingers. His new tank and installation came to $3,400, his insurer confirmed coverage the same week, and he heats his home now without that letter hanging over him.
-
-That's the typical pattern. The letter feels like a threat, but it's usually the cheapest warning you'll ever get. If you're not sure how old your tank is, the serial number and data plate can tell you, and we cover how to read them in our guide to [oil tank age and insurance rules](/blog/oil-tank-age-insurance/).
+That's the typical pattern. The letter feels like a threat, but it's usually the cheapest warning you'll ever get. If you're not sure how old your tank is, the serial number and data plate can tell you, and our guide covers how to read them in to [oil tank age and insurance rules](/blog/oil-tank-age-insurance/).
 
 ## When Home Insurance Covers Oil Tank Leaks (and When It Won't)
 
@@ -62,19 +60,17 @@ Let's get specific about how claims actually play out, because the difference be
 
 **Usually denied:** slow leaks from corrosion, leaks from a tank past the insurer's age limit, leaks from tanks with known defects you ignored, spills during a DIY tank move, and contamination discovered when you sell the house years after the leak started. Some policies also cap environmental cleanup at a fraction of what a real remediation costs, so even an approved claim can leave you short.
 
-Karen in Riverview is the near miss story we tell most often. She noticed a shiny patch on the concrete pad under her outdoor tank one Saturday morning. Instead of wiping it up and hoping, she called right away. The tank had a pinhole starting at a rusted seam.
-
-She'd lost maybe $180 worth of oil into a patch of gravel, which was contained and dealt with quickly. Her replacement tank cost $3,100. If that pinhole had opened up over winter and run into the soil beside her foundation, she'd have been looking at an excavation job starting around $40,000, and because the tank was 24 years old, past her insurer's 20 year limit, the claim almost certainly would've been denied.
+Catching a leak early is the difference. A shiny patch on the concrete pad under an outdoor tank can be a pinhole starting at a rusted seam. Caught right away, it's a small, contained spill and a replacement tank. If that pinhole opens up over winter and runs into the soil beside the foundation, the job becomes an excavation, and if the tank is past the insurer's age limit the claim may well be denied.
 
 The lesson: a wet spot, an oil smell, or fresh rust streaks are not "keep an eye on it" problems. They're call today problems. Our post on [what to do when your oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) walks through the first hour step by step.
 
-One more thing. If oil is actively leaking right now, stop reading and call our 24/7 emergency line at (506) 806-0900. Don't try to drain, tip, or move the tank yourself.
+One more thing. If oil is actively leaking right now, stop reading and call (506) 806-0900. Don't try to drain, tip, or move the tank yourself.
 
-A leaking tank still holding a couple hundred litres is heavy, awkward, and one wrong move turns a small spill into a big one. Containing a live leak is exactly what our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) exists for.
+A leaking tank still holding a couple hundred litres is heavy, awkward, and one wrong move turns a small spill into a big one. For a live leak, see [leaking oil tank help in Moncton](/emergency-oil-tank-service-moncton/).
 
 ## What an Oil Leak Actually Costs, With and Without Coverage
 
-Numbers make this real, so here's what different scenarios typically look like for homeowners in Westmorland, Albert, and Kent counties. Every property is different, but these ranges reflect what we see in the field.
+Numbers make this real, so here's what different scenarios typically look like for homeowners in Westmorland, Albert, and Kent counties. Every property is different, but these are typical ranges.
 
 | Scenario | Typical cost (CAD) | Who usually pays |
 |---|---|---|
@@ -86,15 +82,13 @@ Numbers make this real, so here's what different scenarios typically look like f
 
 Look at the gap between the first row and everything below it. A new tank costs about as much as a decent used snowblower and a winter of oil. Every other row can wipe out a family's savings.
 
-The Doucettes in Shediac learned this the hard way with a cottage they bought. The previous owner's outdoor tank had been leaking slowly into sandy soil, and nobody caught it until an oil sheen showed up near the well. Their claim was denied because the leak was gradual and predated their policy. The remediation, including soil removal and water testing, came to just over $47,000 out of pocket.
-
 Sandy coastal soil moves oil fast, which is one more reason shoreline properties from Shediac to Cap-Pelé deserve extra attention.
 
 There's also a legal side. In New Brunswick, spills that could harm the environment must be reported, and the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg/environment.html) can require you to remediate whether or not your insurer pays. A denied claim doesn't make the cleanup optional. For a deeper breakdown of remediation pricing, see our article on [oil spill cleanup costs](/blog/oil-spill-cleanup-cost/).
 
 ## How to Protect Yourself Before Anything Leaks
 
-You can't control your insurer's rules, but you can make yourself the easiest customer they insure. Here's the playbook we give every homeowner who calls us after getting the letter.
+You can't control your insurer's rules, but you can make yourself the easiest customer they insure. Here's a playbook for after you get the letter.
 
 **Know your tank's age and put it in writing.** Find the data plate, note the manufacture date, and keep a photo. If the plate is unreadable, a technician can usually estimate age from the style and serial format.
 
@@ -108,13 +102,13 @@ Don't sand rust, don't tighten fittings on a full tank, and don't test your luck
 
 **Keep every receipt.** Installation paperwork from a licensed installer, inspection notes, and delivery records are exactly the proof an adjuster asks for when a claim lands on their desk. A shoebox of paper has saved more than one claim.
 
-A proactive replacement is usually a half day job, and most swaps in the Moncton area land between $3,500 and $6,400 installed, old tank hauled away. You can see exactly how the day goes on our [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) page. Ready for a number for your own home? [Request a free written estimate](/#contact) and we'll get you a firm price, not a guess.
+Most swaps in the Moncton area land between $3,500 and $6,400 installed, old tank hauled away. See our [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) page for details. Ready for a number for your own home? [Request an estimate](/#contact) or call [(506) 806-0900](tel:+15068060900).
 
 ## Frequently Asked Questions
 
 ### Will my insurance company really cancel me over an old oil tank?
 
-Yes, non renewal over tank age happens regularly in New Brunswick, and it's the most common reason people call us. Most insurers set a limit somewhere between 15 and 25 years, and some now ask for photos or an inspection report at renewal. Replacing the tank before the deadline almost always resolves it, and your broker can confirm the exact requirement in writing.
+Yes, non renewal over tank age happens regularly in New Brunswick, and it's a common reason homeowners start looking at replacement. Most insurers set a limit somewhere between 15 and 25 years, and some now ask for photos or an inspection report at renewal. Replacing the tank before the deadline almost always resolves it, and your broker can confirm the exact requirement in writing.
 
 ### Does insurance pay for a new oil tank when the old one wears out?
 
@@ -122,7 +116,7 @@ No. A worn out tank is considered normal aging, like an old roof, so replacement
 
 ### What should I do the moment I find a leak or smell oil?
 
-Shut off the tank's supply valve if you can reach it safely, keep people and pets away, and don't run fans or spread the oil around. Then call a professional right away, because containment in the first few hours is what separates a $2,000 problem from a $60,000 one. Our emergency line at (506) 806-0900 answers 24/7. Significant spills must also be reported to the province.
+Shut off the tank's supply valve if you can reach it safely, keep people and pets away, and don't run fans or spread the oil around. Then call a professional right away, because containment in the first few hours is what separates a $2,000 problem from a $60,000 one. Call (506) 806-0900. Significant spills must also be reported to the province.
 
 ### Do indoor tanks face the same insurance rules as outdoor tanks?
 

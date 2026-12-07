@@ -33,7 +33,7 @@ That's the real difference between companies. Anyone with a truck and a reciproc
 
 So treat the first phone call like a job interview. You're hiring someone to handle a small environmental risk on your property. It's worth ten minutes of questions.
 
-If you'd rather skip the interview process entirely, [call Hub City Tank Co at (506) 806-0900](tel:+15068060900). We'll answer every question in this article before you ask it, and the written estimate is free.
+If you'd rather skip the interview process entirely, [call Hub City Tank Co at (506) 806-0900](tel:+15068060900). The written estimate is free.
 
 ## Licensing and Insurance: Ask These Questions First
 
@@ -45,15 +45,13 @@ Start here, because a wrong answer to any of these ends the conversation.
 
 **Are your workers covered by WorkSafeNB?** If an uninsured worker gets hurt on your property, you can be exposed. A legitimate company will confirm coverage without blinking.
 
-Marc in Shediac learned why this matters. He had a buried tank near his cottage and got a cash offer to dig it out for $1,800, no paperwork. He almost took it. Then he asked the insurance question and got a shrug. He hired an insured contractor instead for $3,600, and the soil test during excavation found a small leak that was caught and handled early. A full spill cleanup in a coastal area like Shediac can run past $50,000 once contaminated soil starts getting trucked away. His extra $1,800 bought him a working safety net, and he needed it.
-
 The pattern is simple. The companies that cost a bit more usually cost more because they're carrying real coverage. The bargain quotes are often bargains because someone else, meaning you, is carrying the risk.
 
 ## Get the Price in Writing: What a Real Estimate Includes
 
 Never accept a number over the phone as final. A serious company either visits your property or asks detailed questions first, then puts the price in writing with the scope spelled out.
 
-Diane in Riverview found out why. Her insurer flagged her 28-year-old tank, and her first quote was $1,150, which sounded great. On the day of the job, the price started growing. Draining the remaining oil was extra. Disposal was extra. The disconnection fee appeared out of nowhere. She paid $2,300, double the quote. Her neighbour used a different company for a nearly identical tank, paid $1,600 flat off a written estimate, and got a disposal receipt for her records. Same street, same job, very different experience.
+A low number over the phone can grow on the day of the job once draining the remaining oil, disposal or a disconnection fee gets added. A written estimate that names those items avoids the surprise.
 
 Here's what typical jobs run in Greater Moncton, and what the written quote should actually include:
 
@@ -64,7 +62,7 @@ Here's what typical jobs run in Greater Moncton, and what the written quote shou
 | Tank replacement | $3,500 to $6,400 | New tank, stand or pad, lines and fittings, old tank disposal |
 | Emergency leak response | Varies by spill size | Pump-out, containment, and a clear next-step plan |
 
-If a quote lands well below these ranges, don't celebrate yet. Ask what's excluded. Common gaps are disposal fees, pumping out leftover oil, permit costs on buried tanks, and patching the wall where the fill pipe came out. We break the numbers down further in our guide to [oil tank removal cost](/blog/oil-tank-removal-cost/).
+If a quote lands well below these ranges, don't celebrate yet. Ask what's excluded. Common gaps are disposal fees, pumping out leftover oil, permit costs on buried tanks, and patching the wall where the fill pipe came out. We break the numbers down further in our guide to [oil tank removal cost](/oil-tank-replacement-cost/).
 
 Three specific questions to ask about any estimate:
 
@@ -72,7 +70,7 @@ Three specific questions to ask about any estimate:
 2. **Does this include disposal, and do I get a receipt?** The receipt matters for insurance and resale. No receipt, no deal.
 3. **What happens to the oil left in my tank?** Usable oil can often be transferred to your new tank or credited. It shouldn't just vanish.
 
-A free written estimate takes us a day or two to turn around. [Request one here](/#contact) and compare it line by line against anyone else's.
+[Request a free written estimate here](/#contact) and compare it line by line against anyone else's.
 
 ## How a Good Oil Tank Removal Contractor Handles the Job Itself
 
@@ -82,7 +80,7 @@ Once the paperwork questions check out, ask about the actual work. The answers t
 
 **What do you do if you find a leak?** This is the question that separates pros from pretenders. The right answer involves stopping, containing, assessing, and being straight with you about reporting obligations. In New Brunswick, spills must be reported, and federal environmental rules can apply too. [Environment and Climate Change Canada](https://www.canada.ca/en/environment-climate-change.html) and the province both take petroleum releases seriously. A contractor who says "we'd just bury it and keep going" is inviting you into a legal problem.
 
-**Have you done buried tanks?** Underground tanks are a different animal. They involve excavation, soil assessment, and sometimes an environmental consultant. Peter in Salisbury had his above-ground tank replaced for $3,400 all-in, a new double-bottom tank on a fresh pad with new lines, done in one day. His brother-in-law in Memramcook had a buried tank, and that job took two days, an excavator, and soil samples. Both jobs went fine, but only because the contractor knew which job was which. If you have an underground tank, ask specifically about that experience, and read up on the process before you call anyone. Our [oil tank removal service](/oil-tank-removal-moncton/) covers both.
+**Have you done buried tanks?** Underground tanks are a different animal. They involve excavation, soil assessment, and sometimes an environmental consultant. A buried tank job is a bigger job than an above-ground swap, and the contractor needs to know which one they're quoting. If you have an underground tank, ask specifically about that experience, and read up on the process before you call anyone. Our [oil tank removal service](/oil-tank-removal-moncton/) covers both.
 
 **Who does the work?** Some companies sell the job and subcontract it to whoever's available. That's not automatically bad, but you deserve to know whose boots will be on your property and whether they're covered by the same insurance you just asked about.
 
@@ -102,7 +100,7 @@ None of these alone proves someone's a crook. Two or three together is a pattern
 
 Here's the boring truth: a well-run tank job is uneventful. You get a written estimate with a real scope. Someone shows up when they said they would. The tank comes out or goes in, the site gets cleaned up, and you get a folder with your receipt, your disposal record, and any inspection paperwork your insurer wants.
 
-That's the standard to hold every company to, including us. We serve all of Greater Moncton and Southeast New Brunswick, and every estimate is free and in writing. If your tank is actively leaking, don't wait on quotes at all. Shut off what you can safely reach, keep people and pets away, and call our 24/7 emergency line at [(506) 806-0900](tel:+15068060900) right away. For everything else, [get your free written estimate](/#contact) and take your time comparing it. We're confident about how that comparison goes.
+That's the standard to hold every company to, including us. We serve all of Greater Moncton and Southeast New Brunswick, and every estimate is free and in writing. If your tank is actively leaking, don't wait on quotes at all. Shut off what you can safely reach, keep people and pets away, and call [(506) 806-0900](tel:+15068060900) right away. For everything else, [get your free written estimate](/#contact) and take your time comparing it.
 
 ## Frequently Asked Questions
 

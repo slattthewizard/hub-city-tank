@@ -19,15 +19,15 @@ faq:
   - question: "Can you move a tank that still has oil in it?"
     answer: "No, and you shouldn't let anyone try. A partly full 910 litre tank weighs several hundred kilograms, the sloshing weight makes it dangerous to handle, and stressing a full tank risks a spill that can cost more to clean up than a whole new heating system. The oil gets pumped out first, the tank gets moved empty, and the fuel goes back in after the leak check. It also gives your technician a chance to spot water and sludge before they reach your burner."
 ---
-You're planning a new deck, and your oil tank is sitting exactly where the stairs need to go. Or maybe your oil delivery driver just told you he can't reach the fill pipe anymore because of the new fence. Whatever put the idea in your head, you're now asking the same question we hear every spring in Greater Moncton: can you actually move this thing?
+You're planning a new deck, and your oil tank is sitting exactly where the stairs need to go. Or maybe your oil delivery driver just told you he can't reach the fill pipe anymore because of the new fence. Whatever put the idea in your head, you're now asking a common question in Greater Moncton: can you actually move this thing?
 
-The short answer is yes, moving an oil tank is possible, and it's done all the time. The longer answer is that it's a fuel system job, not a furniture job. There are code rules about where the tank can go, real risks if it's done wrong, and a surprisingly common situation where moving the tank costs almost as much as replacing it. This article walks through all of it, with real numbers from jobs around Moncton, Dieppe, Riverview, and out along the Shediac road.
+The short answer is yes, moving an oil tank is possible, and it's done all the time. The longer answer is that it's a fuel system job, not a furniture job. There are code rules about where the tank can go, real risks if it's done wrong, and a surprisingly common situation where moving the tank costs almost as much as replacing it. This article walks through all of it, with typical numbers for Moncton, Dieppe, Riverview, and out along the Shediac road.
 
-If you'd rather just get a straight answer for your own yard, [request a free written estimate](/#contact) or call us at [(506) 806-0900](tel:+15068060900). We'll tell you honestly whether your tank is worth moving.
+If you'd rather just get a straight answer for your own yard, [send a request](/#contact) or call [(506) 806-0900](tel:+15068060900) to find out whether your tank is worth moving.
 
 ## Why Homeowners End Up Moving an Oil Tank
 
-Nobody wakes up wanting to relocate a 910 litre steel tank. Something forces the issue. Here are the reasons we see most often in Southeast New Brunswick.
+Nobody wakes up wanting to relocate a 910 litre steel tank. Something forces the issue. Here are the most common reasons in Southeast New Brunswick.
 
 Renovations top the list. Decks, additions, garages, and heat pump installs all compete for the same strip of wall where the tank usually lives. Snow and ice are a close second. A tank parked under the drip line of a metal roof takes a beating every winter, and a falling ice sheet can shear off a fill pipe or dent the tank shell.
 
@@ -35,7 +35,7 @@ Then there's delivery access. Fuel trucks carry a long hose, but they can't stre
 
 Insurance letters cause a lot of these calls too. Some insurers flag tanks that sit too close to a property line, a window, or a heat source, and they give you a deadline to fix it.
 
-Marc in Shediac hit two of these at once last summer. His tank sat where his new garage slab needed to go, and it was catching salt spray off the road on top of that. We moved his 8-year-old tank about 5 metres to the sheltered side of the house, built a new patio stone base, and re-ran the fill, vent, and oil line. Total bill: $1,350. His tank was young enough and clean enough that moving it made complete sense.
+Sometimes two of these hit at once: a tank sits where a new garage slab needs to go and also catches salt spray off the road. A young, clean tank is a good candidate for a move to a sheltered side of the house on a new patio stone base, with the fill, vent, and oil line re-run.
 
 ## Can You Legally Move an Oil Tank in New Brunswick?
 
@@ -49,15 +49,15 @@ The code and good practice control things like:
 - **Protection.** The tank should be protected from falling snow and ice, and from vehicles if it sits near a driveway.
 - **Oil line routing.** A relocated tank almost always needs a new or extended oil supply line, and modern practice calls for protected, sleeved line.
 
-Your insurance company also gets a vote. Most insurers want to know when a tank is moved or reinstalled, and many will ask for documentation from the installer. Skipping that paperwork can bite you hard later, because insurers can deny an oil leak claim on a tank that was moved off the books. We covered the wider rulebook in our guide to [NB oil tank regulations](/blog/nb-oil-tank-regulations/).
+Your insurance company also gets a vote. Most insurers want to know when a tank is moved or reinstalled, and many will ask for documentation from the installer. Skipping that paperwork can bite you hard later, because insurers can deny an oil leak claim on a tank that was moved off the books. The wider rulebook is covered in the guide to [NB oil tank regulations](/blog/nb-oil-tank-regulations/).
 
-For the environmental side of why the rules are strict, the New Brunswick [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) handles spill response in the province, and the federal government publishes standards for [storage tank systems](https://www.canada.ca/en/environment-climate-change/services/managing-pollution/storage-tank-systems.html) that shaped the codes we work under. One leaking residential tank can contaminate soil and groundwater and trigger a cleanup that runs into six figures.
+For the environmental side of why the rules are strict, the New Brunswick [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) handles spill response in the province, and the federal government publishes standards for [storage tank systems](https://www.canada.ca/en/environment-climate-change/services/managing-pollution/storage-tank-systems.html) that shaped the codes. One leaking residential tank can contaminate soil and groundwater and trigger a cleanup that runs into six figures.
 
 ## What Moving an Oil Tank Actually Involves
 
 Here's the honest sequence for a typical outdoor tank relocation, so you know what you're paying for.
 
-**1. Condition check first.** Before anything gets disconnected, the tank has to earn the move. We check the age stamp, the bottom seam, the legs, and the paint for blistering or weeping. A tank that's marginal where it sits will not get better by being tipped, dragged, and set down again. If you're not sure how old yours is, the date is usually findable, and [tank age matters more than anything else](/blog/how-long-do-oil-tanks-last/) in this decision.
+**1. Condition check first.** Before anything gets disconnected, the tank has to earn the move. Check the age stamp, the bottom seam, the legs, and the paint for blistering or weeping. A tank that's marginal where it sits will not get better by being tipped, dragged, and set down again. If you're not sure how old yours is, the date is usually findable, and [tank age matters more than anything else](/blog/how-long-do-oil-tanks-last/) in this decision.
 
 **2. Pump out the oil.** A 910 litre tank with even half a fill weighs several hundred kilograms and cannot be moved safely. The oil gets pumped into a transfer tank, and this is also where sludge shows up. Stirring up years of settled sludge and water is a real risk of relocation, and it's why some furnaces act up right after a tank gets disturbed.
 
@@ -67,13 +67,13 @@ Here's the honest sequence for a typical outdoor tank relocation, so you know wh
 
 **5. Set, re-pipe, and reconnect.** The tank goes on its stand, the fill and vent get re-run to the new location, and a new oil line gets routed and sleeved to the burner.
 
-**6. Leak check, bleed, and fire the burner.** Every joint gets checked, the line gets bled of air, and the furnace or boiler gets run and confirmed before we leave.
+**6. Leak check, bleed, and fire the burner.** Every joint gets checked, the line gets bled of air, and the furnace or boiler gets run and confirmed before the job is done.
 
-Now the safety part, and we mean this. Moving the empty tank shell a short distance is muscle work, but everything on either side of that is fuel system work. Pumping oil, breaking fittings, running new line, and bleeding a burner are jobs for a licensed technician. We've been called to more than one basement that smelled like a fuel depot because a well-meaning homeowner cracked a flare fitting and "snugged it back up." If you smell oil at any point, stop and call. Our emergency line at [(506) 806-0900](tel:+15068060900) answers 24/7.
+Now the safety part. Moving the empty tank shell a short distance is muscle work, but everything on either side of that is fuel system work. Pumping oil, breaking fittings, running new line, and bleeding a burner are jobs for a licensed technician. A well-meaning homeowner who cracks a flare fitting and "snugs it back up" can leave a basement smelling like a fuel depot. If you smell oil at any point, stop and call [(506) 806-0900](tel:+15068060900).
 
 ## Oil Tank Relocation Cost in Greater Moncton
 
-Every yard is different, but here's what relocation work typically runs in our service area. All prices are in Canadian dollars and assume a tank in good, moveable condition.
+Every yard is different, but here's what relocation work typically runs in Greater Moncton. All prices are in Canadian dollars and assume a tank in good, moveable condition.
 
 | Job | Typical cost (CAD) | What's included |
 |---|---|---|
@@ -85,13 +85,13 @@ Every yard is different, but here's what relocation work typically runs in our s
 
 A few things push jobs toward the high end. Long oil line runs, concrete work, tight access for equipment, and winter conditions all add cost. So does discovering mid-job that the tank bottom is thinner than anyone hoped.
 
-Denise in Riverview is the cautionary tale we share most. She wanted her tank moved out from under her back stairs before a deck rebuild, and the relocation quote came in at $1,500. But her tank was 23 years old with rust freckles along the bottom seam. Moving it would have meant spending $1,500 to reinstall a tank her insurer was likely to flag within a couple of years anyway. She put that money toward a new tank instead, installed at the better spot from day one, for $3,800 all in. Two years later the deck is built and the insurance renewal was boring, which is exactly what you want.
+The cautionary case is an old tank with rust freckles along the bottom seam. Spending a relocation fee to reinstall a 23-year-old tank that an insurer is likely to flag within a couple of years is money poorly spent. Putting that money toward a new tank, installed at the better spot from day one, avoids paying twice.
 
-If your math is heading the same direction, our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) includes removal and disposal of the old tank, so you're not paying for the move twice.
+If your math is heading the same direction, see [oil tank replacement in Moncton](/oil-tank-replacement-moncton/), and ask whether removal and disposal of the old tank are included so you're not paying for the move twice.
 
 ## When Moving the Tank Isn't Worth It
 
-Here's the honest filter we apply before quoting any relocation.
+Here's an honest filter to apply before paying for any relocation.
 
 **Age.** If the tank is past 15 years, moving it is usually money down the drain. Steel tanks corrode from the inside out, insurers get twitchy about older tanks, and a reinstalled old tank doesn't reset anyone's clock. You'd be paying skilled-trade rates to relocate a liability.
 
@@ -101,7 +101,7 @@ Here's the honest filter we apply before quoting any relocation.
 
 **The math.** When a relocation quote passes about 40 percent of replacement cost on an older tank, replacement almost always wins. You get a new tank, a fresh warranty, a documented install at the right spot, and an insurer that's happy.
 
-Paul in Salisbury ran into the paperwork problem. He bought his place in 2023 with an undocumented indoor tank and wanted it moved to the other end of the basement during a reno. His insurer wouldn't commit to covering the tank after a move because nobody could prove its age. He opted for a new outdoor double-wall tank at $4,400 installed, and we handled the [old tank removal](/oil-tank-removal-moncton/) as part of the job. His words at the end: "Should've just done this first."
+The paperwork problem is common with an undocumented indoor tank that someone wants moved during a reno. If nobody can prove its age, the insurer may not commit to covering the tank after a move, and a new tank plus [old tank removal](/oil-tank-removal-moncton/) can be the simpler route.
 
 ## Picking the Right New Spot for Your Tank
 
@@ -114,9 +114,9 @@ If you're going to move a tank, or install a new one at a better location, choos
 - **Sheltered from salt if you're coastal.** In Shediac and along the strait, road spray and sea air chew through tank paint faster than people expect.
 - **Visible.** You want to be able to see the gauge and spot a drip early, not hide the tank behind a shed.
 
-One more thing worth knowing: a good chunk of "move my tank" calls turn into a bigger conversation, because the best new spot is sometimes inside the basement instead of out in the weather, or the other way around. Each option has trade-offs for lifespan, smell, and winter reliability, and we've laid those out in our comparison of [indoor versus outdoor oil tanks](/blog/indoor-vs-outdoor-oil-tank/).
+One more thing worth knowing: a good chunk of "move my tank" calls turn into a bigger conversation, because the best new spot is sometimes inside the basement instead of out in the weather, or the other way around. Each option has trade-offs for lifespan, smell, and winter reliability, and the trade-offs are laid out in the comparison of [indoor versus outdoor oil tanks](/blog/indoor-vs-outdoor-oil-tank/).
 
-Ready for a real number instead of a range? [Get your free written estimate](/#contact) or call [(506) 806-0900](tel:+15068060900). We'll look at the tank, the yard, and the paperwork, and tell you straight whether moving an oil tank makes sense at your place or whether that money belongs in a new tank at the right spot.
+Ready for a real number instead of a range? [Send a request](/#contact) or call [(506) 806-0900](tel:+15068060900) to find out whether moving an oil tank makes sense at your place or whether that money belongs in a new tank at the right spot.
 
 ## Frequently Asked Questions
 

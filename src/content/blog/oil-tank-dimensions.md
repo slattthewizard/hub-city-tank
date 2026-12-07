@@ -112,7 +112,7 @@ Most of the time, the right capacity is close to whatever you have now, since th
 
 If you know your current tank's litres from its label, that's the best starting point. If the label is faded or missing, the dimensions give a clue: a steel oblong tank 47 inches tall and 60 inches long matches Granby's 910 litre size, though older tanks from other makers can differ.
 
-When you're ready to see what will fit your basement, crawl space or side yard, call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate. We cover Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville and the rest of Westmorland, Albert and Kent counties. Ask for the new tank's real dimensions on the estimate, not just its capacity. You can see how a typical swap runs on our [oil tank replacement page](/oil-tank-replacement-moncton/).
+When you're ready to see what will fit your basement, crawl space or side yard, call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate. The service area is Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville and the rest of Westmorland, Albert and Kent counties. Ask for the new tank's real dimensions on the estimate, not just its capacity. You can see how a typical swap runs on our [oil tank replacement page](/oil-tank-replacement-moncton/).
 
 ## Frequently Asked Questions
 

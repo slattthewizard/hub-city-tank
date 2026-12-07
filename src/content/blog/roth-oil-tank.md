@@ -21,13 +21,13 @@ faq:
   - question: "Is a Roth tank worth the extra cost over steel or fibreglass?"
     answer: "It depends on where the tank sits and how long you'll stay. Tight basements, outdoor and coastal spots, and owners planning to stay many years tend to favour a double wall tank like the Roth. A dry indoor basement in a house you're selling soon often doesn't need the extra spend. The comparisons linked above walk through it side by side."
   - question: "Is Hub City Tank Co a Roth dealer?"
-    answer: "No. We're not a dealer or distributor for Roth or any other tank maker. We quote each replacement on its own merits rather than pushing one manufacturer, and if a Roth is on the table, we'll tell you what its warranty needs from the installer so you can check it before you sign."
+    answer: "No. Hub City Tank Co is not a dealer or distributor for Roth or any other tank maker. If a Roth is on the table, check what its warranty needs from the installer before you sign."
 ---
 If a quote for your oil tank replacement lists a "Roth" tank and you've never heard the name, here's the short version. Roth makes a double wall oil tank: a plastic inner tank that can't rust, sitting inside a galvanized steel outer tank built to catch anything the inner tank ever loses. Along with Granby, it's one of the brand names you're likely to see on a replacement quote in this part of New Brunswick.
 
-This piece stays on the Roth brand itself: how the tank is built, the sizes Roth lists, what the manufacturer's own warranty says, and where it makes sense in a Moncton basement or an outdoor spot in Shediac or Riverview. For the head to head against Granby, we've already written that comparison, so we'll link to it rather than repeat it.
+This piece stays on the Roth brand itself: how the tank is built, the sizes Roth lists, what the manufacturer's own warranty says, and where it makes sense in a Moncton basement or an outdoor spot in Shediac or Riverview. For the head to head against Granby, see the separate comparison linked below.
 
-Call [(506) 806-0900](tel:+15068060900) if you want a straight answer about your own tank, or a free written estimate that names the brand, the size, and the price.
+Call [(506) 806-0900](tel:+15068060900) if you want to ask about your own tank or an estimate that names the brand, the size, and the price.
 
 ## How a Roth tank is built
 
@@ -39,7 +39,7 @@ Around that inner tank sits a weld-free galvanized steel outer tank. Roth says t
 - All connections on top. There are no fittings below the oil line, so a weeping fitting can't drain the tank from underneath.
 - Light weight. Roth says its tanks are up to 50 percent lighter than conventional steel tanks, which matters on a narrow basement stair.
 
-That's the whole idea behind the brand. It doesn't try to make steel resist rust better. It takes the rusting part out of the oil's path and gives any failure somewhere safe to go. We go deeper on how containment works, and who needs it, in our guide to [double wall oil tanks](/blog/double-wall-oil-tanks/).
+That's the whole idea behind the brand. It doesn't try to make steel resist rust better. It takes the rusting part out of the oil's path and gives any failure somewhere safe to go. Our guide to [double wall oil tanks](/blog/double-wall-oil-tanks/) goes deeper on how containment works, and who needs it.
 
 ## Roth tank sizes and dimensions
 
@@ -61,7 +61,7 @@ The 1000L is the closest match to the 910 litre tank most Southeast New Brunswic
 
 ## What the Roth warranty says
 
-Roth's product page advertises a 30 year warranty "with 10 years insurance, $2 million clean up policy," and adds that the 30 years applies when the tank is installed by a Roth Certified Installer. The full terms are in Roth's [limited warranty certificate](https://www.roth-america.com/app/uploads/2021/02/Warranty-Roth-DWT-Heating.pdf), which says it's valid for tanks installed in the United States and Canada on or after January 1, 2012. This is Roth's warranty, backed by Roth, not a promise we make.
+Roth's product page advertises a 30 year warranty "with 10 years insurance, $2 million clean up policy," and adds that the 30 years applies when the tank is installed by a Roth Certified Installer. The full terms are in Roth's [limited warranty certificate](https://www.roth-america.com/app/uploads/2021/02/Warranty-Roth-DWT-Heating.pdf), which says it's valid for tanks installed in the United States and Canada on or after January 1, 2012. This is Roth's warranty, backed by Roth.
 
 Here's what the certificate says, in plain terms:
 
@@ -74,7 +74,7 @@ Here's what the certificate says, in plain terms:
 
 Two things follow from that. First, ask whoever quotes your job whether they're a Roth Certified Installer, and get it in writing. Second, make sure the warranty certificate is filled in, sent back, and a copy kept with your house papers. An insurer or a buyer's lawyer asking about the tank years from now will want to see it, and a warranty nobody registered is hard to use.
 
-The warranty covers the tank, not the installation around it. The stand, the lines, the fill and vent, and where the tank sits all fall under the installation code, which we cover in our guide to [CSA B139 oil tank rules](/blog/csa-b139-oil-tank-code/).
+The warranty covers the tank, not the installation around it. The stand, the lines, the fill and vent, and where the tank sits all fall under the installation code, covered in our guide to [CSA B139 oil tank rules](/blog/csa-b139-oil-tank-code/).
 
 ## Where a Roth tank fits in a Moncton area home
 
@@ -90,13 +90,13 @@ Where a Roth makes less sense: a dry basement in a house you plan to sell within
 
 ## What a Roth tank costs installed
 
-We're not a Roth dealer and we don't sell tanks on their own, only as part of an [oil tank replacement in Moncton](/oil-tank-replacement-moncton/), so there's no "tank only" price here. What we can tell you is where a Roth job sits in our published pricing.
+Tanks are usually priced as part of an [oil tank replacement in Moncton](/oil-tank-replacement-moncton/), so there's no "tank only" price here. What follows is where a Roth job sits in the published pricing.
 
-A Roth replacement is a full swap: the old tank drained and hauled away, the new tank set, lines and filter connected, and any usable oil moved over. On our [oil tank replacement cost](/oil-tank-replacement-cost/) page, a full swap runs $3,500 to $6,400. Where a given Roth job lands in that range depends on the model, indoors or outdoors, how hard the old tank is to get out, and whether the stand or pad needs work first. A tight basement stairwell or a patio stone base that needs rebuilding pushes toward the top of the range no matter which brand goes in.
+A Roth replacement is a full swap: the old tank drained and hauled away, the new tank set, lines and filter connected, and any usable oil moved over. On the [oil tank replacement cost](/oil-tank-replacement-cost/) page, a full swap runs $3,500 to $6,400. Where a given Roth job lands in that range depends on the model, indoors or outdoors, how hard the old tank is to get out, and whether the stand or pad needs work first. A tight basement stairwell or a patio stone base that needs rebuilding pushes toward the top of the range no matter which brand goes in.
 
 If your current tank already has a wet spot, a strong oil smell, or a driver has refused to fill it, don't wait on comparing brands. Have someone look at what you have now before you pick what replaces it.
 
-When you're ready for real numbers instead of a brand name on a page, call [(506) 806-0900](tel:+15068060900) for a free written estimate. We'll tell you plainly whether a Roth suits your basement, your outdoor spot, and your budget better than the alternatives, and put the price on paper.
+When you're ready for real numbers instead of a brand name on a page, call [(506) 806-0900](tel:+15068060900) to ask about an estimate and whether a Roth suits your basement, your outdoor spot, and your budget better than the alternatives.
 
 ## Frequently Asked Questions
 
@@ -122,4 +122,4 @@ It depends on where the tank sits and how long you'll stay. Tight basements, out
 
 ### Is Hub City Tank Co a Roth dealer?
 
-No. We're not a dealer or distributor for Roth or any other tank maker. We quote each replacement on its own merits rather than pushing one manufacturer, and if a Roth is on the table, we'll tell you what its warranty needs from the installer so you can check it before you sign.
+No. Hub City Tank Co is not a dealer or distributor for Roth or any other tank maker. If a Roth is on the table, check what its warranty needs from the installer before you sign.

@@ -13,7 +13,7 @@ faq:
   - question: "Can I inspect a buried oil tank myself?"
     answer: "Not really, and please don't dig around one to try. With a buried tank you're limited to indirect signs: unexplained fuel use, oil smells outside, dead grass over the tank area, or water showing up in your fuel. If your property has or might have a buried tank, get a professional assessment, because buried tanks are the highest-risk category for expensive contamination."
   - question: "What should I do if my tank fails the checklist in the middle of winter?"
-    answer: "Call right away rather than waiting for spring, because a failing tank with a full load of oil and freeze-thaw cycles working on it is a bad combination. Tank replacements happen year-round in New Brunswick, including January. If the tank is actively leaking, treat it as an emergency, get a container or absorbent pads under the drip, and use the 24/7 line instead of booking a regular appointment."
+    answer: "Call right away rather than waiting for spring, because a failing tank with a full load of oil and freeze-thaw cycles working on it is a bad combination. Tank replacements happen year-round in New Brunswick, including January. If the tank is actively leaking, treat it as an emergency, get a container or absorbent pads under the drip, and call (506) 806-0900 instead of booking a regular appointment."
   - question: "Does my insurance company really care about the results?"
     answer: "Very much so. Most insurers in New Brunswick ask about tank age, material and location, and many will decline renewal or demand replacement once a steel tank passes 15 to 20 years. Keeping dated photos from your twice-yearly checks gives you proof of maintenance, and knowing your tank's condition turns an insurance letter into a scheduling question instead of a panic."
   - question: "My tank looks fine but it's 18 years old. Should I still worry?"
@@ -74,15 +74,11 @@ Not every flag on the checklist means your tank is finished. Here's an honest tr
 
 Two things jump out of that table. First, everything above the last two rows is cheap to fix. Second, the difference between "blistering seam" and "oil on the ground" is mostly time, which is exactly what a twice-yearly check buys you. A planned [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) happens on your schedule at a price you can budget for. A spill is neither.
 
-## Three Quick Stories from Around Greater Moncton
+## Why Small Findings Are Worth Acting On
 
-**Denise in Riverview** ran through a checklist like this one last October and noticed a damp shadow under her filter canister. She wasn't sure it was anything, but she called it in anyway. It turned out to be a weeping gasket, fixed for $220. Left dripping all winter, that oil would have soaked into the concrete under her basement stairs, and even minor indoor contamination routinely costs thousands to remediate.
+A damp shadow under the filter canister is often just a weeping gasket, and left dripping all winter it can soak into the concrete under the stairs. A tank leaning on washed-out patio stones pulls sideways on its oil line, and a snapped line with a full tank behind it is the classic recipe for a five-figure cleanup. Blistering along the bottom seam, especially on a coastal tank where salt air is hard on steel, is a reason to book a planned replacement rather than wait for an emergency one in February.
 
-**Marc in Memramcook** caught his outdoor tank leaning after a soggy fall. The patio stones under one leg had washed out, and the tank was pulling sideways on its oil line. Re-setting it on a proper base cost him about $450. Had he waited for a full 900-litre delivery plus a January freeze-thaw cycle, that strained line could have snapped, and a burst line with a full tank behind it is the classic recipe for a five-figure cleanup.
-
-**Joan in Shediac** found blistering along the bottom seam of her 14-year-old tank during a spring check. Salt air is hard on steel out on the coast, and her insurer had already been asking about the tank's age. She booked a replacement for $3,400 in September, on her schedule, with her choice of tank. A neighbour with the same vintage tank waited, lost heat in a February cold snap, and paid a premium for an emergency swap plus two nights in a hotel.
-
-Same checklist, three different problems, all caught while they were still cheap.
+The same checklist catches all three problems while they are still cheap.
 
 ## When to Stop DIY and Call a Professional
 
@@ -98,7 +94,7 @@ Stop and call a licensed professional right away if you find any of these:
 
 Don't tighten fittings yourself, don't patch a weep with epoxy or a magnet kit from the hardware store, and never try to drain or move a tank on your own. Heating oil installations in New Brunswick fall under the CSA B139 code for good reason, and DIY repairs on a failing tank tend to turn small leaks into big ones. If oil has already reached soil or water, you're also legally required to report the spill to the province.
 
-If you've found something that scares you, don't sit on it overnight. Our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) line runs 24/7 for exactly this situation, or you can [request a free estimate](/#contact) for anything less urgent and we'll get back to you fast.
+If you've found something that scares you, don't sit on it overnight. See [leaking oil tank help](/emergency-oil-tank-service-moncton/) for exactly this situation and call [(506) 806-0900](tel:+15068060900), or [request a free estimate](/#contact) for anything less urgent.
 
 ## How Often Should You Run This Oil Tank Inspection Checklist?
 
@@ -118,7 +114,7 @@ Not really, and please don't dig around one to try. With a buried tank you're li
 
 ### What should I do if my tank fails the checklist in the middle of winter?
 
-Call right away rather than waiting for spring, because a failing tank with a full load of oil and freeze-thaw cycles working on it is a bad combination. Tank replacements happen year-round in New Brunswick, including January. If the tank is actively leaking, treat it as an emergency, get a container or absorbent pads under the drip, and use the 24/7 line instead of booking a regular appointment.
+Call right away rather than waiting for spring, because a failing tank with a full load of oil and freeze-thaw cycles working on it is a bad combination. Tank replacements happen year-round in New Brunswick, including January. If the tank is actively leaking, treat it as an emergency, get a container or absorbent pads under the drip, and call (506) 806-0900 instead of booking a regular appointment.
 
 ### Does my insurance company really care about the results?
 

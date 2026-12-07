@@ -21,7 +21,7 @@ faq:
 ---
 You spotted a dark drip under your oil tank this morning, and now you're standing in the basement asking the question every homeowner asks first: can a leaking oil tank be repaired? It feels like the answer should be yes. We patch tires, roofs, and rusty half-tons all over Southeast New Brunswick, so why not a steel tank?
 
-Here's the honest answer from people who look at leaking tanks across Greater Moncton every week. If the tank shell itself is leaking, the answer is almost always no. But not every drip is actually a tank leak, and knowing the difference can be worth thousands of dollars. This guide walks through what can be fixed, what can't, what each path really costs, and what to do in the next hour if oil is dripping right now.
+Here's the honest answer. If the tank shell itself is leaking, the answer is almost always no. But not every drip is actually a tank leak, and knowing the difference can be worth thousands of dollars. This guide walks through what can be fixed, what can't, what each path really costs, and what to do in the next hour if oil is dripping right now.
 
 ## The Short Answer: Nobody Reputable Will Patch a Leaking Tank Shell
 
@@ -33,7 +33,7 @@ Second, there's no approved way to do it. CSA B139, the Canadian installation co
 
 Third, the stakes are lopsided. A typical residential tank holds around 910 litres of furnace oil. A patch that fails at 2 a.m. in January can turn a $60 fix into a cleanup bill bigger than a new car.
 
-If your tank is actively dripping right now, don't wait to finish this article. Slide a metal pan or bucket under the drip and call our 24/7 emergency line at [(506) 806-0900](tel:+15068060900). A slow weep on Friday can be a basement full of oil fumes by Monday, and the earlier we catch it, the cheaper it stays.
+If your tank is actively dripping right now, don't wait to finish this article. Slide a metal pan or bucket under the drip and call [(506) 806-0900](tel:+15068060900). A slow weep on Friday can be a basement full of oil fumes by Monday, and the earlier we catch it, the cheaper it stays.
 
 ## Why a Leaking Oil Tank Usually Can't Be Repaired
 
@@ -47,13 +47,13 @@ Now picture what a patch actually does. That pinhole is simply the thinnest poin
 
 Welding is off the table too. A used oil tank is full of flammable vapour, and putting a torch to it is genuinely dangerous even for professionals. No sane welder in Westmorland County will touch a residential tank that has held furnace oil.
 
-Marc in Riverview learned the arithmetic the hard way. Two winters back he found a damp spot on the bottom of his 15-year-old tank, picked up a $28 epoxy stick at the hardware store, and pressed it over the weep. It held for about six weeks. Then a February cold snap came through, the patch let go overnight, and roughly 250 litres of furnace oil spread across his basement floor and soaked into the concrete.
+Here is how a DIY patch typically ends. An epoxy stick from the hardware store pressed over a weep can hold for a few weeks. Then a February cold snap comes through, the patch lets go overnight, and hundreds of litres of furnace oil spread across the basement floor and soak into the concrete. The insurer may then deny the claim because the tank had a visible DIY repair on it.
 
-His cleanup bill passed $19,000, and his insurer denied the claim because the tank had a visible DIY repair on it. A new tank, installed, would have cost him about $3,400. That's the real answer to the repair question. It's not that a patch can't slow a drip for a while. It's that the downside runs 5 to 30 times the cost of doing it right.
+That's the real answer to the repair question. It's not that a patch can't slow a drip for a while. It's that the downside is many times the cost of doing it right.
 
 ## The Leaks That Actually Can Be Fixed
 
-Here's the good news, and it surprises a lot of people: a big share of the "leaking tanks" we get called about aren't leaking tanks at all.
+Here's the good news, and it surprises a lot of people: many "leaking tanks" aren't leaking tanks at all.
 
 Oil is sneaky. It creeps along the underside of the tank and drips off the lowest point, so the puddle often forms under the middle of the tank even when the leak started somewhere else entirely. Before you assume the worst, figure out where the oil is actually coming from. These parts fail far more often than the tank shell, and every one of them can be repaired or replaced legitimately:
 
@@ -65,13 +65,13 @@ Oil is sneaky. It creeps along the underside of the tank and drips off the lowes
 
 Repairs like these typically run $150 to $600 depending on parts and access, and most are an afternoon's work. The tank stays, your insurance stays, and you're done.
 
-Diane in Shediac is a good example. She got one of those insurance letters last fall, then spotted oil under her outdoor tank a week later and assumed she was looking at a full replacement. Our tech wiped everything dry, waited a few minutes, and watched the drip form at the filter cover gasket, not the tank. New filter, new gasket, one fitting snugged up: $260 all in. The tank passed inspection and her policy renewed without a fuss. Salt air along the Shediac coast is harder on fittings and filters than on tank shells, so coastal homes see this pattern a lot.
+A drip that looks like a tank leak is often a filter cover gasket. Wiping everything dry and watching where the oil reappears can show the source, and the fix may be a new filter, a new gasket and one fitting snugged up, with the tank itself sound. Salt air along the coast is harder on fittings and filters than on tank shells.
 
 The test is simple. Wipe the whole underside of the tank and every fitting completely dry with a rag, then check back every 15 minutes. If the first fresh bead of oil forms on the steel shell, a seam, or a weld, the tank is done. If it forms at the filter, valve, or a fitting, you likely have a cheap fix. If you can't tell, or the drip is faster than a bead every few minutes, stop there and call us at [(506) 806-0900](tel:+15068060900) rather than guessing.
 
 ## Repairing vs Replacing a Leaking Oil Tank: The Real Numbers
 
-Here's how the money usually shakes out in the Greater Moncton area. Prices are typical ranges in Canadian dollars, and every job gets a free written estimate before we touch anything.
+Here's how the money usually shakes out in the Greater Moncton area. Prices are typical ranges in Canadian dollars, and every job should start with a written estimate.
 
 | Option | Typical cost (CAD) | How long it lasts | The catch |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Here's how the money usually shakes out in the Greater Moncton area. Prices are 
 
 Look at the gap between the last two rows. That gap is the whole argument. Nobody enjoys spending three thousand and change on a tank, but it's the only option on the list that removes the risk instead of postponing it.
 
-Gerald in Salisbury went the sensible route last spring. His 16-year-old tank had a weep starting at the bottom seam, caught early during a furnace service. We quoted it the same afternoon: a new 910 litre double-bottom tank for $3,550 installed. The crew transferred his remaining oil, swapped the fittings and line connection, and had the old tank on the trailer before supper. His insurer renewed with no conditions, and the dated photos and paperwork went straight into his file.
+A weep caught early, say during a furnace service, lets you replace the tank on your own schedule, with dated photos and paperwork for your insurer.
 
 If your tank has reached that point, our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) covers the whole job, including oil transfer and disposal of the old tank. Want a number for your own setup before you decide anything? [Request a free written estimate](/#contact) and we'll put it on paper, no pressure attached.
 
@@ -96,7 +96,7 @@ If you're reading this with a drip in progress, here's the order of operations. 
 3. **Ventilate.** Crack a window or run a fan pushing air out. Furnace oil fumes are unpleasant and hard on some people, though the oil itself is not explosive like gasoline.
 4. **Don't drain the tank yourself.** Home transfer attempts with pails and hand pumps are how small leaks become big spills.
 5. **Report it if oil has reached a floor drain, sump, or soil.** Spills in New Brunswick need to be reported to the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html), and reporting early works in your favour, not against you.
-6. **Call for help.** Our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) runs 24/7 for exactly this situation, and we can pump a failing tank down before it lets go.
+6. **Call for help.** Our [leaking oil tank help](/emergency-oil-tank-service-moncton/) page covers this situation, including pumping a failing tank down before it lets go. Call [(506) 806-0900](tel:+15068060900).
 
 For the full walkthrough, including what to photograph for insurance before anything gets cleaned up, see our guide on [what to do when your oil tank is leaking](/blog/oil-tank-leaking-what-to-do/).
 
@@ -110,7 +110,7 @@ Home insurers here pay close attention to oil tanks. Most ask the tank's age at 
 
 The bigger trap is what happens after a failure. Many policies exclude damage from gradual seepage, and a claim tied to a tank the homeowner knowingly patched is an easy denial. That's how people end up paying five-figure cleanup bills out of pocket. Our post on [whether insurance covers oil tank leaks](/blog/does-insurance-cover-oil-tank-leaks/) goes through the fine print, and it's worth ten minutes of your time if you heat with oil.
 
-So, can a leaking oil tank be repaired? If the leak is at a fitting, filter, valve, or line, yes, and it's usually cheap. If the leak is in the tank itself, the only real fix is a new tank, and everything else is borrowed time with your insurance on the line. Either way, the first step is the same: get honest eyes on it. Call [(506) 806-0900](tel:+15068060900) any hour, or [book a free written estimate](/#contact) and we'll tell you straight which kind of leak you've got, even when the answer is a $260 gasket instead of a new tank.
+So, can a leaking oil tank be repaired? If the leak is at a fitting, filter, valve, or line, yes, and it's usually cheap. If the leak is in the tank itself, the only real fix is a new tank, and everything else is borrowed time with your insurance on the line. Either way, the first step is the same: get honest eyes on it. Call [(506) 806-0900](tel:+15068060900), or [book a free written estimate](/#contact) and we'll tell you straight which kind of leak you've got, even when the answer is a $260 gasket instead of a new tank.
 
 ## Frequently Asked Questions
 

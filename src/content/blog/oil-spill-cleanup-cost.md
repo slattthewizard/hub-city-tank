@@ -11,15 +11,15 @@ subtitle: "One litre of spilled furnace oil can contaminate up to a million litr
 canonical: "https://hubcitytank.ca/blog/oil-spill-cleanup-cost/"
 faq:
   - question: "How much does it cost to clean up a small heating oil spill indoors?"
-    answer: "A small drip caught quickly on a concrete floor usually runs $500 to $2,500 for containment, absorbent cleanup, and disposal. The price climbs fast if oil reaches a floor drain, a sump, or a dirt floor, so treat even a small puddle as urgent. Shut the tank's outlet valve, ventilate, and get a professional in the same day."
+    answer: "A small drip caught quickly on a concrete floor usually runs $500 to $2,500 for containment, absorbent cleanup, and disposal. The price climbs fast if oil reaches a floor drain, a sump, or a dirt floor, so treat even a small puddle as urgent. Shut the tank's outlet valve, ventilate, and get a professional in right away."
   - question: "Does home insurance cover oil spill cleanup in New Brunswick?"
     answer: "Often yes, but only within limits. Most policies cover sudden and accidental escapes, while slow leaks can be denied as gradual damage, and some insurers require a specific oil endorsement. Check your policy wording and your tank's documented age before you need either one, because that's when the coverage is actually decided."
   - question: "Do I have to report a heating oil spill in New Brunswick?"
     answer: "Yes. Spills must be reported to the 24-hour environmental emergencies line at 1-800-565-1633, and the cleanup has to meet provincial standards. Reporting right away also strengthens your insurance claim, since it shows you acted responsibly from the first hour."
   - question: "What's the best way to avoid an oil spill cleanup bill entirely?"
-    answer: "Replace your tank before it fails, not after. Steel tanks in coastal New Brunswick typically last 15 to 25 years and corrode from the inside, so age matters more than appearance. A new installed tank costs $2,800 to $4,500, which is a rounding error next to a $58,000 dig-out."
+    answer: "Replace your tank before it fails, not after. Steel tanks in coastal New Brunswick typically last 15 to 25 years and corrode from the inside, so age matters more than appearance. A new installed tank costs $2,800 to $4,500, which is a rounding error next to a dig-out that can run to tens of thousands."
 ---
-One litre of spilled furnace oil can contaminate up to a million litres of groundwater. That single fact explains why the oil spill cleanup cost at a home can jump from a few hundred dollars to six figures faster than almost any other bill a homeowner will ever face. In Greater Moncton, we've seen cleanups wrap up for under $1,000, and we've heard about jobs on ordinary residential streets that blew past $200,000.
+One litre of spilled furnace oil can contaminate up to a million litres of groundwater. That single fact explains why the oil spill cleanup cost at a home can jump from a few hundred dollars to six figures faster than almost any other bill a homeowner will ever face. Cleanups can wrap up for under $1,000, and jobs on ordinary residential streets can blow past $200,000.
 
 Here's the good news up front. Most spills get caught early. Most are covered when the paperwork is in order. And every single one of them was preventable. This guide walks through real numbers for Moncton, Dieppe, Riverview, and the rest of Southeast New Brunswick, so you know what you're looking at before anyone quotes you anything.
 
@@ -36,11 +36,11 @@ Here's where the money actually goes:
 
 On top of all that, New Brunswick requires spills to be reported and cleaned up to provincial standards. You don't get to decide the mess is "good enough." Our post on [how to report an oil spill in NB](/blog/report-oil-spill-nb/) covers that side of things in detail.
 
-If you have oil leaking right now, stop price-shopping and act. Call our 24/7 line at [(506) 806-0900](tel:+15068060900) or head to our [emergency oil tank service](/emergency-oil-tank-service-moncton/) page. And if you're staring at a drip and not sure how bad it is, read [what to do when your oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) while you wait for help. The first hour matters more than anything else on this page.
+If you have oil leaking right now, stop price-shopping and act. Call [(506) 806-0900](tel:+15068060900) or head to our [leaking oil tank help](/emergency-oil-tank-service-moncton/) page. And if you're staring at a drip and not sure how bad it is, read [what to do when your oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) while you wait for help. The first hour matters more than anything else on this page.
 
 ## Oil Spill Cleanup Cost Ranges: From a Small Drip to a Full Dig-Out
 
-Every spill is different, but cleanup bills in the Maritimes tend to land in fairly predictable bands. Here's what we tell homeowners to expect:
+Every spill is different, but cleanup bills in the Maritimes tend to land in fairly predictable bands. Here's what to expect:
 
 | Spill situation | Typical cleanup cost (CAD) |
 |---|---|
@@ -73,19 +73,19 @@ One more thing about that table. The ranges overlap because the details matter e
 
 There's a human cost too. Bad indoor spills produce fumes strong enough that families sometimes have to move out for days or weeks while remediation runs. Heating oil odour clings to soft furnishings, and some families end up replacing couches, mattresses, and stored clothing on top of everything else. That's disruption no invoice line fully captures.
 
-## Three Southeast New Brunswick Spills and What They Cost
+## Why Timing and Tank Location Change the Bill
 
-Numbers in a table are one thing. Here's how they play out in real kitchens and basements around here.
+Numbers in a table are one thing. Here's how the same factors play out around a house.
 
-**Marcel in Memramcook** had a 25-year-old indoor tank in the basement of the family homestead. One Friday night the bottom seam let go and roughly 300 litres spread across the concrete floor. He smelled it Saturday morning, shut the outlet valve, and called for help right away. Because the floor was sound concrete with no drain, the crew contained it with absorbent material, pumped off the free oil, cleaned and sealed the slab, and hauled away the waste. Remediation came to $11,400, and a new double-wall tank added $3,400. His insurer covered the cleanup minus his $1,000 deductible. Painful weekend, manageable bill.
+A leak that lets go on a sound concrete floor with no drain nearby, and is caught right away, tends to stay at the low end of the table: contain it, pump off the free oil, clean and seal the slab, and haul away the waste.
 
-**Donna in Riverview** wasn't as lucky with timing. A pinhole on the back side of her outdoor tank dripped for most of a winter, hidden from view. She only noticed a wet, rainbow-sheened patch beside the foundation in late March. By then oil had worked down along the footing. The dig-out took four days, removed six truckloads of soil, and required soil testing on all sides of the hole. Final remediation bill: $58,000. Her policy had an oil escape endorsement her broker had added two years earlier, so insurance carried nearly all of it. Without that endorsement, she'd have been selling the house to pay for the yard.
+A pinhole on the back side of an outdoor tank can drip unseen for most of a winter. By the time a wet, rainbow-sheened patch shows up beside the foundation in spring, oil may have worked down along the footing, and the dig-out and soil testing move the bill into the high end of the table.
 
-**The Cormier family in Shediac** bought an older cottage-turned-home and had no idea a steel tank from the 1970s was still buried out back. They found it the hard way during a deck project, when the excavator bucket came up smelling like diesel. The old tank had been leaking slowly for years, and testing showed oil had migrated toward the property line and uncomfortably close to a neighbour's dug well. Their remediation ran past $160,000, insurance denied the claim because the contamination was historic and the tank was never disclosed, and the file ended up with lawyers. Buried tanks are the nightmare scenario, which is why the U.S. EPA runs an entire [underground storage tank program](https://www.epa.gov/ust) around exactly this risk.
+A forgotten buried tank is the nightmare scenario, because slow leaks over many years can migrate toward a property line or a neighbour's dug well, and insurers may deny claims for historic contamination. It's why the U.S. EPA runs an entire [underground storage tank program](https://www.epa.gov/ust) around exactly this risk.
 
-Three households, three very different bills, one common thread: the earlier the problem was found, the smaller the number.
+The common thread: the earlier the problem is found, the smaller the number.
 
-Worried about which story your own tank is heading toward? Call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate, or reach our 24/7 line any time oil is where it shouldn't be. We'd rather help you spend $3,500 once than watch you spend $58,000 twice.
+Worried about where your own tank is heading? Call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate, and call right away any time oil is where it shouldn't be.
 
 ## Who Pays: Insurance, the Province, or You
 
@@ -107,9 +107,9 @@ Look back at that cost table, then look at these three numbers.
 
 A yearly walk-around inspection of your tank, legs, line, and filter: free, takes ten minutes. A professional assessment when something looks off: the cost of a service call. A new double-wall tank, installed and inspected: $2,800 to $4,500.
 
-Every cleanup story in this article started with a tank that was past its best-before date. Steel tanks in our climate typically give 15 to 25 years, and they almost always rot from the inside out, which means the outside can look fine right up until the floor is wet. If your tank is pushing 20, or you can't prove its age, replacing it isn't an expense. It's the cheapest insurance you'll ever buy.
+Many cleanups start with a tank that was past its best-before date. Steel tanks in our climate typically give 15 to 25 years, and they almost always rot from the inside out, which means the outside can look fine right up until the floor is wet. If your tank is pushing 20, or you can't prove its age, replacing it isn't an expense. It's the cheapest insurance you'll ever buy.
 
-While you're doing that walk-around, know what you're looking for. A damp or oily patch on the ground under the tank, rust blisters along the bottom seam, a leg that's started to lean, an oily smell near the fill pipe, or a gauge reading that drops faster than your furnace can explain are all early warnings. Any one of them is worth a phone call the same week, not next season. Catching a weep before it becomes a leak is the difference between Marcel's bill and Donna's.
+While you're doing that walk-around, know what you're looking for. A damp or oily patch on the ground under the tank, rust blisters along the bottom seam, a leg that's started to lean, an oily smell near the fill pipe, or a gauge reading that drops faster than your furnace can explain are all early warnings. Any one of them is worth a phone call the same week, not next season. Catching a weep before it becomes a leak is the difference between a small bill and a large one.
 
 That's exactly the work we do at Hub City Tank Co. We handle [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) and across Westmorland, Albert, and Kent counties, and every estimate is free and in writing. [Request your free estimate here](/#contact) and know your number before winter does its worst.
 
@@ -117,7 +117,7 @@ That's exactly the work we do at Hub City Tank Co. We handle [oil tank replaceme
 
 ### How much does it cost to clean up a small heating oil spill indoors?
 
-A small drip caught quickly on a concrete floor usually runs $500 to $2,500 for containment, absorbent cleanup, and disposal. The price climbs fast if oil reaches a floor drain, a sump, or a dirt floor, so treat even a small puddle as urgent. Shut the tank's outlet valve, ventilate, and get a professional in the same day.
+A small drip caught quickly on a concrete floor usually runs $500 to $2,500 for containment, absorbent cleanup, and disposal. The price climbs fast if oil reaches a floor drain, a sump, or a dirt floor, so treat even a small puddle as urgent. Shut the tank's outlet valve, ventilate, and get a professional in right away.
 
 ### Does home insurance cover oil spill cleanup in New Brunswick?
 
@@ -129,4 +129,4 @@ Yes. Spills must be reported to the 24-hour environmental emergencies line at 1-
 
 ### What's the best way to avoid an oil spill cleanup bill entirely?
 
-Replace your tank before it fails, not after. Steel tanks in coastal New Brunswick typically last 15 to 25 years and corrode from the inside, so age matters more than appearance. A new installed tank costs $2,800 to $4,500, which is a rounding error next to a $58,000 dig-out.
+Replace your tank before it fails, not after. Steel tanks in coastal New Brunswick typically last 15 to 25 years and corrode from the inside, so age matters more than appearance. A new installed tank costs $2,800 to $4,500, which is a rounding error next to a dig-out that can run to tens of thousands.

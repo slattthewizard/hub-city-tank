@@ -21,7 +21,7 @@ faq:
 ---
 Two tank brands sit in almost every oil-heated basement from Moncton to Sackville, and roughly $1,500 separates them. If an insurance letter just landed on your kitchen table saying the old tank has to go, the Granby vs Roth oil tank question is probably the next thing keeping you up at night.
 
-Here's the good news. There's no wrong answer between these two. Both are well-built tanks that will keep your family warm through a February nor'easter. But there's usually a right answer for your particular house, your budget, and your insurance company. This is the same honest comparison we walk homeowners through at kitchen tables across Greater Moncton every week.
+Here's the good news. There's no wrong answer between these two. Both are well-built tanks that will keep your family warm through a February nor'easter. But there's usually a right answer for your particular house, your budget, and your insurance company. This is an honest comparison to help you weigh the two for your own house.
 
 ## Why the Granby vs Roth Oil Tank Question Comes Up So Often
 
@@ -67,7 +67,7 @@ The trade-off is the price. Expect $4,500 to $5,500 installed in Greater Moncton
 
 ## Granby vs Roth Oil Tank Costs: The Numbers Side by Side
 
-Here's the honest side-by-side, with typical installed prices we see across Moncton, Dieppe, Riverview, and the surrounding towns. All prices in Canadian dollars.
+Here's the honest side-by-side, with typical installed prices across Moncton, Dieppe, Riverview, and the surrounding towns. All prices in Canadian dollars.
 
 | | Granby (steel) | Roth (double-wall) |
 |---|---|---|
@@ -84,18 +84,6 @@ A fair installed quote should include draining and removing the old tank, the ne
 
 Want a real number for your house instead of a range? [Request a free written estimate](/#contact) and we'll put it on paper, no pressure.
 
-## Three Local Calls, Three Different Answers
-
-The best way to show how this decision actually plays out is with a few recent examples from around our service area.
-
-**Marc in Riverview** got the classic renewal letter. His Granby was 26 years old, original to the house, and his insurer gave him 60 days. Marc's plan was to sell within five years, and the basement was bone dry. We installed a new Granby 2-in-1 double-bottom tank for $2,950 all in. His insurer renewed without another word, and he didn't spend Roth money on a house he's leaving.
-
-**Diane in Shediac** had the opposite situation. Her tank sits outside, 400 metres from the water, and the old steel tank was showing surface rust after only 14 years. Salt air is brutal on outdoor steel tanks along the Strait. She went with a Roth 1000L at $4,400 installed. With the polyethylene inner tank and galvanized shell, she's done thinking about it for decades.
-
-**Kevin and Tanya in Memramcook** were buying a house with oil heat, and the seller had no paperwork on the tank's age. Their insurer flat-out refused to bind the policy on an undocumented tank. We swapped it for a Roth at $4,250 as a condition of closing, the insurer approved same week, and the deal went through. If you're in that spot, read our piece on [oil tank age and insurance](/blog/oil-tank-age-insurance/) before your closing date sneaks up.
-
-Three houses, three budgets, three correct answers. That's the honest truth about this comparison.
-
 ## Our Honest Take: How to Choose
 
 After enough of these kitchen table conversations, the decision usually comes down to four questions.
@@ -104,13 +92,13 @@ After enough of these kitchen table conversations, the decision usually comes do
 
 **Where does the tank live?** Indoor, dry basement, off the concrete on a proper stand? Steel does fine. Outdoor tank, coastal air in Shediac or Cap-Pelé, or a damp cellar? The Roth's construction earns its price out there.
 
-**What does your insurer say?** Call them before you order anything. Some companies are happy with any new tank. Others quietly favour double-wall containment, and a few will even adjust terms for it. Ten minutes on the phone can settle the whole debate for you.
+**What does your insurer say?** Call them before you order anything. Some companies are happy with any new tank. Others quietly favour double-wall containment, and a few will even adjust terms for it. Ten minutes on the phone can settle the whole debate for you. If you're buying a house and the seller has no paperwork on the tank's age, an insurer may refuse to cover it, so read our piece on [oil tank age and insurance](/blog/oil-tank-age-insurance/) before your closing date sneaks up.
 
 **What does your budget say?** A working furnace with a safe new Granby beats an empty spot where a Roth should go. Don't let perfect be the enemy of warm.
 
 One caution, and we mean it. Tank replacement is not a DIY job in New Brunswick. Oil tank installations must follow the CSA B139 installation code, and the province regulates petroleum storage under the [Petroleum Product Storage and Handling Regulation](https://laws.gnb.ca/en/document/cr/87-97). Improper installs can void your warranty, your insurance, or both, and a botched oil line connection can put hundreds of litres of oil into your basement. In the U.S., the EPA's [storage tank program](https://www.epa.gov/ust) exists precisely because leaked heating oil is so expensive to clean up, and the physics don't change at the border. Hire a licensed installer, whoever you hire.
 
-If you find a wet spot, an oil smell, or a gauge that's dropping faster than your usage, stop reading comparisons and get help now. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) line answers 24/7 at [(506) 806-0900](tel:+15068060900).
+If you find a wet spot, an oil smell, or a gauge that's dropping faster than your usage, stop reading comparisons and get help now. For [leaking oil tank help](/emergency-oil-tank-service-moncton/), call [(506) 806-0900](tel:+15068060900).
 
 Otherwise, when you're ready for numbers, we'll quote both tanks for your house so you can compare real prices instead of internet ranges. [Get your free written estimate here](/#contact) or learn more about our full [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/).
 

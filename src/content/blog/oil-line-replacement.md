@@ -15,7 +15,7 @@ faq:
   - question: "Can I sleeve an oil line that runs under my concrete floor?"
     answer: "Not in any meaningful way. You can't get protection onto copper that's already encased in or under a slab without breaking up the floor. The standard fix is to cap and abandon the buried run, then route a new factory-coated line overhead along the joists where it stays visible and inspectable."
   - question: "Will my insurance company require oil line replacement?"
-    answer: "Often, yes. Insurers in New Brunswick routinely flag bare copper lines, especially buried ones, during renewals and new policies. Most accept an overhead reroute with coated line and an oil safety valve as a complete fix, and we provide photos and a written description your broker can file."
+    answer: "Often, yes. Insurers in New Brunswick routinely flag bare copper lines, especially buried ones, during renewals and new policies. Most accept an overhead reroute with coated line and an oil safety valve as a complete fix, and photos plus a written description of the work give your broker something to file."
   - question: "How much does oil line replacement cost in Moncton?"
     answer: "Most jobs land between $400 and $1,000 installed, with the common slab-bypass reroute typically running $650 to $1,000 including an oil safety valve and new filter. Long runs or finished basements can push higher. It's a fraction of the cost of cleaning up even a small leak, which starts in the thousands."
 ---
@@ -23,7 +23,7 @@ A copper tube about the width of a pencil is the only thing carrying furnace oil
 
 That's why oil line replacement shows up on so many insurance letters and home inspection reports around Greater Moncton. The tank gets all the attention, but the line is often the weakest link in the whole system. The good news is that fixing it is one of the cheapest jobs in oil heat. The trick is knowing whether your line needs a protective sleeve, a coating, or a full replacement.
 
-Here's how we walk homeowners through that decision every week, from Salisbury out to Sackville.
+Here's how to think through that decision.
 
 ## Why Copper Oil Lines Corrode in Greater Moncton Homes
 
@@ -65,23 +65,17 @@ Plenty of oil lines don't need replacing. If your line checks all of these boxes
 
 In that case, adding a sleeve where the line passes near concrete, securing it properly, and fitting an oil safety valve is cheap insurance.
 
-That's what we did for Joanne in Shediac last fall. Her cottage had an outdoor tank with an exposed line running along the foundation, and the salt air had her worried. The copper itself tested sound, so instead of a full replacement she paid $380 to have the run sleeved, re-secured on proper clips, and fitted with a new filter and oil safety valve. Her insurer accepted it without a fuss.
-
 One caution: sleeving a line that's already corroded is like painting over rust. If the copper shows pitting, the protection went on about 20 years too late. At that point the sleeve just hides the problem.
 
 ## When Oil Line Replacement Is the Only Safe Call
 
 Some situations take sleeving off the table completely. Replace the line when:
 
-- **Any part of the run is under or inside the concrete slab.** You can't inspect it, you can't protect it, and it's the single most common leak point we see. The fix is to abandon the buried run and reroute a new coated line overhead, along the joists, where it stays visible for life.
+- **Any part of the run is under or inside the concrete slab.** You can't inspect it, you can't protect it, and it's the single most common leak point. The fix is to abandon the buried run and reroute a new coated line overhead, along the joists, where it stays visible for life.
 - **You see green or white corrosion, pitting, or weeping at any point.** Corrosion on the outside means the wall of the tube is already thinner than it should be.
 - **The line is kinked, flattened, or spliced.** Old flare joints and compression fittings in the middle of a run are leaks waiting for a cold snap.
 - **Your furnace is acting starved.** Sputtering, lockouts, or a burner that needs constant bleeding can mean the line is drawing air through a pinhole. Our post on a [furnace not getting oil](/blog/furnace-not-getting-oil/) covers how to tell the difference.
-- **Your insurer or home inspector flagged it.** In our experience insurers around Moncton don't negotiate on buried bare copper. Sleeving what you can reach won't satisfy a letter that names the buried section.
-
-Denise in Riverview got exactly that letter in February. Her renewal was conditional on dealing with a bare copper line that dove under the slab beside her tank. She'd been quoted for floor-breaking by another outfit and was bracing for thousands.
-
-We abandoned the buried run where it entered the concrete, ran a new coated line up and across the joists to the burner, and added an oil safety valve at the tank. Total was $720, done in an afternoon, and her broker had the confirmation photos the same day.
+- **Your insurer or home inspector flagged it.** Insurers rarely bend on buried bare copper. Sleeving what you can reach won't satisfy a letter that names the buried section.
 
 If you're smelling oil and can't find the source, that's a different level of urgent. Start with our guide on an [oil smell in the basement](/blog/oil-smell-in-basement/), and if you find wet oil anywhere, treat it as a leak until proven otherwise.
 
@@ -97,9 +91,7 @@ Here's the honest range for line work in our area. Every house is different, but
 | Long or complex reroute | $1,000 to $1,500 | Detached tanks, finished basements, long runs |
 | Add oil safety valve and new filter | $150 to $250 | Usually bundled with any line job |
 
-Compare any of those numbers against what a leak costs. Marcel in Memramcook found that out the hard way two summers ago. His buried line had been seeping for at least a season. By the time the fuel company flagged his oil use, the leak had cost him roughly $400 in lost oil, and the environmental assessment and soil work under the slab came to just over $9,000.
-
-And his was a small, early catch. Bigger leaks that reach a footing drain or a well run far higher. Our breakdown of [oil spill cleanup cost](/blog/oil-spill-cleanup-cost/) has the full picture, and it's sobering reading next to a $720 line job.
+Compare any of those numbers against what a leak costs. A buried line can seep for a season before anyone notices, and the environmental assessment and soil work under the slab cost far more than the line job would have. Bigger leaks that reach a footing drain or a well run higher still. Our breakdown of [oil spill cleanup cost](/blog/oil-spill-cleanup-cost/) has the full picture, and it's sobering reading next to a $720 line job.
 
 The province takes leaks seriously too. Spills of heating oil must be reported to the [New Brunswick Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html), and cleanup happens on their terms, not yours.
 
@@ -123,7 +115,7 @@ There's a bigger pattern behind that caution. In the US, the EPA's [underground 
 
 The line is also the natural time to look hard at the tank it's attached to. If your tank is 20-plus years old, it may make more sense to do [tank and line together](/oil-tank-replacement-moncton/) in one visit than to bolt a new line onto a tank that's next in line to fail.
 
-And if you ever find oil actively dripping from a line or fitting, don't wait for business hours. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) line runs 24/7 at [(506) 806-0900](tel:+15068060900), and a fast response is the difference between a rag and a remediation crew.
+And if you ever find oil actively dripping from a line or fitting, don't wait. Read about [leaking oil tank help](/emergency-oil-tank-service-moncton/), then call [(506) 806-0900](tel:+15068060900). Acting fast is the difference between a rag and a remediation crew.
 
 ## Frequently Asked Questions
 
@@ -137,7 +129,7 @@ Not in any meaningful way. You can't get protection onto copper that's already e
 
 ### Will my insurance company require oil line replacement?
 
-Often, yes. Insurers in New Brunswick routinely flag bare copper lines, especially buried ones, during renewals and new policies. Most accept an overhead reroute with coated line and an oil safety valve as a complete fix, and we provide photos and a written description your broker can file.
+Often, yes. Insurers in New Brunswick routinely flag bare copper lines, especially buried ones, during renewals and new policies. Most accept an overhead reroute with coated line and an oil safety valve as a complete fix, and photos plus a written description of the work give your broker something to file.
 
 ### How much does oil line replacement cost in Moncton?
 

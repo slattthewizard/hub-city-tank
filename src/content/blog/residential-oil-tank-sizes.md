@@ -2,7 +2,7 @@
 title: "Residential Oil Tank Sizes: Which One Does Your Home Need?"
 navTitle: "Residential Oil Tank Sizes:"
 metaTitle: "Residential Oil Tank Sizes: What Your NB Home Needs"
-metaDescription: "Compare common residential oil tank sizes, see which one fits your Moncton area home, and get real installed costs in CAD. Free written estimates in NB."
+metaDescription: "Compare common residential oil tank sizes, see which one fits your Moncton area home, and see typical installed costs in CAD."
 primaryKeyword: "residential oil tank sizes"
 secondaryKeywords: "oil tank sizes for homes, standard oil tank size, 910 litre oil tank, what size oil tank do I need, home heating oil tank capacity"
 publishedDate: "2026-09-15"
@@ -13,7 +13,7 @@ faq:
   - question: "What is the most common residential oil tank size in New Brunswick?"
     answer: "The 910 litre steel tank, often called the 200 gallon tank, is the standard in most NB homes. It's been the default residential install for decades and suits the heating load of a typical house. On replacements, the 1,000 litre upright double-wall tank is now just as common because it fits tighter spaces and insurers like it."
   - question: "Can I replace my 910 litre tank with a smaller one?"
-    answer: "Yes, and it can be a smart move if you heat a small home, use the property seasonally, or run a heat pump as your main heat. The catch is winter capacity, because a smaller tank empties faster in a cold snap and forces more frequent deliveries. We'd only recommend downsizing after looking at your actual annual oil usage."
+    answer: "Yes, and it can be a smart move if you heat a small home, use the property seasonally, or run a heat pump as your main heat. The catch is winter capacity, because a smaller tank empties faster in a cold snap and forces more frequent deliveries. Downsizing only makes sense after looking at your actual annual oil usage."
   - question: "How long will a full 910 litre tank last in winter?"
     answer: "In deep winter, a typical Southeast New Brunswick home burns 25 to 40 litres a day, so a full 910 litre tank carries most houses three to four weeks through the coldest stretch. A newer, well-insulated home can stretch that to six weeks or more. Milder months burn far less, so the same tank might last two months or better in spring and fall."
   - question: "Does the size of my oil tank affect my home insurance?"
@@ -29,13 +29,13 @@ Walk into any oil-heated basement from Moncton to Sackville and you'll almost al
 
 The workhorse is the 910 litre steel tank. Old-timers call it the 200 gallon tank, because 910 litres works out to 200 imperial gallons. It's the familiar oval tank on four legs, roughly five feet long, a bit over two feet wide, and about four feet tall with the legs. If your house was built before 2000 and still burns oil, this is very likely what you've got.
 
-The next most common is the 1,000 litre double-wall tank, the size most Roth models come in. It holds slightly more than the classic steel oval but stands upright, so its footprint is actually smaller. That's one reason it's become the replacement favourite around Greater Moncton. We compare the two designs head to head in our [Granby vs Roth guide](/blog/granby-vs-roth-oil-tanks/).
+The next most common is the 1,000 litre double-wall tank, the size most Roth models come in. It holds slightly more than the classic steel oval but stands upright, so its footprint is actually smaller. That's one reason it's become the replacement favourite around Greater Moncton. Our [Granby vs Roth guide](/blog/granby-vs-roth-oil-tanks/) compares the two designs head to head.
 
 Below that sits the 620 litre compact tank, popular for cottages, mini-homes, and small bungalows. And above the standard size you'll find 1,150 litre steel tanks for larger homes that burn through oil quickly in deep winter.
 
 One quick warning about gallon talk. Fuel companies and older installers mix imperial gallons, US gallons, and litres freely, so the same tank can be called a 200 gallon, a 240 gallon, or a 910 litre depending on who's talking. When you're comparing quotes, always ask for the size in litres so you're comparing apples to apples.
 
-Not sure what's sitting in your basement right now? Call us at [(506) 806-0900](tel:+15068060900) or [request a free written estimate](/#contact). We'll identify your tank, check its age, and tell you honestly whether it needs replacing at all.
+Not sure what's sitting in your basement right now? Call [(506) 806-0900](tel:+15068060900) or [request an estimate](/#contact) if you want help identifying your tank and checking its age.
 
 ## How Much Heating Oil Does a Moncton Area Home Burn?
 
@@ -76,13 +76,11 @@ Notice that the biggest price jump isn't about size at all. It's the move from s
 
 ## When a Smaller Oil Tank Makes Sense (and When It Doesn't)
 
-Bigger isn't automatically better, and we talk homeowners out of oversized tanks regularly.
-
-Marc in Shediac is a good example. He heats a three-season cottage that sees maybe 900 litres of oil a year, and his rusting 910 litre tank sat exactly where he wanted to extend his back deck. We swapped it for a 620 litre double-wall unit at $3,200 installed. He got his deck space back, and because the cottage sits close to the strait, the double-wall design stands up better to the salt air that chews through coastal steel tanks.
+Bigger isn't automatically better. A three-season cottage that burns maybe 900 litres of oil a year doesn't need a 910 litre tank, and a smaller double-wall unit frees up floor or yard space. Near the coast, a double-wall design also stands up better to the salt air that chews through coastal steel tanks.
 
 Downsizing also makes sense if you've added a heat pump and oil is now your backup heat rather than your main source. Plenty of homes around Dieppe and Riverview now burn under 1,000 litres a year. A smaller tank means fresher fuel too, since oil that sits for years picks up condensation and grows sludge in the bottom of the tank.
 
-But going too small has real teeth. The Melansons in Memramcook learned that the hard way. A previous owner had put a compact tank on a big drafty farmhouse, and during a February cold snap it ran dry on a Sunday night. They paid a $200 after-hours delivery premium plus $165 for a service call to bleed the air out of the fuel line and restart the burner, all while the house sat at 12 degrees. When we replaced the tank that spring, they went up to a 1,150 litre model at $3,100 installed and haven't watched the gauge nervously since.
+But going too small has real teeth. A compact tank on a big drafty farmhouse can run dry on a February cold snap, and that means an after-hours delivery premium, a service call to bleed the air out of the fuel line and restart the burner, and a cold house in the meantime.
 
 The honest rule: size the tank to your coldest month, not your average one. If a full tank can't carry you at least three weeks through deep winter, it's too small for that house.
 
@@ -100,13 +98,13 @@ This is also where DIY ends. Tank installation in NB is work for a licensed inst
 
 Most people only buy one or two oil tanks in a lifetime, so here's how the sizing decision usually plays out at the kitchen table.
 
-Denise in Riverview got the classic insurance letter last fall: her 30-year-old steel tank had to go before renewal. Her first instinct was to replace the 910 litre oval with the same thing. But her basement stairs made the long oval a brutal fit, and her insurer hinted that double-wall construction would make renewal smoother. She went with a 1,000 litre upright at $3,600 installed. Slightly more capacity, half the footprint, and the renewal went through without a single follow-up question.
+A common case is the insurance letter saying a 30-year-old steel tank has to go before renewal. The first instinct is to replace the 910 litre oval with the same thing, but basement stairs can make the long oval a brutal fit, and insurers often prefer double-wall construction. A 1,000 litre upright has slightly more capacity and a much smaller footprint.
 
-That's the pattern we see most. The right size is usually the same as what you had, or one step up or down, but the right shape and construction have changed since your old tank went in. Think about where the new tank will live, what your insurer wants to see, how your heating habits are changing, and whether a heat pump is anywhere in your five-year plan.
+The right size is usually the same as what you had, or one step up or down, but the right shape and construction have changed since your old tank went in. Think about where the new tank will live, what your insurer wants to see, how your heating habits are changing, and whether a heat pump is anywhere in your five-year plan.
 
-Whatever size you land on, a proper crew handles replacement in about half a day, old tank hauled away and disposed of included. You can see exactly how the day unfolds on our [oil tank replacement service page](/oil-tank-replacement-moncton/).
+Whatever size you land on, our [oil tank replacement page](/oil-tank-replacement-moncton/) explains how a replacement works.
 
-If you're staring at an insurance deadline or an aging tank anywhere in Greater Moncton, Westmorland, Albert, or Kent counties, we'll size it properly the first time. Call [(506) 806-0900](tel:+15068060900) or [book your free written estimate](/#contact). No pressure and no upsell, just a straight answer on what your house actually needs.
+If you're staring at an insurance deadline or an aging tank in Greater Moncton, Westmorland, Albert, or Kent counties, call [(506) 806-0900](tel:+15068060900) or [request an estimate](/#contact).
 
 ## Frequently Asked Questions
 
@@ -116,7 +114,7 @@ The 910 litre steel tank, often called the 200 gallon tank, is the standard in m
 
 ### Can I replace my 910 litre tank with a smaller one?
 
-Yes, and it can be a smart move if you heat a small home, use the property seasonally, or run a heat pump as your main heat. The catch is winter capacity, because a smaller tank empties faster in a cold snap and forces more frequent deliveries. We'd only recommend downsizing after looking at your actual annual oil usage.
+Yes, and it can be a smart move if you heat a small home, use the property seasonally, or run a heat pump as your main heat. The catch is winter capacity, because a smaller tank empties faster in a cold snap and forces more frequent deliveries. Downsizing only makes sense after looking at your actual annual oil usage.
 
 ### How long will a full 910 litre tank last in winter?
 

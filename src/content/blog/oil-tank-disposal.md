@@ -33,9 +33,9 @@ A proper crew starts by pumping out whatever oil is left. Even a tank that reads
 
 Only then does the tank actually move. Basement tanks often need to be tipped, drained again, and sometimes cut down to fit through a doorway or up a set of stairs. Outdoor tanks are simpler, but frozen ground, snowbanks, and tight side yards in older Moncton neighbourhoods keep things interesting.
 
-Gerald in Riverview found this out last fall. His 35-year-old basement tank failed an insurance inspection, and he figured he'd save money by hauling it out himself before the new one arrived. One tipped tank and a soaked patch of concrete later, he called us. The pump-out, removal, and disposal came to $420, which felt like a bargain compared to what a bigger spill would have cost him. His replacement tank, installed and inspected, ran $3,350.
+Hauling a tank out yourself to save money is a common way to end up with a tipped tank and a soaked patch of concrete, which costs far more than a proper pump-out.
 
-If your tank is on its way out, don't wait for a Gerald moment. Call us at [(506) 806-0900](tel:+15068060900) for a free written estimate on [oil tank removal in Moncton](/oil-tank-removal-moncton/), and we'll handle the disposal end to end.
+If your tank is on its way out, call [(506) 806-0900](tel:+15068060900) for a free written estimate on [oil tank removal in Moncton](/oil-tank-removal-moncton/).
 
 ## How Oil Tank Disposal Works, Step by Step
 
@@ -57,7 +57,7 @@ The whole chain exists for one reason: heating oil is a hydrocarbon, and hydroca
 
 This is the part people underestimate. The steel is easy. The liquid is the problem.
 
-Picture a summer place near Parlee Beach with an old 700-litre tank in the garage, supposedly empty. Tip a tank like that and there can still be 60 litres of sour, watery oil sloshing toward the outlet. Left alone, it eventually rusts through and drains onto the garage slab and into the sandy soil below, and a spill cleanup on a property like that can easily run into five figures.
+An old tank that is supposedly empty can still hold sour, watery oil near the outlet. Left alone, it eventually rusts through and drains onto the slab and into the soil below, and a spill cleanup can easily run into five figures.
 
 Here's what happens to each type of liquid.
 
@@ -85,13 +85,13 @@ A few things move the number. Basement tanks cost more than outdoor tanks becaus
 
 What about scrap value? A typical residential tank yields 100 to 115 kilograms of steel, worth maybe $20 to $50 at current prices. It's real money, but it never comes close to covering the labour and waste handling, so be wary of anyone promising free removal paid for by scrap.
 
-The good news: if you're replacing your tank, most reputable installers, us included, roll removal and disposal into the replacement price. Just make sure it's written on the quote, not promised on a handshake. For a deeper breakdown of every scenario, see our guide to [oil tank removal cost](/blog/oil-tank-removal-cost/).
+The good news: if you're replacing your tank, most reputable installers roll removal and disposal into the replacement price. Just make sure it's written on the quote, not promised on a handshake. For a deeper breakdown of every scenario, see our guide to [oil tank removal cost](/oil-tank-replacement-cost/).
 
 Want a firm number instead of a range? [Request a free written estimate](/#contact) and we'll price your exact situation, no obligation.
 
 ## Why DIY Oil Tank Disposal Isn't Worth the Risk
 
-Every spring, somebody in Greater Moncton loads an old tank onto a utility trailer, drives it to a scrap yard, and gets turned away at the scale. Most yards won't touch a residential oil tank unless it's been professionally cleaned and cut open, because they've been burned before by tanks with liquid still inside.
+A homeowner who loads an old tank onto a utility trailer and drives it to a scrap yard can get turned away at the scale. Most yards won't touch a residential oil tank unless it's been professionally cleaned and cut open, because they've been burned before by tanks with liquid still inside.
 
 That leaves the DIYer with a worse problem than they started with: a heavy, half-full tank they still legally own, sitting on a borrowed trailer, often with oil weeping from a fitting.
 
@@ -102,19 +102,19 @@ The risks stack up fast:
 - **Back injuries and property damage.** An empty 900-litre steel tank weighs roughly 100 to 150 kilograms. Add sludge and it's heavier, awkward, and top-heavy on stairs.
 - **No paper trail.** When you sell your house, a buyer's inspector may ask what happened to the old tank. A disposal receipt from a licensed contractor answers that question. "My brother-in-law took it somewhere" does not.
 
-Our honest advice: draining a filter or tightening a fitting is homeowner territory. The moment a job involves moving, cutting, or transporting a tank, stop and call a professional. The few hundred dollars you spend buys insured handling and a receipt that protects you for years.
+Our honest advice: draining a filter or tightening a fitting is homeowner territory. The moment a job involves moving, cutting, or transporting a tank, stop and call a professional. The few hundred dollars you spend buys proper handling and a receipt that protects you for years.
 
 ## Buried Tanks Play by Different Rules
 
 Everything above assumes your tank is visible. Buried tanks are a different animal, and Southeast New Brunswick has plenty of them left over from the 1960s and 70s.
 
-Dave and Linda in Salisbury learned this when they went to sell their bungalow. The buyer's lawyer flagged a fill pipe sticking out of the flower bed, and suddenly the sale hinged on what was underground. We excavated a 40-year-old steel tank, pumped and disposed of the contents, and hauled the shell away. Their soil samples came back clean, the total landed at $2,900, and the sale closed three weeks later.
+A fill pipe sticking out of a flower bed can make a home sale hinge on what is underground, because a buyer's lawyer will ask about it.
 
 When a buried tank comes out, disposal follows the same chain as an above-ground tank, with two additions. First, the surrounding soil gets checked, because a buried tank can leak for years without anyone noticing. Second, if contaminated soil turns up, it also has to be dug out and processed at an approved facility, which is where costs climb.
 
 Some homeowners ask about filling an old tank with sand and leaving it there. That's called abandonment in place, and while it's sometimes allowed, it rarely helps when you're selling, and it never makes the tank disappear from a property disclosure. We compare the options honestly in our post on [abandoning an oil tank in place](/blog/abandon-oil-tank-in-place/).
 
-If you suspect there's a tank under your lawn in Dieppe, Sackville, or anywhere in between, our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) starts with locating and assessing before anyone brings in an excavator. It's a lot cheaper to know than to guess. Call [(506) 806-0900](tel:+15068060900) or [book a free written estimate](/#contact), and we'll haul the whole problem away with one trip and one receipt.
+If you suspect there's a tank under your lawn in Dieppe, Sackville, or anywhere in between, our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) starts with locating and assessing before anyone brings in an excavator. It's a lot cheaper to know than to guess. Call [(506) 806-0900](tel:+15068060900) or [book a free written estimate](/#contact).
 
 ## Frequently Asked Questions
 

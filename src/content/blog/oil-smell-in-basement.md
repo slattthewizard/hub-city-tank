@@ -2,7 +2,7 @@
 title: "Oil Smell in the Basement: Causes and What to Do First"
 navTitle: "Oil Smell in the Basement:"
 metaTitle: "Oil Smell in the Basement: Causes & What to Do First"
-metaDescription: "Smell heating oil in your basement? Here's what causes it, what to check first, and when to call a pro. Hub City Tank serves Greater Moncton 24/7 with help."
+metaDescription: "Smell heating oil in your basement? Here's what causes it, what to check first, and when to call a pro. Call Hub City Tank in Greater Moncton for help."
 primaryKeyword: "oil smell in basement"
 secondaryKeywords: "basement smells like oil, heating oil smell in house, furnace oil smell in basement, oil odour in basement, why does my basement smell like oil"
 publishedDate: "2026-08-10"
@@ -17,19 +17,19 @@ faq:
   - question: "How much does it cost to fix an oil smell in the basement?"
     answer: "It depends entirely on the source. Simple cleanup of delivery drips can be free, a weeping filter or fitting usually runs $150 to $450, and a failing tank means replacement at roughly $3,500 to $6,400 installed in the Moncton area. If oil has reached the concrete or soil, remediation can run from a few thousand dollars to well past $50,000, which is exactly why chasing the smell early is worth it."
   - question: "Who do I call if oil has actually spilled in New Brunswick?"
-    answer: "If oil has leaked into soil, a drain, a sump, or groundwater, New Brunswick requires the spill to be reported. Call the 24-hour environmental emergency line for the Maritimes at 1-800-565-1633, and your insurance company as well. For the tank itself, call a licensed contractor to stop the source and remove or replace the tank. Our emergency line at (506) 806-0900 is answered 24/7 for exactly this situation."
+    answer: "If oil has leaked into soil, a drain, a sump, or groundwater, New Brunswick requires the spill to be reported. Call the 24-hour environmental emergency line for the Maritimes at 1-800-565-1633, and your insurance company as well. For the tank itself, call a licensed contractor to stop the source and remove or replace the tank. For help with the tank, call (506) 806-0900."
 ---
 You head downstairs for a load of laundry and it hits you halfway down the stairs. That sharp, diesel-like smell that wasn't there last week. If you've noticed an oil smell in the basement of your Moncton area home, your nose is telling you something, and it's worth listening.
 
 Here's the good news up front. Most of the time, that oil smell in the basement traces back to something small. A few drips at the filter. A bit of spilled oil from your last delivery. A fitting that needs a quarter turn with a wrench. But sometimes it's the first warning of a leaking tank, and catching that early can be the difference between a $300 repair and a five-figure cleanup.
 
-This guide walks you through what causes the smell, what to check first, and when it's time to put the flashlight down and call someone with a licence and insurance. And if you're smelling oil right now and want a real person on the line, call us at [(506) 806-0900](tel:+15068060900). Advice over the phone is free.
+This guide walks you through what causes the smell, what to check first, and when it's time to put the flashlight down and call someone with a licence and insurance. And if you're smelling oil right now, call us at [(506) 806-0900](tel:+15068060900). Advice over the phone is free.
 
 ## Why Your Basement Smells Like Heating Oil
 
 Heating oil has a strong, distinctive odour, and even a few tablespoons of it can stink up an entire basement. That's actually helpful. It means your nose can detect problems long before they show up on your oil bill.
 
-Here are the most common culprits we find in homes across Greater Moncton, roughly in order of how often we see them:
+Here are the most common culprits in homes across Greater Moncton:
 
 **Delivery drips and overfill.** When your tank gets filled, a small amount of oil can escape at the fill pipe or vent, especially on older setups. If your smell showed up within a day or two of a delivery, this is the first suspect.
 
@@ -47,7 +47,7 @@ Here are the most common culprits we find in homes across Greater Moncton, rough
 
 ## First Steps When You Notice an Oil Smell in the Basement
 
-Don't panic, and don't ignore it either. Here's the order of operations we give people who call us.
+Don't panic, and don't ignore it either. Here's a sensible order of operations.
 
 **1. Take a breath.** Heating oil isn't like natural gas or propane. It doesn't explode, and a smell on its own isn't an immediate safety emergency. You have time to investigate calmly.
 
@@ -61,7 +61,7 @@ Don't panic, and don't ignore it either. Here's the order of operations we give 
 
 **6. Don't scrub yet.** If you find fresh oil, soak it up with kitty litter, floor-dry, or paper towels. Don't hose it down or hit it with strong cleaners before someone looks at it. Washing oil toward a floor drain turns a small problem into an environmental one.
 
-If you find dripping oil, a wet tank bottom, or the smell is strong enough to drive you back upstairs, stop there. Call our 24/7 line at [(506) 806-0900](tel:+15068060900) and we'll talk you through it. If it's a true leak, our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) covers nights and weekends, because tanks don't check the calendar before they let go.
+If you find dripping oil, a wet tank bottom, or the smell is strong enough to drive you back upstairs, stop there. Call [(506) 806-0900](tel:+15068060900). If it's a true leak, see our [leaking oil tank help](/emergency-oil-tank-service-moncton/) page.
 
 ## How to Tell a Nuisance Smell From a Real Leak
 
@@ -71,11 +71,11 @@ Most oil smells fall into one of three buckets, and each one calls for a differe
 
 **Bucket two: slow weeps.** A fitting, valve, or filter gasket letting go one drop at a time. This won't flood your basement tomorrow, but it will keep feeding the smell, and slow weeps have a habit of becoming fast ones. These are cheap to fix now and expensive to ignore.
 
-**Bucket three: active leaks.** Oil visibly dripping from the tank body, a spreading wet patch, a gauge that's clearly falling, or oil reaching a drain or sump. This is the one that needs a same-day response. Our article on [what to do when your oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) covers the full emergency checklist.
+**Bucket three: active leaks.** Oil visibly dripping from the tank body, a spreading wet patch, a gauge that's clearly falling, or oil reaching a drain or sump. This is the one that needs action right away. Our article on [what to do when your oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) covers the full emergency checklist.
 
-Denise in Riverview is a good example of bucket two. She noticed a faint oil smell every time she did laundry, but never saw a puddle. When we checked, the filter canister gasket was weeping about a drop every couple of minutes, just enough to keep a film on the concrete that evaporated between visits. Total fix: a new filter, gasket, and a fitting re-flare for $260. If that gasket had let go over a weekend away, she'd have been looking at litres of oil on the floor instead.
+Bucket two often looks like this: a faint oil smell every time you do laundry, but never a puddle. A filter canister gasket weeping a drop every couple of minutes can keep a film on the concrete that evaporates between visits. The fix is usually a new filter, gasket, and a fitting re-flare. If that gasket let go while you were away, you'd be looking at litres of oil on the floor instead.
 
-Marc in Memramcook was a different story. He called about a smell after his January fill-up, expecting a simple overfill drip. The drip was there, but so was something else: rust blistering along the tank's bottom seam, with a damp, oily sheen you could smell from across the room. His 28-year-old tank was failing from the inside. He replaced it that week for $3,600 installed, and the technician's photos of the tank bottom made it an easy call. Six months later that tank would likely have perforated onto his basement floor.
+Rust blistering along the tank's bottom seam, with a damp, oily sheen, is a different story. That means an older tank is failing from the inside, and replacement is usually the answer before it perforates onto the basement floor.
 
 ## What an Oil Smell Can Cost You, From Best Case to Worst
 
@@ -109,7 +109,7 @@ Once the source is fixed, here's what actually works:
 
 **Know when it's beyond DIY.** If the smell persists for weeks after the source is fixed, oil may have migrated under the slab or into the soil. That's remediation territory, and it needs an assessment, not another jug of degreaser. The US EPA's guidance on [underground storage tanks](https://www.epa.gov/ust) is a good plain-language read on why oil in soil is treated so seriously by regulators on both sides of the border.
 
-Paulette in Shediac learned the middle path here. Her basement had a stubborn oil odour from a previous owner's spill, decades old, worst in humid July weather. No active leak anywhere, tank in good shape. A weekend of degreasing, two coats of concrete sealer, and about $180 in materials knocked the smell down to nothing. She'd been quoted much more by a company that wanted to jackhammer first and ask questions later. Sometimes the fix really is that simple, but only after someone has properly ruled out an active leak.
+Sometimes a stubborn odour from an old spill, worst in humid summer weather, really is just residue. If there's no active leak and the tank is in good shape, degreasing and sealing the concrete can be enough, but only after an active leak has been properly ruled out.
 
 ## When to Stop Sniffing Around and Call a Professional
 
@@ -126,7 +126,7 @@ And one more that people wait too long on: an insurance letter about your tank's
 
 An inspection with us is straightforward. We check the tank, line, filter, fittings, and venting, find the source of the smell, and give you a free written estimate for whatever it needs, whether that's a $200 fix or a full [oil tank replacement in Moncton](/oil-tank-replacement-moncton/). No pressure, no scare tactics, just photos and numbers you can make a decision with.
 
-We work across Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville, and we answer the phone at [(506) 806-0900](tel:+15068060900) around the clock for leak emergencies. Or [request your free estimate online](/#contact) and we'll get back to you fast.
+We work across Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville, so call [(506) 806-0900](tel:+15068060900) if you smell a leak. Or [request your free estimate online](/#contact).
 
 Your basement shouldn't smell like a fuel depot. Find the source, fix it small, and you'll never have to find out what the right side of that cost table feels like.
 
@@ -146,4 +146,4 @@ It depends entirely on the source. Simple cleanup of delivery drips can be free,
 
 ### Who do I call if oil has actually spilled in New Brunswick?
 
-If oil has leaked into soil, a drain, a sump, or groundwater, New Brunswick requires the spill to be reported. Call the 24-hour environmental emergency line for the Maritimes at 1-800-565-1633, and your insurance company as well. For the tank itself, call a licensed contractor to stop the source and remove or replace the tank. Our emergency line at (506) 806-0900 is answered 24/7 for exactly this situation.
+If oil has leaked into soil, a drain, a sump, or groundwater, New Brunswick requires the spill to be reported. Call the 24-hour environmental emergency line for the Maritimes at 1-800-565-1633, and your insurance company as well. For the tank itself, call a licensed contractor to stop the source and remove or replace the tank. For help with the tank, call (506) 806-0900.

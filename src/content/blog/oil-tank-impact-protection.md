@@ -97,7 +97,7 @@ Steel versus fibreglass is its own topic. One point matters here: steel tolerate
 
 If your tank sits where a vehicle can reach it, the plan is simple. Put a barrier on the vehicle side and mark the tank for the plow, or move it the next time it is replaced. If it has been hit, get it looked at before it gets another winter of ice against it.
 
-Call [(506) 806-0900](tel:+15068060900) for a free written estimate on an outdoor [oil tank replacement in Moncton](/oil-tank-replacement-moncton/), including a better spot for the new tank if yours is exposed. We work across Westmorland, Albert and Kent counties.
+Call [(506) 806-0900](tel:+15068060900) for a free written estimate on an outdoor [oil tank replacement in Moncton](/oil-tank-replacement-moncton/), including a better spot for the new tank if yours is exposed. The service area is Westmorland, Albert and Kent counties.
 
 ## Frequently Asked Questions
 

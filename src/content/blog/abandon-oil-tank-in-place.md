@@ -43,17 +43,15 @@ A proper abandonment is a controlled shutdown. Here's what the process looks lik
 
 That last step matters more than most homeowners realize. A tank abandoned in place without paperwork is, in the eyes of a future buyer's lawyer or insurer, just a buried tank. The documents are what turn it from a liability into a closed file.
 
-If you're staring at a buried tank right now and want a straight answer on your options, call Hub City Tank Co at [(506) 806-0900](tel:+15068060900). The written estimate is free, and we'll tell you honestly whether closure in place or removal fits your situation.
+If you're staring at a buried tank right now and want a straight answer on your options, call [(506) 806-0900](tel:+15068060900) to talk through whether closure in place or removal fits your situation.
 
 ## When You Can Leave a Buried Tank in the Ground
 
 The main reason to abandon a tank in place instead of removing it is access. Some tanks simply cannot come out without wrecking something expensive above them.
 
-We see this constantly in older Moncton neighbourhoods. Houses from the 1950s and 60s often had underground tanks installed close to the foundation. Then decades of renovations happened on top of them. Sunrooms, garages, concrete patios, decks, even additions with full footings.
+Older Moncton neighbourhoods are full of this. Houses from the 1950s and 60s often had underground tanks installed close to the foundation. Then decades of renovations happened on top of them. Sunrooms, garages, concrete patios, decks, even additions with full footings.
 
-Denise in Riverview is a good example. Her bungalow had a 900 litre steel tank buried tight against the foundation, and a previous owner had built a sunroom directly over most of it. Pulling the tank meant cutting the sunroom slab, shoring the footings, and rebuilding afterward. The excavation contractor's rough number for all that was about $9,500 before any landscaping.
-
-Instead, her soil samples came back clean, the tank was pumped, cleaned, filled with sand, and capped, and she got a closure report for her records. Total cost: about $2,600. The sunroom never moved an inch.
+A tank buried tight against the foundation with a sunroom built over it is a typical case. Pulling it can mean cutting the slab, shoring the footings, and rebuilding afterward. If the soil samples come back clean, the tank can instead be pumped, cleaned, filled with sand, and capped, with a closure report for your records, and the structure above is never disturbed.
 
 Closure in place tends to make sense when:
 
@@ -71,7 +69,7 @@ Here's the uncomfortable truth about abandonment: even done perfectly, it leaves
 
 The people asking are usually buyers, their lawyers, their home inspectors, and their insurance companies. Only complete removal lets everyone see the actual tank, confirm its condition, and inspect the native soil underneath it. That certainty has real value the day you sell.
 
-Marc in Dieppe learned this during a sale. His split-level had a buried tank that had been out of service for years. The buyer's insurer flatly refused to write a policy on a property with an unaccounted-for underground tank, and the deal stalled two weeks before closing. Marc had the tank removed for $3,900, the soil under it checked out clean, and the sale closed on schedule. His agent told him afterward that abandonment paperwork might have satisfied the insurer, but might is a rough word to gamble a closing date on.
+This often comes up during a sale. A buyer's insurer may flatly refuse to write a policy on a property with an unaccounted-for underground tank, which can stall a deal close to closing. Abandonment paperwork might satisfy the insurer, but "might" is a rough word to gamble a closing date on.
 
 Full removal usually wins when:
 
@@ -94,11 +92,11 @@ Every property is different, but here's the realistic range of what these option
 | Removal where contamination is found | $10,000 to $100,000 or more | Not a choice. Leaking tanks must come out |
 | New above-ground tank installed | $3,000 to $5,500 | Homes staying on oil heat after the old tank is retired |
 
-A few notes on those numbers. Abandonment costs climb when the tank is large, deep, or hard to reach, and when a concrete slurry fill is used instead of sand. Removal costs climb with depth, access, and disposal volume. For a deeper breakdown of the removal side, see our post on [buried oil tank removal cost](/blog/buried-oil-tank-removal-cost/).
+A few notes on those numbers. Abandonment costs climb when the tank is large, deep, or hard to reach, and when a concrete slurry fill is used instead of sand. Removal costs climb with depth, access, and disposal volume. For a deeper breakdown of the removal side, see our post on [buried oil tank removal cost](/buried-oil-tank-removal-moncton/).
 
 The contamination row deserves a second look. That massive range isn't a scare tactic. Cleanup cost depends entirely on how far the oil travelled, how much soil has to be trucked away, and whether groundwater or a neighbour's property got involved. It's the reason soil testing is built into every proper closure.
 
-Want a firm number instead of a range? [Request a free written estimate](/#contact) and we'll price your specific tank, in your specific yard, in writing.
+Want a firm number instead of a range? [Request an estimate](/#contact) for your specific tank and yard.
 
 ## What the Rules and Your Insurer Say in New Brunswick
 
@@ -110,15 +108,13 @@ Most insurers writing policies in Southeast New Brunswick want underground resid
 
 For broader background on why underground tanks worry regulators everywhere, the U.S. EPA's [underground storage tank program](https://www.epa.gov/ust) is a solid plain-language resource. The chemistry of rusting steel and leaking oil doesn't care which side of the border it's on.
 
-And if you ever smell oil, find staining, or discover a wet spot near a buried tank, stop and treat it as urgent. That's exactly what our 24/7 line is for.
+And if you ever smell oil, find staining, or discover a wet spot near a buried tank, stop and treat it as urgent. Call [(506) 806-0900](tel:+15068060900).
 
 ## The Cost of Doing Nothing
 
 There's a third option we haven't talked about, because it isn't really an option: leaving the tank alone and hoping.
 
-Leo and Georgette owned a cottage-turned-home near Shediac with a buried tank that had been disconnected sometime in the 1980s. Nobody pumped it out. Nobody tested anything. It sat there holding a hundred-odd litres of residual oil and sludge in a shell that spent forty years rusting in damp coastal soil.
-
-When they finally decided to sell, the buyer's inspection flagged the tank, testing found contamination, and the quiet retirement sale turned into a $46,000 remediation project. The heartbreaking part is that the leak was almost certainly recent. A proper closure ten years earlier would have cost them a couple thousand dollars and a single afternoon.
+A buried tank that was disconnected decades ago and never pumped out or tested still holds residual oil and sludge in a shell that keeps rusting in damp soil. If a buyer's inspection flags it and testing finds contamination, a quiet sale can turn into a very expensive remediation project. A proper closure years earlier would have cost a fraction of that.
 
 An old buried tank never gets safer with time. Steel only rusts in one direction. Every year you wait, three risks grow:
 
@@ -126,9 +122,9 @@ An old buried tank never gets safer with time. Steel only rusts in one direction
 - **Collapse risk.** An empty rusted tank can cave in and open a sinkhole under a lawn, driveway, or play area.
 - **Paper risk.** Every year that passes makes the tank harder to explain to a buyer, a lawyer, or an insurer.
 
-If the tank still feeds your furnace, the math changes a little but the conclusion doesn't. Retiring the buried tank and installing a modern above-ground unit ends the underground risk while keeping your heat on. Our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) handles that switch as a single job, usually in a day.
+If the tank still feeds your furnace, the math changes a little but the conclusion doesn't. Retiring the buried tank and installing a modern above-ground unit ends the underground risk while keeping your heat on. Our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) page covers that switch.
 
-So, should you abandon your tank in place or pull it out? Here's the short version we give homeowners from Salisbury to Sackville.
+So, should you abandon your tank in place or pull it out? Here's the short version.
 
 Choose abandonment in place when the tank is trapped under something valuable, the soil tests clean, and you get full documentation of the closure. Done properly, it's safe, legal, and dramatically cheaper than tearing apart a structure to extract a steel shell.
 
@@ -136,7 +132,7 @@ Choose removal when the tank is accessible, when a sale or refinance is anywhere
 
 Choose neither, and the tank will eventually make the choice for you, on its schedule and at its price.
 
-Hub City Tank Co does both closures and removals across Moncton, Dieppe, Riverview, and all of Westmorland, Albert, and Kent counties. Our estimates are free and in writing, and we'll recommend the cheaper option when it's genuinely the right one. Call [(506) 806-0900](tel:+15068060900) or [book your free estimate online](/#contact) and get a real answer about the tank under your yard.
+For closures and removals across Moncton, Dieppe, Riverview, and Westmorland, Albert, and Kent counties, call [(506) 806-0900](tel:+15068060900) or [request an estimate online](/#contact) and get a real answer about the tank under your yard.
 
 ## Frequently Asked Questions
 

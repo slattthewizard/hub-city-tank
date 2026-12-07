@@ -13,9 +13,9 @@ faq:
   - question: "Why is my furnace not getting oil right after a fill-up?"
     answer: "A fresh delivery churns the tank and stirs up sediment sitting on the bottom, which then rides the fuel line straight to your filter and nozzle. Usually a filter change and a line bleed gets you running again. If it happens after every delivery, the tank bottom is carrying serious sludge, and the tank itself should be inspected."
   - question: "Can I bleed the oil line myself?"
-    answer: "Technically yes, practically we don't recommend it. Bleeding requires running the pump while cracking a fitting, and getting it wrong means air lockouts, oil sprayed around the burner, and a smell that lingers for weeks. Press the reset button once, and if the furnace doesn't stay running, have a technician do the bleed properly."
+    answer: "Technically yes, practically it's not recommended. Bleeding requires running the pump while cracking a fitting, and getting it wrong means air lockouts, oil sprayed around the burner, and a smell that lingers for weeks. Press the reset button once, and if the furnace doesn't stay running, have a technician do the bleed properly."
   - question: "How do I keep my outdoor oil line from freezing?"
-    answer: "Make sure the line slopes continuously with no low spots where water can pool, wrap exposed runs in an insulated sleeve, and keep the tank topped up through the coldest months to limit condensation. If your line has gelled before, ask your supplier about winter-blended fuel. Rerouting a problem line is usually a few hundred dollars and ends the 2 a.m. wake-up calls for good."
+    answer: "Make sure the line slopes continuously with no low spots where water can pool, wrap exposed runs in an insulated sleeve, and keep the tank topped up through the coldest months to limit condensation. If your line has gelled before, ask your supplier about winter-blended fuel. Rerouting a problem line is usually a few hundred dollars and can end the middle-of-the-night wake-up calls."
   - question: "How do I know if sludge in my tank is what's starving the furnace?"
     answer: "The tell is repetition. One clogged filter is bad luck, but filters that keep filling with black paste, a furnace that stumbles after deliveries, and a tank over 15 years old all point to a sludge and rust problem inside the tank. A technician can pull a sample from the bottom drain to confirm it. If sludge keeps coming back, put the money toward a new tank instead of another cleaning."
 ---
@@ -27,13 +27,13 @@ Here's the good news. You can trace most of the fuel path yourself in about twen
 
 Before you blame the furnace, walk over to the tank. Oil tank gauges fail more often than any other part of the system, and a stuck float can read a quarter full while the tank sits bone dry.
 
-Karen in Salisbury learned that the hard way last February. Her gauge read just under a quarter, so she figured she had two weeks of oil left. She didn't. The tank was empty, the furnace locked out on a Sunday night, and by Monday morning she'd paid about $420 for an emergency delivery plus a service call to bleed the line. A $200 gauge replacement the previous fall would have prevented the whole mess.
+A gauge reading just under a quarter can mean two weeks of oil, or an empty tank and a furnace that locks out on a Sunday night. A gauge replacement is cheap next to an emergency delivery plus a service call to bleed the line.
 
 Here's how to check the real level. Give the gauge glass a gentle tap first. If the float drops suddenly, it was stuck. For a proper check, unscrew the fill cap and lower a clean length of wooden dowel straight down until it touches bottom, then pull it out and read the wet line like a dipstick. Anything under 10 cm of oil means the pickup line may be sucking air or sludge instead of clean fuel.
 
-If the tank really is empty, don't just order oil and mash the reset button. Running dry pulls sediment off the tank bottom into the line, so you'll often need a filter change and a proper bleed before the burner fires again. We cover the full restart process in our guide to [running out of heating oil](/blog/ran-out-of-heating-oil/), and if your gauge turned out to be the liar in this story, here's [how to test and fix a stuck gauge](/blog/oil-tank-gauge-not-working/).
+If the tank really is empty, don't just order oil and mash the reset button. Running dry pulls sediment off the tank bottom into the line, so you'll often need a filter change and a proper bleed before the burner fires again. The full restart process is in our guide to [running out of heating oil](/blog/ran-out-of-heating-oil/), and if your gauge turned out to be the liar in this story, here's [how to test and fix a stuck gauge](/blog/oil-tank-gauge-not-working/).
 
-Not sure what you're looking at? [Call us at (506) 806-0900](tel:+15068060900) and we'll walk you through the tank check over the phone. Takes five minutes, costs nothing.
+Not sure what you're looking at? Call [(506) 806-0900](tel:+15068060900).
 
 ## Check the Simple Stuff Before You Blame the Burner
 
@@ -51,7 +51,7 @@ Finally, the reset button on the burner. Press it once, and only once. If the fu
 
 If the tank has oil, the valve's open, and one reset didn't do it, something is blocking the path. Oil travels from the tank, through the shut-off valve, down the line, through a filter, into the fuel pump, and out a tiny nozzle as a fine mist. A blockage at any point starves the burner.
 
-Here are the usual suspects, roughly in order of how often we see them:
+Here are the usual suspects, roughly in order of how common they are:
 
 **A clogged fuel filter.** The cartridge filter near the tank or burner catches rust, sediment, and sludge. When it's packed solid, oil can't get through. This is the number one cause of a furnace not getting oil in older systems.
 
@@ -61,7 +61,7 @@ Here are the usual suspects, roughly in order of how often we see them:
 
 **A plugged nozzle or failing fuel pump.** The nozzle opening is thinner than a human hair, so it doesn't take much to block it. Pumps announce their retirement with whining and sputtering.
 
-Denise in Riverview called us two days after a fill-up because her furnace kept short-cycling. Her filter was packed with black sludge, and the fix that day was $310 to swap the filter, flush the line, and bleed the system. But sludge that thick usually points upstream. Her tank was 24 years old and shedding rust off its inside walls faster than any filter could catch it. She replaced the tank that spring for $3,400 rather than paying for filter after filter while the steel kept thinning. Our article on [oil tank sludge](/blog/oil-tank-sludge/) explains why the last few years of a tank's life produce the most gunk.
+A furnace that short-cycles after a fill-up often has a filter packed with black sludge. Swapping the filter, flushing the line, and bleeding the system fixes the symptom, but sludge that thick usually points upstream, to an old tank shedding rust off its inside walls faster than any filter can catch it. Our article on [oil tank sludge](/blog/oil-tank-sludge/) explains why the last few years of a tank's life produce the most gunk.
 
 A handy homeowner can swap an outside filter cartridge with the valve closed and a drip pan underneath. Anything past that, bleeding the pump, touching the nozzle, or opening the burner assembly, is technician territory. Heating oil under pressure plus an ignition source is not a place to learn as you go.
 
@@ -71,7 +71,7 @@ Outdoor tanks are the norm across Southeast New Brunswick, and they give winter 
 
 First, ice plugs. Any water in the line settles at the lowest point, and when a cold snap hits, it freezes into a solid block. Second, the oil itself can gel. Straight furnace oil starts to wax up in extreme cold, especially in long, exposed line runs on the shaded side of a house.
 
-Marc in Shediac got the full experience during a minus 25 stretch two winters back. His outdoor tank sits on the north side, catching the wind off the strait, and his oil line dipped under the deck before entering the basement. That low spot held a bit of water, the water froze, and the furnace quit at 2 a.m. A careful thaw got the heat back on that night. The real fix came later: rerouting the line to remove the low spot and adding an insulated sleeve, about $480 all in. He hasn't had a frozen line since.
+A typical case: an outdoor tank on the windy north side of a house, with an oil line that dips under a deck before entering the basement. The low spot holds a bit of water, the water freezes in a deep cold snap, and the furnace quits in the middle of the night. A careful thaw gets the heat back on, and the real fix is rerouting the line to remove the low spot and adding an insulated sleeve.
 
 One safety rule that matters more than all the others: never use a torch, heat gun on high, or any open flame to thaw an oil line or fitting. Warm wet towels or a hair dryer on low, held on the metal fitting, is as aggressive as you should ever get. If that doesn't free it, the plug is somewhere you can't reach, and it's time for a pro.
 
@@ -79,7 +79,7 @@ Prevention is cheap. Insulate exposed line runs, keep the tank at least half ful
 
 ## What These Fixes Cost Around Moncton
 
-Prices vary with access, parts, and timing, but here's what homeowners around Greater Moncton typically pay to solve a fuel starvation problem. Expect a premium for night and weekend emergency calls.
+Prices vary with access, parts, and timing, but here's what homeowners around Greater Moncton typically pay to solve a fuel starvation problem. Expect a premium for after-hours emergency calls.
 
 | Problem | Typical fix | Typical cost (CAD) |
 |---|---|---|
@@ -93,7 +93,7 @@ Prices vary with access, parts, and timing, but here's what homeowners around Gr
 
 Notice the pattern in that table. Every fix in the top rows is cheap compared to the bottom row, but if the tank itself is the source of the sludge, rust, or water, the small fixes only buy time. Paying $300 twice a winter to treat symptoms of a dying tank is worse math than replacing it once.
 
-Want a straight answer on what your situation will cost? [Request a free written estimate](/#contact) and we'll put real numbers on paper, no pressure and no surprise add-ons.
+Want a straight answer on what your situation will cost? [Request an estimate](/#contact) or call [(506) 806-0900](tel:+15068060900).
 
 ## When a Furnace Not Getting Oil Points to the Tank Itself
 
@@ -106,9 +106,9 @@ A few signs the tank is the real problem:
 - Your oil company or insurer has flagged the tank or asked for its age
 - The furnace acts up after every delivery or every cold snap
 
-If several of those sound familiar, it's worth having someone look at the whole system instead of chasing parts. We do this every day across Moncton, Dieppe, Riverview, and out to Shediac and Sackville, and our [oil tank replacement service](/oil-tank-replacement-moncton/) includes hauling away the old tank and setting up the new one to current code.
+If several of those sound familiar, it's worth having someone look at the whole system instead of chasing parts. See our [oil tank replacement service](/oil-tank-replacement-moncton/) page for what a replacement involves.
 
-One more thing, because it matters. If you ever find a wet stain, a drip, or a strong oil smell at the tank while you're tracing a no-heat problem, stop troubleshooting. That's not a furnace issue anymore, it's a leak. Close the shut-off valve if you can do it safely, keep ignition sources away, and call our [24/7 emergency oil tank line](/emergency-oil-tank-service-moncton/) at (506) 806-0900. Spills in New Brunswick must be reported to the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html), and acting fast is the difference between a cleanup measured in hundreds of dollars and one measured in tens of thousands.
+One more thing, because it matters. If you ever find a wet stain, a drip, or a strong oil smell at the tank while you're tracing a no-heat problem, stop troubleshooting. That's not a furnace issue anymore, it's a leak. Close the shut-off valve if you can do it safely, keep ignition sources away, and call (506) 806-0900 or see [leaking oil tank help](/emergency-oil-tank-service-moncton/). Spills in New Brunswick must be reported to the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html), and acting fast is the difference between a cleanup measured in hundreds of dollars and one measured in tens of thousands.
 
 ## Frequently Asked Questions
 
@@ -118,11 +118,11 @@ A fresh delivery churns the tank and stirs up sediment sitting on the bottom, wh
 
 ### Can I bleed the oil line myself?
 
-Technically yes, practically we don't recommend it. Bleeding requires running the pump while cracking a fitting, and getting it wrong means air lockouts, oil sprayed around the burner, and a smell that lingers for weeks. Press the reset button once, and if the furnace doesn't stay running, have a technician do the bleed properly.
+Technically yes, practically it's not recommended. Bleeding requires running the pump while cracking a fitting, and getting it wrong means air lockouts, oil sprayed around the burner, and a smell that lingers for weeks. Press the reset button once, and if the furnace doesn't stay running, have a technician do the bleed properly.
 
 ### How do I keep my outdoor oil line from freezing?
 
-Make sure the line slopes continuously with no low spots where water can pool, wrap exposed runs in an insulated sleeve, and keep the tank topped up through the coldest months to limit condensation. If your line has gelled before, ask your supplier about winter-blended fuel. Rerouting a problem line is usually a few hundred dollars and ends the 2 a.m. wake-up calls for good.
+Make sure the line slopes continuously with no low spots where water can pool, wrap exposed runs in an insulated sleeve, and keep the tank topped up through the coldest months to limit condensation. If your line has gelled before, ask your supplier about winter-blended fuel. Rerouting a problem line is usually a few hundred dollars and can end the middle-of-the-night wake-up calls.
 
 ### How do I know if sludge in my tank is what's starving the furnace?
 

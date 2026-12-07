@@ -64,7 +64,7 @@ Here's the process. Find the fill pipe, which is the capped pipe the delivery dr
 
 On a standard 910 litre vertical oval tank, the inside height is roughly 44 inches. A wet line around 22 inches means you have about half a tank, somewhere near 450 litres. A wet line at 8 inches or less means you're into the last 130 litres or so, and it's time to order oil now, not next week. Below 4 inches, treat it as an emergency, because sludge and water sit at the very bottom and your furnace will start drinking them soon.
 
-Paul in Memramcook learned the value of the stick the easy way. His gauge had read full from October straight through to January, which felt like great mileage until it felt suspicious. A stick test showed just 10 inches of oil. The float had split and sunk, pinning the gauge at the top. He caught it with two weeks of oil to spare, and we swapped in a new float gauge for $145 during a routine visit. Cheap insurance compared to the alternative.
+A gauge that reads full from October straight through to January is a good reason to stick the tank. If the float has split and sunk, pinning the gauge at the top, the stick shows the real level, and a new float gauge is cheap insurance compared to running dry.
 
 If your stick comes up with grey paste, black flakes, or a layer of water on the bottom inch, that's a separate warning sign worth reading up on. Our post on [oil tank sludge](/blog/oil-tank-sludge/) covers what that gunk is and what it does to your furnace.
 
@@ -72,7 +72,7 @@ If your stick comes up with grey paste, black flakes, or a layer of water on the
 
 A broken gauge feels like a small annoyance right up until the moment it isn't. The real cost isn't the gauge. It's what happens while you trust it.
 
-Marc in Riverview found that out on a Saturday night last February, with the temperature sitting at minus 18. His gauge had shown half a tank since Christmas, so he hadn't thought about oil in weeks. The furnace sputtered out around 9 p.m. The emergency weekend delivery ran him $425 with the after-hours premium, and the service call to bleed the fuel line and relight the burner added another $185. That's over $600, plus a cold night with two kids in snowsuits, for a problem a $130 gauge replacement would have prevented.
+A gauge stuck on half a tank can hide an empty one until the furnace quits on a cold weekend night. An emergency delivery with an after-hours premium, plus a service call to bleed the fuel line and relight the burner, costs far more than a gauge replacement would have.
 
 Running dry does more than empty your wallet. The pump pulls sludge from the tank bottom into the filter and nozzle, the lines fill with air, and in a deep cold snap your water pipes start racing the repair clock. If you're already there, our guide on [what to do when you run out of heating oil](/blog/ran-out-of-heating-oil/) walks you through the recovery steps.
 
@@ -86,7 +86,7 @@ Here's the part most gauge articles skip. Sometimes the gauge isn't the patient.
 
 A float that sticks because of heavy sludge means the tank bottom is loaded with sediment, and sediment holds moisture against the steel floor. That's exactly where tanks corrode from the inside out. A hinge that seized because of rust, on a tank that also shows weeping seams or flaky scale outside, is telling you the whole unit is nearing the end of its run. Most steel tanks in our climate give you 15 to 25 years, less if they live outdoors near the coast where salt air speeds everything up.
 
-Diane in Shediac called us about a gauge that read a quarter full no matter what. The tank turned out to be 26 years old, and the stick test came up coated in rust flakes and sludge. Fixing the gauge would have cost her about $150 and solved nothing, because the tank itself was on borrowed time and her insurer's renewal letter was already asking for its age. She chose a new tank instead. The full job, including pumping over her remaining oil, hauling away the old tank, and disposal, came to $3,650. The gauge was the smoke, not the fire.
+If the gauge won't move and the stick test comes up coated in rust flakes and sludge on a tank in its mid-20s, fixing the gauge solves nothing, because the tank itself is on borrowed time and insurers' renewal letters often ask for its age. Replacement makes more sense than a gauge repair. The gauge was the smoke, not the fire.
 
 There's a regulatory angle too. New Brunswick sets rules for residential oil storage under the province's [Petroleum Product Storage and Handling Regulation](https://laws.gnb.ca/en/showdoc/cr/87-97), which spells out what's expected of tank owners. Insurers lean on those standards hard, and many now refuse to renew policies on tanks past a certain age regardless of how they look.
 
@@ -105,11 +105,11 @@ Here's how the money usually shakes out in the Greater Moncton area.
 | Gauge fine but no oil at furnace | Clogged filter or airlocked line | Filter change and line bleed | $150 to $350 |
 | Gauge failing on a 20+ year tank | End-of-life corrosion and sludge | Tank replacement | $2,800 to $4,500 |
 
-A few rules of thumb make the decision easier. If the tank is under 15 years old, dry underneath, and free of rust scale, fix the gauge and move on. If the tank is over 20, showing rust at the seams or legs, or your stick test brings up sludge and water, put the repair money toward replacement instead. And if there's any oil on the floor, a drip at a fitting, or a strong oil smell, skip the gauge conversation entirely and treat it as urgent. Our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) runs 24/7 for exactly that situation.
+A few rules of thumb make the decision easier. If the tank is under 15 years old, dry underneath, and free of rust scale, fix the gauge and move on. If the tank is over 20, showing rust at the seams or legs, or your stick test brings up sludge and water, put the repair money toward replacement instead. And if there's any oil on the floor, a drip at a fitting, or a strong oil smell, skip the gauge conversation entirely and treat it as urgent. See [leaking oil tank help](/emergency-oil-tank-service-moncton/) for exactly that situation.
 
 One more note for older properties. If your home once had a buried tank, or you suspect one is still down there, that's a different animal with its own environmental rules. The U.S. EPA's [underground storage tank program](https://www.epa.gov/ust) gives a good plain-language picture of why buried tanks get treated so seriously on both sides of the border.
 
-Whatever bucket you land in, don't ride out another winter on a gauge you can't trust. Call us any time at [(506) 806-0900](tel:+15068060900), day or night for leaking-tank emergencies, and we'll help you sort the small fixes from the real problems. Estimates are always free and always in writing.
+Whatever bucket you land in, don't ride out another winter on a gauge you can't trust. Call [(506) 806-0900](tel:+15068060900) and we'll help you sort the small fixes from the real problems. Estimates are always free and always in writing.
 
 ## Frequently Asked Questions
 

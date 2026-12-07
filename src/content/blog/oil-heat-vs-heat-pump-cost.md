@@ -21,7 +21,7 @@ faq:
 ---
 Furnace oil in New Brunswick has been sitting around $1.40 to $1.50 a litre, and it seems like every second house in Greater Moncton has sprouted a heat pump on the wall. So which one actually keeps your home warm for less money?
 
-If you're weighing oil heat vs heat pump cost, you're asking the right question at the right time. We talk to homeowners across Moncton, Dieppe, and Riverview every week who are staring at an aging oil tank and wondering whether to replace it or walk away from oil entirely. The honest answer is that heat pumps usually cost less to run, oil costs far less up front, and most homes around here end up running both. Let's walk through the real numbers so you can decide with your eyes open.
+If you're weighing oil heat vs heat pump cost, you're asking the right question at the right time. Plenty of homeowners across Moncton, Dieppe, and Riverview are staring at an aging oil tank and wondering whether to replace it or walk away from oil entirely. The honest answer is that heat pumps usually cost less to run, oil costs far less up front, and most homes around here end up running both. Let's walk through the real numbers so you can decide with your eyes open.
 
 ## The Short Answer on Oil Heat vs Heat Pump Cost
 
@@ -39,11 +39,11 @@ If this decision got dropped in your lap by an insurance letter about an old tan
 
 Oil heat has three cost buckets: fuel, maintenance, and the equipment itself.
 
-**Fuel is the big one.** Furnace oil prices in NB move with world markets, and they move fast. Over the past several years we've seen prices swing from under $1.10 a litre to over $1.90. At 2,300 litres a year, that swing alone is the difference between about $2,500 and $4,400 for the exact same house. That unpredictability is a real cost, even if it never shows up as a single line on a bill.
+**Fuel is the big one.** Furnace oil prices in NB move with world markets, and they move fast. Over the past several years prices have swung from under $1.10 a litre to over $1.90. At 2,300 litres a year, that swing alone is the difference between about $2,500 and $4,400 for the exact same house. That unpredictability is a real cost, even if it never shows up as a single line on a bill.
 
 **Maintenance is steady and modest.** A yearly tune-up runs $150 to $250 and keeps your furnace burning at its rated efficiency, usually 82 to 87 percent for units installed in the last two decades. Skip the tune-up and a sooted-up burner can quietly eat an extra 10 percent of your fuel.
 
-**Equipment is where oil shines.** If your furnace is in decent shape, keeping oil heat alive usually means replacing the tank once every 15 to 25 years. A new Granby steel or Roth double-wall tank, installed and inspected, typically runs $3,000 to $5,500 in our area. Our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) handles the whole swap in a day, including disposal of the old tank. If you're wondering how much life your current tank has left, our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) breaks down the warning signs.
+**Equipment is where oil shines.** If your furnace is in decent shape, keeping oil heat alive usually means replacing the tank once every 15 to 25 years. A new Granby steel or Roth double-wall tank, installed and inspected, typically runs $3,000 to $5,500 in our area. Our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) covers the swap, including disposal of the old tank. If you're wondering how much life your current tank has left, our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) breaks down the warning signs.
 
 Add it up and a realistic yearly cost for oil heat in Greater Moncton is $3,000 to $3,800, with the tank replacement averaging out to another $190 or so per year over its life.
 
@@ -56,8 +56,6 @@ Natural Resources Canada's guide to [heating and cooling with a heat pump](https
 Now the dollars. A typical Moncton-area home needs somewhere around 18,000 to 20,000 kilowatt-hours of heat per year. Delivered by a cold-climate heat pump at a seasonal average of 2.3, that's roughly 8,000 to 8,700 kilowatt-hours of electricity. At NB Power's residential rate of about 15 cents per kilowatt-hour, you're looking at $1,200 to $1,300 a year.
 
 Real life adds a bit on top. Output drops on the coldest days, so backup heat kicks in, whether that's electric baseboards at full price per unit of heat or your oil furnace. Budget $1,300 to $1,800 a year in total heating electricity for a well-installed system, plus $100 to $200 for an annual cleaning.
-
-Tanya in Riverview is a good example of how this plays out. She had two mini-split heads installed for about $9,800 and kept her oil furnace for backup. Her oil use dropped from roughly 2,400 litres a year to about 900, saving her around $2,100 in fuel at $1.45 a litre, while her power bill went up about $1,000. Net savings: about $1,100 a year, and a cooler house in July as a bonus.
 
 ## Side by Side: Annual Cost of Oil Heat vs a Heat Pump
 
@@ -85,7 +83,7 @@ A single ductless head covering an open-concept main floor runs $4,000 to $5,500
 
 Rebates soften that. NB Power and federal programs have offered anywhere from $1,000 to $10,000 or more depending on income and home type, and the programs change often. We keep a current rundown in our post on [oil to heat pump grants in NB](/blog/oil-to-heat-pump-grants-nb/), and our guide to [oil to heat pump conversion in Moncton](/blog/oil-to-heat-pump-conversion-moncton/) walks through the whole process from first quote to final inspection.
 
-Here's the mistake we see most often: spending big on a conversion under pressure. Gilles in Memramcook got an insurance letter last fall about his 28-year-old tank and nearly signed a $18,500 contract for a full ducted conversion the same week, in October, with winter coming. He called us first. We replaced his tank for $2,900, his insurer was satisfied, and he added a single mini-split the following spring at his own pace, with rebate paperwork done properly instead of rushed.
+Here's an easy mistake to make: spending big on a conversion under pressure. An insurance letter about an old tank, arriving in the fall with winter coming, can push a homeowner toward signing a full ducted conversion contract that same week. A cheaper path is to replace the tank to satisfy the insurer, then add a mini-split later at your own pace, with the rebate paperwork done properly instead of rushed.
 
 The lesson isn't that conversions are bad. It's that a tank replacement buys you time to convert on your schedule, not your insurance company's.
 
@@ -97,11 +95,11 @@ Walk any street in Dieppe or Shediac and you'll see the pattern: a heat pump hea
 
 A hybrid home runs the heat pump for most of the season, when it's cheap and efficient. When temperatures dive below about minus 20 and the heat pump's output sags, the oil furnace takes over and delivers full heat no matter what the thermometer says. You burn maybe a third of the oil you used to, and you never lie awake during an ice storm wondering if the house will hold temperature.
 
-The Boudreau family in Shediac learned this the reassuring way. During a February cold snap two winters back, their two-head mini-split system couldn't hold the house above 17 degrees on its own at minus 26 with the wind chill. Their oil furnace carried the load for four days. The oil they burned that month cost them about $260, which felt like cheap insurance for a warm house full of kids. When their tank hit year 22 last summer, replacing it for $3,100 was an easy call.
+In a February cold snap, a small mini-split system may not hold a house at a comfortable temperature on its own at minus 26 with the wind chill. That's when the oil furnace carries the load, and it's why a sound tank is worth keeping if you go hybrid.
 
 There's a power-outage angle too. Heat pumps and electric backup both die with the grid. An oil furnace still needs electricity for its burner and blower, but it can run on a small generator that would never keep up with electric heat.
 
-One caution if you go hybrid: an oil tank that only gets topped up once a year needs a little more attention, not less. Condensation builds in a tank that sits half empty through the summer, and water in the tank leads to corrosion from the inside out. Keep it full in the off-season, get it looked at during your furnace tune-up, and never ignore a wet spot or an oil smell. If you ever do find oil where it shouldn't be, stop guessing and call a professional right away. A leak is not a DIY problem, and our 24/7 emergency line at [(506) 806-0900](tel:+15068060900) exists for exactly that moment.
+One caution if you go hybrid: an oil tank that only gets topped up once a year needs a little more attention, not less. Condensation builds in a tank that sits half empty through the summer, and water in the tank leads to corrosion from the inside out. Keep it full in the off-season, get it looked at during your furnace tune-up, and never ignore a wet spot or an oil smell. If you ever do find oil where it shouldn't be, stop guessing and call a professional right away. A leak is not a DIY problem, and call [(506) 806-0900](tel:+15068060900) right away.
 
 And if you do eventually go all-electric, that old tank shouldn't just sit there. An out-of-service tank can still leak, and insurers don't like them. Our [oil tank removal service in Moncton](/oil-tank-removal-moncton/) takes care of pump-out, disconnection, and disposal with the paperwork to prove it.
 

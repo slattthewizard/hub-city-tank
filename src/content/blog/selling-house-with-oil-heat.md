@@ -23,7 +23,7 @@ Your house has been on the market for three weeks. Showings go fine, and then th
 
 If you're selling a house with oil heat in Moncton, Dieppe, Riverview or anywhere in Southeast New Brunswick, that one question can decide more deals than your kitchen, your roof, or your asking price. It's not because oil heat is bad. Thousands of homes around Greater Moncton heat with oil every winter, and they heat well. The problem is that buyers hear scary things about tanks, insurers put hard rules on tank age, and most sellers walk into it completely unprepared.
 
-The good news? Almost every objection a buyer raises about oil heat can be answered, or removed entirely, before your sign ever goes in the lawn. This guide walks through what buyers actually worry about, what it costs to fix each concern, and what sellers in our area have done to close deals without giving away thousands at the negotiating table.
+The good news? Almost every objection a buyer raises about oil heat can be answered, or removed entirely, before your sign ever goes in the lawn. This guide walks through what buyers actually worry about, what it costs to fix each concern, and how sellers can close deals without giving away thousands at the negotiating table.
 
 ## Why Selling a House With Oil Heat Draws Extra Questions
 
@@ -35,11 +35,11 @@ Second, leak liability. A residential oil spill cleanup in this province can run
 
 Third, cost uncertainty. Buyers coming from natural gas or electric baseboard have no feel for what a winter of oil costs, so they assume the worst.
 
-None of these worries means you have to convert your heating system or slash your price. It means you need answers ready before the questions come. If you'd rather talk it through with someone who looks at tanks every day, [request a free written estimate](/#contact) and we'll tell you honestly whether your tank helps or hurts your sale.
+None of these worries means you have to convert your heating system or slash your price. It means you need answers ready before the questions come. If you'd rather talk it through, [request a free written estimate](/#contact) and we'll tell you honestly whether your tank helps or hurts your sale.
 
 ## The Four Objections You'll Hear, and the Answer to Each
 
-After enough conversations with sellers, realtors and home inspectors around Greater Moncton, the objections sort into four buckets. Here's each one, and what actually settles it.
+The objections sort into four buckets. Here's each one, and what actually settles it.
 
 **"My insurance company won't cover that tank."** This is the big one, and it's usually about age, not condition. If your tank is under 10 years old and you can prove it, this objection disappears. If it's over 15, expect pushback. The fix is either documentation showing the true age, or a new tank. A typical above-ground [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) runs $2,800 to $4,500 installed, which is far less than most sellers end up conceding on price when a deal gets shaky.
 
@@ -62,9 +62,9 @@ Not every seller needs to spend money before listing. The right move depends on 
 | Remove unused tank | $400 to $1,500 | You've already converted to a heat pump or electric |
 | Buried tank removal with soil check | $3,000 to $10,000+ | Any buried tank, active or abandoned |
 
-Here's how those numbers play out in real life. Karen in Riverview listed her bungalow last fall with a 24-year-old steel tank she'd never had trouble with. The first offer came in strong, then collapsed when the buyer's insurer refused to cover the tank. Her realtor called us, we installed a new tank for $3,400, and the second buyer's insurer signed off in a day. The sale closed three weeks later at full asking. Karen's take: the tank cost less than one more month of carrying costs on an empty house.
+An old steel tank that has never given trouble can still sink a sale: the buyer's insurer may refuse to cover it, and a strong first offer can collapse. Replacing the tank before listing is usually cheaper than the carrying costs of an empty house while the deal is renegotiated.
 
-Compare that to what happens when a problem hides until inspection. Marc and Josée were selling a 1960s cottage-style home near Shediac when the buyer's inspector spotted a vent pipe poking out of a flower bed. It led to a buried tank nobody had mentioned in 30 years. The buyers threatened to walk, then demanded a $15,000 price cut to cover unknowns. Instead, Marc had the tank pulled and the soil checked for $4,600, showed the buyers a clean report, and gave up nothing on price. Finding it before listing would have saved him three very stressful weeks.
+A hidden problem is worse. A vent pipe poking out of a flower bed can lead an inspector to a buried tank nobody mentioned, and buyers who find that tend to threaten to walk or demand a large price cut to cover unknowns. Having the tank pulled and the soil checked before listing, and showing buyers a clean report, takes that lever away.
 
 If you're not sure which column you fall into, call us at [(506) 806-0900](tel:+15068060900). We'll give you a straight answer about whether your tank needs anything at all.
 
@@ -94,7 +94,7 @@ Here's the sixty-day sequence that works:
 3. **Weeks 4 to 6:** Complete any work. A new tank install is one day. A standard [oil tank removal in Moncton](/oil-tank-removal-moncton/) for a converted home is usually a half day.
 4. **Weeks 7 to 8:** Assemble the paperwork package, photograph the tank area clean and dry, and brief your realtor so they can answer the age question before it's even asked.
 
-Dave in Salisbury ran this play almost exactly. His tank was 12 years old and fine, so he spent nothing on hardware. He paid $200 for a written inspection, printed his delivery history, and had his realtor mention "recently inspected oil system with full records" in the listing. His buyers came from Ontario, had never owned an oil-heated home, and later told him the folder was the reason they didn't write an oil-related condition into the offer at all.
+A tank that's in good shape and not old needs no new hardware. A written inspection, your printed delivery history, and a line in the listing such as "recently inspected oil system with full records" can be enough to keep an oil-related condition out of an offer, especially with buyers who have never owned an oil-heated home.
 
 One caution on DIY: it's fine to photograph your tank, gather receipts and tidy the area around it. It's not fine to move a tank, drain one, cut one up, or dig around a buried one yourself. Fuel oil, ignition sources and provincial spill rules make those jobs professional work, and a DIY mistake at this stage can cost you the sale and a cleanup bill.
 
@@ -106,7 +106,7 @@ So assume your buyer will arrive with those questions. When your listing already
 
 That's really the whole strategy when selling a house with oil heat: take every unknown off the table before someone else prices the unknown for you. A tank question answered in July costs you a phone call. The same question raised during conditions week in October costs you money, time, or both.
 
-If you're planning a sale anywhere in Westmorland, Albert or Kent counties, we're happy to look at your tank and tell you plainly whether it's a selling point or a liability. [Book a free written estimate](/#contact) or call [(506) 806-0900](tel:+15068060900), and if you ever find a leak while prepping the house, use that same number, our emergency line answers 24/7.
+If you're planning a sale anywhere in Westmorland, Albert or Kent counties, [book a free written estimate](/#contact) or call [(506) 806-0900](tel:+15068060900) to find out whether your tank is a selling point or a liability. If you find a leak while prepping the house, see our [leaking oil tank help](/emergency-oil-tank-service-moncton/) page and call the same number.
 
 ## Frequently Asked Questions
 

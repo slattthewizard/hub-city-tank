@@ -37,7 +37,7 @@ And spreading the weight is the whole ballgame in our clay soils. Four small ste
 
 The Canadian installation code for oil systems, CSA B139, calls for a stable, non-combustible base for exactly these reasons. Insurance companies read that code closely. If your tank sits on bare ground or rotting timbers, an inspection can flag it, and some insurers won't renew your policy until it's corrected.
 
-Not sure what your tank is sitting on right now? [Call us at (506) 806-0900](tel:+15068060900) and we'll come take a look. The written estimate is free, and checking a base takes us about ten minutes.
+Not sure what your tank is sitting on right now? [Call (506) 806-0900](tel:+15068060900) to ask about having the base looked at. A written estimate is free.
 
 ## Why Oil Tank Bases Fail Faster in Southeast New Brunswick
 
@@ -49,7 +49,7 @@ Clay second. A lot of the soil in Moncton, Dieppe, and Riverview holds water lik
 
 Salt third. Anywhere within reach of the Northumberland Strait, salt air speeds up rust on stand legs the way road salt eats truck frames. We've written before about [what salt air does to oil tanks](/blog/salt-air-oil-tank-corrosion/), and stands often take it worse than the tanks because nobody ever paints the underside of the legs.
 
-Gary in Shediac learned that one the hard way last winter. His stand looked fine from the driveway. But the inside faces of the legs, the sides nobody looks at, had rusted deep, and one leg folded during a February thaw when the pad shifted under it. The tank ended up leaning against his foundation, still holding around 600 litres. We drained it, set a new precast pad and stand, and had him back in service for about $1,100. If that tank had gone all the way over, cleanup on a spill that size typically starts north of $15,000, and that's before anyone talks about oil reaching the soil under the foundation.
+A stand can look fine from the driveway while the inside faces of the legs, the sides nobody looks at, have rusted deep. One leg can then fold during a thaw when the pad shifts under it, and the tank ends up leaning against the foundation. If a tank goes all the way over, cleanup typically starts north of $15,000, and that's before anyone talks about oil reaching the soil under the foundation.
 
 ## Concrete Pads vs Patio Stones vs Steel Stands: What Actually Holds Up
 
@@ -85,11 +85,11 @@ You don't need any training to catch most base problems early. Grab a small leve
 
 If you can see the lean without a level, treat it as urgent. We covered why in [our guide to leaning and sinking oil tanks](/blog/oil-tank-leaning-sinking/), but the short version is that a lean almost never stops on its own. The load keeps shifting toward the low side, which loads that corner harder, which makes it sink faster.
 
-Denise in Riverview caught hers early this spring. After the thaw, she spotted a two centimetre gap under one back leg and called us instead of shimming it with a chunk of wood, which is what her neighbour suggested. Good instinct. Shimming a full tank with scrap wood just concentrates all that weight onto whatever you wedged under there. We pumped the tank down, lifted it, bedded a new precast pad, and re-levelled everything for $520. Her tank had years left in it. The base was the only problem.
+If you spot a gap under a leg after the thaw, call a professional instead of shimming it with a chunk of wood. Shimming a full tank with scrap wood just concentrates all that weight onto whatever you wedged under there. Often the tank has years left in it and the base is the only problem.
 
 Rust on the legs deserves special mention because it hides. Steel scales from the inside corners of the angle iron and behind paint blisters, so a stand can look painted and solid while it's losing strength. Our post on [rust on oil tanks](/blog/rust-on-oil-tank/) explains which rust is cosmetic and which is structural, and the same logic applies to stands.
 
-Seeing a lean, a gap, or a wet spot right now? [Reach us through the contact form](/#contact) or call (506) 806-0900. If there's oil on the ground, use the same number, our emergency line is answered 24/7.
+Seeing a lean, a gap, or a wet spot right now? [Reach us through the contact form](/#contact) or call (506) 806-0900. If there's oil on the ground, call the same number right away.
 
 ## What a Proper Oil Tank Base Costs in Greater Moncton
 
@@ -103,9 +103,9 @@ Base work is honest money, and most of it costs less than people fear:
 
 Timing matters. Nobody's pouring concrete in a Moncton January, so if an insurance letter lands in late fall, a precast slab is usually the answer, with the option to pour something permanent in spring.
 
-Paulette in Salisbury got one of those letters in October. She'd just bought the house, the tank sat on cedar timbers of unknown age, and her insurer gave her 30 days to fix the base or lose coverage. We set a precast pad and a new stand for $780 and sent the paperwork the same week. Her policy renewed without a hiccup. The seller's home inspector had called those timbers "weathered but functional." Timbers are never functional under 900 kilograms.
+If an insurer's letter gives you 30 days to fix a base made of timbers of unknown age, a precast pad and new stand is the usual route, and keep the paperwork for your insurer. Timbers are never functional under 900 kilograms.
 
-One caution before you spend on concrete: if the base has been bad for years, have the tank checked at the same time. A tank that's spent seasons holding pooled water against its bottom seam may be closer to the end than it looks. That's a judgment call we make on site, and if the tank's done, our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) folds the new pad into a single quote so you're not paying for a site visit twice.
+One caution before you spend on concrete: if the base has been bad for years, have the tank checked at the same time. A tank that's spent seasons holding pooled water against its bottom seam may be closer to the end than it looks. That's a judgment call to make on site, and if the tank's done, an [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) quote can fold the new pad in so you're not paying for a site visit twice.
 
 ## Simple Checks You Can Do, and When to Put the Level Down
 
@@ -119,9 +119,9 @@ Here's a five minute routine worth doing every spring and every fall:
 
 And here's where DIY ends. Never jack, pry, or shim a tank that has fuel in it. Full stop. A loaded tank is heavier than a piano and far less forgiving, fittings can shear off, and a weakened leg can fold the moment the load shifts. If a leg has failed or the tank is moving, keep people and vehicles clear and make the call.
 
-If oil is already on the ground, it's a different phone call again. New Brunswick requires petroleum spills to be reported, and the province's [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) treats releases seriously because cleanup costs climb the longer oil sits in soil. If you want a sense of how seriously regulators everywhere take stored oil, the U.S. EPA runs an entire [spill prevention program](https://www.epa.gov/oil-spills-prevention-and-preparedness-regulations) for tanks just like these. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) covers leaking and fallen tanks anywhere in Westmorland, Albert, and Kent counties, day or night.
+If oil is already on the ground, it's a different phone call again. New Brunswick requires petroleum spills to be reported, and the province's [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) treats releases seriously because cleanup costs climb the longer oil sits in soil. If you want a sense of how seriously regulators everywhere take stored oil, the U.S. EPA runs an entire [spill prevention program](https://www.epa.gov/oil-spills-prevention-and-preparedness-regulations) for tanks just like these. For a leaking or fallen tank, call (506) 806-0900 or see [leaking oil tank help](/emergency-oil-tank-service-moncton/).
 
-A sound base is the cheapest insurance your heating system will ever get. If you can't remember the last time anyone looked under your tank, [book a free written estimate](/#contact) or call (506) 806-0900 and we'll tell you straight whether it needs work or just a photo every spring.
+A sound base is the cheapest insurance your heating system will ever get. If you can't remember the last time anyone looked under your tank, [book a free written estimate](/#contact) or call (506) 806-0900 to find out whether it needs work or just a photo every spring.
 
 ## Frequently Asked Questions
 

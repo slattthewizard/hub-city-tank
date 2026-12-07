@@ -21,7 +21,7 @@ faq:
 ---
 Somewhere between its 15th and 25th birthday, your oil tank quietly changes categories. It stops being ordinary home equipment and becomes something your insurance company actively wants out of your basement.
 
-If you've just opened a renewal notice asking for proof of your tank's age, or worse, a letter with a replacement deadline, you're in the right place. Oil tank age insurance rules catch hundreds of Greater Moncton homeowners off guard every year, usually at renewal time and always at the worst possible moment. The frustrating part is that most insurers won't tell you their exact cutoff until you're already past it.
+If you've just opened a renewal notice asking for proof of your tank's age, or worse, a letter with a replacement deadline, you're in the right place. Oil tank age insurance rules catch many Greater Moncton homeowners off guard, usually at renewal time and always at the worst possible moment. The frustrating part is that most insurers won't tell you their exact cutoff until you're already past it.
 
 This guide lays out the age limits New Brunswick insurers actually use, how to figure out your tank's real age, what your options are once the letter arrives, and what a replacement costs in the Moncton area right now.
 
@@ -35,13 +35,13 @@ Since no insurer can look inside every tank in New Brunswick, they use age as a 
 
 So the age limit isn't personal. It's math. If you want the full picture on tank lifespans, our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) breaks it down by tank type and location.
 
-If you've already got a deadline from your insurer and the clock is ticking, [call us at (506) 806-0900](tel:+15068060900). We give free written estimates, and we can usually get a replacement done well inside a 30 day window.
+If you've already got a deadline from your insurer and the clock is ticking, [call us at (506) 806-0900](tel:+15068060900). We give free written estimates, so you'll know your number before the deadline.
 
 ## Oil Tank Age Insurance Limits: What NB Companies Actually Use
 
 Here's the thing nobody tells you up front. There's no provincial law that says an oil tank must be replaced at a certain age. The limits come from each insurance company's underwriting rules, which is why your neighbour's insurer might allow 25 years while yours draws the line at 15.
 
-That said, after years of replacing tanks across Westmorland, Albert, and Kent counties, we see the same patterns over and over. Here's roughly how tank age plays out with insurers in our area:
+That said, the same patterns tend to repeat. Here's roughly how tank age plays out with insurers in our area:
 
 | Tank age | What most insurers do | Your smart move |
 |---|---|---|
@@ -53,7 +53,7 @@ That said, after years of replacing tanks across Westmorland, Albert, and Kent c
 
 A few things shift these numbers. Fibreglass tanks and double-bottom steel tanks often get more generous limits because they resist internal corrosion far better than single-wall steel. Outdoor tanks in our climate sometimes get flagged earlier because freeze-thaw cycles and snow load are hard on legs, fittings, and oil lines. And a tank with visible rust or a homemade stand can get flagged at any age.
 
-Denise in Riverview found this out last fall. Her insurer's letter gave her 30 days to replace a 24 year old steel tank or lose her policy. The tank had never leaked, but that didn't matter to the underwriter. We swapped it for a new Granby with a proper stand for $3,150, sent her the installation certificate, and her broker confirmed renewal two days later. The whole thing, from panicked phone call to paperwork, took nine days.
+An insurer's letter can set a deadline to replace an old steel tank or lose the policy, even if the tank has never leaked. To the underwriter, age is the risk.
 
 ## How to Find Out How Old Your Tank Really Is
 
@@ -70,7 +70,7 @@ No legible plate? Try these next:
 
 We walk through all of this in more detail in our guide on [how old your oil tank is](/blog/how-old-is-my-oil-tank/), including how to decode the common serial number formats.
 
-Here's the hard truth about unknown ages: insurers treat a tank with no provable age as an old tank. Marc found that out in Shediac this spring when he was buying a three bedroom home with oil heat. The insurer wouldn't bind coverage without the tank's age, the label was rusted blank, and no records existed. With his closing date two weeks out, the fastest fix was replacement. We installed a new fibreglass tank for $3,600, the insurer bound the policy the same afternoon, and the sale closed on time. His lawyer later negotiated part of that cost back from the seller.
+Here's the hard truth about unknown ages: insurers treat a tank with no provable age as an old tank. That can stall a home purchase when the label is rusted blank and no records exist, and with a closing date approaching, replacement is often the fastest fix. A buyer's lawyer may be able to negotiate part of that cost with the seller.
 
 ## Past the Limit? What to Do When the Insurance Letter Arrives
 
@@ -86,7 +86,7 @@ You have four realistic options:
 
 **Accept an oil leak exclusion.** Some homeowners keep their policy by signing away leak coverage. We'd urge you to think hard before doing this. An excluded leak means the entire cleanup lands on you, and under New Brunswick's rules a spill must be reported and remediated whether you're insured or not. The [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg/environment.html) oversees petroleum spills in the province, and their standards don't shrink because your policy has an exclusion. Our article on [whether insurance covers oil tank leaks](/blog/does-insurance-cover-oil-tank-leaks/) shows how often homeowners discover the gap after the oil is already in the ground.
 
-The Legers in Salisbury took the gamble. Their insurer flagged a 27 year old tank, they signed the exclusion to avoid a $3,000 replacement, and 14 months later a pinhole opened at the tank's base. They caught it early, which was lucky, but early still meant $11,500 out of pocket for cleanup and disposal, plus the new tank they'd been avoiding. Replacing on their own schedule would have cost about a quarter of that.
+Signing the exclusion to avoid a replacement is a gamble. If a pinhole opens at the tank's base later, even an early catch means cleanup and disposal costs come out of your pocket, plus the new tank you were trying to avoid.
 
 If you're weighing these options right now, [reach out through our contact form](/#contact) and we'll give you a straight answer on whether your tank actually needs replacing. Sometimes it doesn't, and we'll tell you that too.
 
@@ -109,7 +109,7 @@ Waiting, on the other hand, has exactly one advantage: you keep $3,000 in your p
 
 If your tank is past 15 years and you haven't heard from your insurer yet, you will. The companies serving New Brunswick have been tightening tank rules year over year, and renewals that sailed through last time are getting questions this time.
 
-One safety note before anything else. If you can smell oil, see a wet spot under the tank, or spot a drip at a fitting, stop reading and get help now. Don't try to patch, tip, drain, or move a tank yourself. A full 910 litre tank weighs close to a tonne, and a small leak disturbed the wrong way becomes a big one fast. Call our 24/7 emergency line at [(506) 806-0900](tel:+15068060900) and report any spill to the province as required.
+One safety note before anything else. If you can smell oil, see a wet spot under the tank, or spot a drip at a fitting, stop reading and get help now. Don't try to patch, tip, drain, or move a tank yourself. A full 910 litre tank weighs close to a tonne, and a small leak disturbed the wrong way becomes a big one fast. Call [(506) 806-0900](tel:+15068060900) and report any spill to the province as required.
 
 For everyone else, the move is simple. Find your tank's age this week, take a photo of the nameplate, and if you're inside five years of your insurer's likely limit, get a written quote so the decision is yours instead of an underwriter's. We serve Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville, and everywhere in between, and the estimate costs you nothing.
 

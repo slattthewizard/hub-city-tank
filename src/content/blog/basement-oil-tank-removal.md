@@ -33,7 +33,7 @@ For a firm number on your own tank, call Hub City Tank Co at [(506) 806-0900](te
 
 Worth clearing up first, because the two get confused often. A basement tank sits above ground, inside your home, usually against a foundation wall near the furnace. It's visible, it's on a stand or the floor, and you can walk up and touch it.
 
-A buried tank is underground, outside the house, and often forgotten until a fill pipe turns up in the lawn or an excavator hits steel. That's a different job entirely, with excavation, soil checks, and a different cost range. If that's your situation instead, our [buried oil tank removal cost](/blog/buried-oil-tank-removal-cost/) article covers it, and [buried oil tank removal](/buried-oil-tank-removal-moncton/) is the service page.
+A buried tank is underground, outside the house, and often forgotten until a fill pipe turns up in the lawn or an excavator hits steel. That's a different job entirely, with excavation, soil checks, and a different cost range. If that's your situation instead, our [buried oil tank removal cost](/buried-oil-tank-removal-moncton/) article covers it, and [buried oil tank removal](/buried-oil-tank-removal-moncton/) is the service page.
 
 This article is about the tank in your basement: how it comes out, and what changes the price.
 

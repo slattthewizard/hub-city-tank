@@ -41,9 +41,9 @@ The fill pipe is the capped steel pipe on the outside of your house, usually abo
 
 A healthy fill pipe has clean threads, a cap that spins on snug, and a gasket inside that cap that actually seals. It should be easy to reach, clearly visible, and sloped so oil runs toward the tank instead of pooling in the pipe. In winter, it needs to stay clear of snowbanks, because a driver who can't find your fill pipe can't fill your tank.
 
-Fill pipes fail quietly. Threads rust, caps crack in the cold, gaskets flatten out and stop sealing. Once the cap no longer seals, every rainstorm sends a little water down into your tank, and water is the start of almost every internal tank problem we see.
+Fill pipes fail quietly. Threads rust, caps crack in the cold, gaskets flatten out and stop sealing. Once the cap no longer seals, every rainstorm sends a little water down into your tank, and water is the start of almost every internal tank problem.
 
-Luc, who owns a bungalow near the water in Shediac, learned that the hard way. Salt air had chewed up his fill cap threads so badly the cap never sealed properly after a summer delivery. Rain worked its way in all fall. By late November his furnace kept locking out, and the technician found nearly four litres of water sitting in the bottom of the tank. Pulling the water out and replacing the cap and gasket cost him about $280. The rust that water fed inside his steel tank is the part no one can undo.
+Salt air near the water is especially hard on fill cap threads. A cap that never seals lets rain work its way in all fall, and the furnace can start locking out when water reaches the bottom of the tank. Pulling the water out and replacing the cap and gasket is cheap, but the rust that water feeds inside a steel tank is the part no one can undo.
 
 If your furnace is short-cycling or cutting out and you heat with oil, our guide on [water in your oil tank](/blog/water-in-oil-tank/) walks through the warning signs and fixes.
 
@@ -55,7 +55,7 @@ Inside that vent sits the most underrated of all heating oil tank components: th
 
 Here's what most people don't realize: if the whistle doesn't sound, the driver is supposed to refuse the delivery. No whistle means no way to know when the tank is nearly full, and pumping blind into a sealed steel box is how oil ends up forced out of every weak point in the system.
 
-Marcel in Dieppe found that out on a January morning with his tank sitting at an eighth full. The driver hooked up, listened, heard nothing, and walked the hose back to the truck. Marcel was furious until the dispatcher explained what an overfill could have done. The fix was a new vent whistle and vent cap, about $160 installed, and he had his delivery two days later. That driver did him a real favour.
+A driver who hooks up, listens, hears nothing and walks the hose back to the truck is frustrating to deal with, but is protecting you from an overfill. The fix is usually a new vent whistle and vent cap.
 
 Vents also get blocked by ice, snow, and the occasional wasp nest. If your deliveries have gone quiet or a driver has mentioned the whistle, our post on the [oil tank vent whistle](/blog/oil-tank-vent-whistle/) covers what's going on and what it takes to fix it.
 
@@ -65,7 +65,7 @@ The gauge on most residential tanks is a simple float, like the one in your toil
 
 Float gauges fail in two common ways. The float sticks, so the gauge reads the same number for weeks while your oil quietly runs down. Or the plastic dome cracks, which on an outdoor tank also gives rain a straight path into the oil. A gauge can stick at half full just as easily as it sticks at empty, and a stuck gauge looks exactly like a healthy one.
 
-Donna in Riverview checked her gauge before a February cold snap and saw half a tank. What she actually had was a stuck float and maybe 40 litres of oil. The furnace ran dry two nights later, during the coldest stretch of the month. Between the emergency service call, bleeding and priming the fuel line, and a new gauge, she paid about $390, and her family spent a night huddled around space heaters.
+A stuck float can show half a tank when there is very little oil left, and the furnace can run dry during the coldest stretch of the winter. Then it means an emergency service call, bleeding and priming the fuel line, and a new gauge.
 
 The lesson isn't to ignore your gauge. It's to test it. Track your usage between deliveries, and if the needle hasn't moved in weeks of heating weather, treat that as a red flag, not good luck. Our article on a [gauge that's not working](/blog/oil-tank-gauge-not-working/) shows you how to check it safely without opening anything.
 
@@ -73,9 +73,9 @@ The lesson isn't to ignore your gauge. It's to test it. Track your usage between
 
 Everything below the tank is about getting oil to your furnace cleanly and giving you a way to stop it fast.
 
-The shut-off valve sits at the tank outlet, and it's exactly what it sounds like: a tap that stops oil from leaving the tank. In an emergency, this valve is your first move. The problem is that valves seize. A valve that hasn't been turned in fifteen years can be rusted solid exactly when you need it most. If you ever find yours seized during a leak, don't crank on it with a wrench. Old fittings snap, and a snapped fitting turns a drip into a flood. That's the moment to stop and call our 24/7 emergency line at [(506) 806-0900](tel:+15068060900).
+The shut-off valve sits at the tank outlet, and it's exactly what it sounds like: a tap that stops oil from leaving the tank. In an emergency, this valve is your first move. The problem is that valves seize. A valve that hasn't been turned in fifteen years can be rusted solid exactly when you need it most. If you ever find yours seized during a leak, don't crank on it with a wrench. Old fittings snap, and a snapped fitting turns a drip into a flood. That's the moment to stop and call [(506) 806-0900](tel:+15068060900).
 
-Downstream of the valve sits the oil filter, a small canister that traps sludge, rust flakes, and water before they reach your burner. A clogged filter starves the furnace and is one of the most common causes of no-heat calls in Greater Moncton every winter.
+Downstream of the valve sits the oil filter, a small canister that traps sludge, rust flakes, and water before they reach your burner. A clogged filter starves the furnace and is one of the most common causes of no-heat calls every winter.
 
 Then there's the oil line itself, the narrow copper or coated line running to the furnace. Old bare copper lines run through or under concrete floors are a known leak point, and they can seep for months before anyone notices. Regulators like the [U.S. Environmental Protection Agency](https://www.epa.gov/ust) have documented how even small petroleum leaks can contaminate soil and groundwater long before anyone smells a problem. A slow drip is never just a slow drip.
 

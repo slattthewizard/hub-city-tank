@@ -94,7 +94,7 @@ Here's what that typically costs in Southeast New Brunswick:
 | Contaminated soil remediation | $10,000 and up |
 | Emergency service premium, if the find is an active leak | $200 to $400 extra |
 
-Our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) handles the pump-out, excavation, and soil confirmation as one job rather than three separate calls. For the fuller breakdown of what pushes a job toward either end of that range, see our guide to [buried oil tank removal cost](/blog/buried-oil-tank-removal-cost/), and our [oil tank replacement cost](/oil-tank-replacement-cost/) page has the complete price list if the renovation also means putting a new above-ground tank somewhere else on the property.
+Our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) handles the pump-out, excavation, and soil confirmation as one job rather than three separate calls. For the fuller breakdown of what pushes a job toward either end of that range, see our guide to [buried oil tank removal cost](/buried-oil-tank-removal-moncton/), and our [oil tank replacement cost](/oil-tank-replacement-cost/) page has the complete price list if the renovation also means putting a new above-ground tank somewhere else on the property.
 
 ## If This Happened Mid-Renovation, Build the Pause Into the Schedule
 

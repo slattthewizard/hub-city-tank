@@ -55,7 +55,7 @@ It helps to know what you're paying for when you hire it out, because most of th
 
 The oil gets pumped out first, into sealed containers, not a shop-vac or a bucket. Usable oil can often go into a new tank; oil and sludge that can't be reused go to a licensed handler. The fill pipe, vent pipe and supply line get disconnected and capped so nothing weeps into your basement or onto the lawn while the tank moves. Only then does the tank come out, sometimes whole, sometimes cut down on site if a basement tank won't clear a doorway or a stairwell. From there it's cleaned and taken for scrap.
 
-We cover that whole chain, from the last litre of oil to the scrap steel, in our post on [oil tank disposal](/blog/oil-tank-disposal/), and the price ranges for outdoor, basement and buried removals in our [oil tank removal cost](/blog/oil-tank-removal-cost/) guide. If you're replacing the tank rather than just taking it away, the [oil tank replacement cost](/oil-tank-replacement-cost/) page has the ranges for that too.
+We cover that whole chain, from the last litre of oil to the scrap steel, in our post on [oil tank disposal](/blog/oil-tank-disposal/), and the price ranges for outdoor, basement and buried removals in our [oil tank removal cost](/oil-tank-replacement-cost/) guide. If you're replacing the tank rather than just taking it away, the [oil tank replacement cost](/oil-tank-replacement-cost/) page has the ranges for that too.
 
 ## Where DIY attempts go wrong
 

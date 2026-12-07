@@ -2,7 +2,7 @@
 title: "How to Find a Buried Oil Tank on Your Property"
 navTitle: "How to Find a Buried Oil Tank"
 metaTitle: "How to Find a Buried Oil Tank on Your Property | NB Guide"
-metaDescription: "Learn how to find a buried oil tank before you buy or sell in Greater Moncton. Warning signs, scan costs, and when to call Hub City Tank Co for a free quote."
+metaDescription: "Learn how to find a buried oil tank before you buy or sell in Greater Moncton. Warning signs, scan costs, and when to call for help."
 primaryKeyword: "how to find a buried oil tank"
 secondaryKeywords: "signs of a buried oil tank, underground oil tank detection, buried oil tank scan cost, oil tank locate Moncton, abandoned underground oil tank"
 publishedDate: "2026-08-15"
@@ -33,7 +33,7 @@ We know better now. Buried steel tanks corrode from the outside in, which means 
 
 That's why insurers, lenders, and real estate lawyers in New Brunswick treat an unknown buried tank as a serious red flag. Many insurance companies won't write or renew a policy until the tank is confirmed gone or properly dealt with.
 
-Already staring at a mystery pipe beside your foundation? You don't have to figure this out alone. Snap a couple of photos and call Hub City Tank Co at [(506) 806-0900](tel:+15068060900). We'll tell you straight whether it's worth a scan, and our written estimates are always free.
+Already staring at a mystery pipe beside your foundation? You don't have to figure this out alone. Snap a couple of photos and call [(506) 806-0900](tel:+15068060900) to ask whether it's worth a scan.
 
 ## 8 Signs a Property Has a Buried Oil Tank
 
@@ -57,7 +57,7 @@ No single clue proves anything on its own. But when two or three of these show u
 
 ## How to Find a Buried Oil Tank: A Step-by-Step Check
 
-Here's the order we'd suggest for checking a property yourself before spending a dime.
+Here's a sensible order for checking a property yourself before spending a dime.
 
 **Step 1: Walk the perimeter.** Circle the house slowly and look for pipes, caps, or threaded fittings poking out of the soil near the foundation. Pay extra attention to the side facing the street or driveway, and don't skip the awkward spots under decks and behind hedges.
 
@@ -71,7 +71,7 @@ Here's the order we'd suggest for checking a property yourself before spending a
 
 **Step 6: Book a professional scan.** A trained technician with a magnetometer or metal detection gear can sweep a typical yard in under an hour and confirm whether a tank is present, roughly how big it is, and how deep it sits. You get a written result you can hand to your insurer or lawyer.
 
-One more thing. If at any point you smell oil, see a sheen on standing water, or find soil that's wet and smells like diesel, stop everything. A suspected leak is an emergency, not a weekend project. Our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) line answers 24/7 for exactly this situation.
+One more thing. If at any point you smell oil, see a sheen on standing water, or find soil that's wet and smells like diesel, stop everything. A suspected leak is an emergency, not a weekend project. Call [(506) 806-0900](tel:+15068060900) or see [leaking oil tank help in Moncton](/emergency-oil-tank-service-moncton/).
 
 ## What a Buried Oil Tank Scan and Removal Costs in Southeast NB
 
@@ -86,9 +86,9 @@ Here's what homeowners around Greater Moncton can typically expect to pay. Every
 | Removal with contaminated soil | $10,000 to $100,000+ | Excavation plus soil remediation and reporting |
 | Abandonment in place, where allowed | $2,000 to $4,500 | Tank pumped, cleaned, and filled with inert material |
 
-The spread on that removal line is exactly why finding a tank early matters. A sound tank that comes out with clean soil is a one-day job. A tank that's been leaking for ten years is a different story entirely. We break the numbers down further in our guide to [buried oil tank removal cost](/blog/buried-oil-tank-removal-cost/).
+The spread on that removal line is exactly why finding a tank early matters. A sound tank that comes out with clean soil is a one-day job. A tank that's been leaking for ten years is a different story entirely. We break the numbers down further in our guide to [buried oil tank removal cost](/buried-oil-tank-removal-moncton/).
 
-Here's how it played out for Marc in Riverview. He bought a 1966 side-split last spring, and the home inspection missed the capped pipe behind an overgrown cedar hedge. His insurance company didn't miss it. They gave him 30 days to confirm whether a tank was still in the ground. A $400 scan found a 910 litre steel tank about four feet down. Removal ran $4,600, the soil tested clean, and his insurer renewed without another word. Total damage: about $5,000, and a fraction of what he'd have paid if that tank had been left to fail.
+Home inspections can miss a capped pipe behind an overgrown hedge, and an insurer may ask for confirmation of whether a tank is still in the ground. A scan, and removal if a tank turns up with clean soil, is a fraction of what it costs if the tank is left to fail.
 
 ## Found a Buried Oil Tank? Here's What to Do Next
 
@@ -96,15 +96,15 @@ First, don't panic. Finding a tank doesn't mean it's leaking. Plenty of buried t
 
 Your realistic options come down to two:
 
-**Removal.** The tank is pumped out, excavated, and hauled away, and the soil underneath gets checked. This is what most insurers, lenders, and buyers' lawyers want to see, because it comes with proof the problem is gone. Our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) handles the excavation, disposal, and documentation in one job.
+**Removal.** The tank is pumped out, excavated, and hauled away, and the soil underneath gets checked. This is what most insurers, lenders, and buyers' lawyers want to see, because it comes with proof the problem is gone. Our [buried oil tank removal service in Moncton](/buried-oil-tank-removal-moncton/) covers the excavation, disposal, and documentation.
 
-**Abandonment in place.** The tank is pumped, cleaned, and filled with an inert material like sand or foam, then left in the ground. This is generally reserved for tanks sitting under additions, garages, or anywhere digging would damage the structure. It's cheaper up front, but some insurers still aren't satisfied by it. We cover the trade-offs in our post on [abandoning an oil tank in place](/blog/abandon-oil-tank-in-place/).
+**Abandonment in place.** The tank is pumped, cleaned, and filled with an inert material like sand or foam, then left in the ground. This is generally reserved for tanks sitting under additions, garages, or anywhere digging would damage the structure. It's cheaper up front, but some insurers still aren't satisfied by it. Our post covers the trade-offs: [abandoning an oil tank in place](/blog/abandon-oil-tank-in-place/).
 
 Whichever way you lean, get the soil tested. And if a leak is found at any point, New Brunswick rules require that spills be reported to the province. The [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) oversees petroleum contamination, and getting ahead of the reporting is always better than getting caught behind it.
 
-Diane learned the value of moving quickly when she was selling her late mother's cottage near Shediac. The buyer's lawyer spotted a vent pipe in an old listing photo and made the sale conditional on dealing with it. The scan, removal, and soil testing came to $6,100, and the closing slipped by two weeks, but the deal survived. Her agent figured the same tank, discovered by the buyers after closing, could've turned into a lawsuit instead of a line item.
+Moving quickly matters in a sale. A buyer's lawyer who spots a vent pipe in an old listing photo can make the sale conditional on dealing with it, and a tank discovered by the buyers after closing can turn into a lawsuit instead of a line item.
 
-Ready for a straight answer on your own property? [Request a free written estimate](/#contact) and we'll lay out your options with real numbers, no pressure.
+Ready for a straight answer on your own property? [Request an estimate](/#contact) or call [(506) 806-0900](tel:+15068060900).
 
 ## Buying or Selling? Deal With the Tank Before It Deals With You
 
@@ -112,11 +112,11 @@ If you're **buying** an oil-heated home built before 1980, make a tank scan a co
 
 If you're **selling**, get ahead of it. Scan before you list, remove the tank if one turns up, and keep every scrap of paperwork. A seller who hands over a scan report and removal documents looks organized and trustworthy. A seller who shrugs at a mystery pipe watches offers shrink.
 
-And if you're staying put with oil heat, deal with the old buried tank and put a modern above-ground tank in its place. Our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) can often handle both in the same visit, so you're only tearing up the schedule once.
+And if you're staying put with oil heat, deal with the old buried tank and put a modern above-ground tank in its place. See our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) page for the replacement side.
 
-The cost of waiting is real. Paul in Memramcook knew about the pipe in his side yard for years and figured the old tank had been emptied decades ago. It hadn't. When the shell finally failed, oil tracked along his foundation drain, and the remediation bill passed $38,000. His insurance covered only part of it. The scan that would've caught it early costs less than a winter fill-up.
+The cost of waiting is real. A pipe in the side yard is easy to ignore on the assumption that the old tank was emptied decades ago. If it wasn't, and the shell fails, oil can track along a foundation drain and the remediation bill can run well into five figures. The scan that would catch it early costs less than a winter fill-up.
 
-Our estimates are free and in writing, and we serve Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville, and the rest of Westmorland, Albert, and Kent counties. Call [(506) 806-0900](tel:+15068060900) and let's find out what's under that lawn before it costs you real money.
+For Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, Sackville, and the rest of Westmorland, Albert, and Kent counties, call [(506) 806-0900](tel:+15068060900) and find out what's under that lawn before it costs you real money.
 
 ## Frequently Asked Questions
 

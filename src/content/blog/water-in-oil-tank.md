@@ -19,7 +19,7 @@ faq:
   - question: "Can water in the tank damage my furnace?"
     answer: "Yes. Water pulled into the fuel line corrodes the pump, fouls the filter, and clogs the nozzle, which causes rough starts, lockouts, and no-heat calls. In winter it can freeze inside the line and block the fuel entirely. Getting the water out protects the burner just as much as it protects the tank."
 ---
-Half a cup of water sitting in the bottom of your oil tank can shut your furnace down on the coldest night of February. Most homeowners who call us about a dead furnace in winter had no idea water was the problem, because water in oil tanks hides where you can't see it, right at the bottom, underneath hundreds of litres of fuel.
+Half a cup of water sitting in the bottom of your oil tank can shut your furnace down on the coldest night of February. Many homeowners with a dead furnace in winter have no idea water is the problem, because water in oil tanks hides where you can't see it, right at the bottom, underneath hundreds of litres of fuel.
 
 Water is heavier than heating oil, so it sinks. It pools on the tank floor, quietly rusting the steel from the inside, feeding sludge, and waiting for a cold snap to freeze your fuel line solid. The good news? Checking for it takes about ten minutes, and getting it out usually costs a couple hundred dollars, not a couple thousand.
 
@@ -27,15 +27,15 @@ Here's how water gets in, how to find it, and how to get rid of it before it rui
 
 ## How Water Gets Into an Oil Tank
 
-There's no single culprit. In Southeast New Brunswick we see four main sources, and some tanks have more than one going at once.
+There's no single culprit. In Southeast New Brunswick there are four main sources, and some tanks have more than one going at once.
 
 **Condensation is the big one.** Every oil tank has air space above the fuel, and that air carries moisture. When the temperature swings, and around here it swings hard, that moisture condenses on the cold steel walls and dribbles down into the oil. The emptier the tank, the more air space, the more condensation. A tank left a quarter full through a humid Maritime summer is basically a water-making machine.
 
 Outdoor tanks get it worst. They bake in the July sun, cool off overnight, and repeat that cycle for months. Coastal properties add fog and salt air on top of it.
 
-Marc in Shediac learned this the expensive way. His outdoor 910-litre tank sat about a quarter full from April to October. When his burner started sputtering in the fall, we dipped the tank and the water-finding paste showed almost 4 centimetres of water on the bottom. The pump-out and sludge treatment ran him $240, but the damage was already done. The tank floor was pitted with internal rust, and he ended up booking a full replacement at $3,400 before the snow flew. Six years of summer condensation did that, one drip at a time.
+Years of summer condensation can leave a tank floor pitted with internal rust, one drip at a time, and a pump-out at that point may come too late to save the tank.
 
-If your tank sat low all summer, don't wait for the first cold snap to find out what's sitting in the bottom of it. Call us at [(506) 806-0900](tel:+15068060900) and we'll check it before heating season starts, not during it.
+If your tank sat low all summer, don't wait for the first cold snap to find out what's sitting in the bottom of it. Call [(506) 806-0900](tel:+15068060900) to get it checked before heating season starts, not during it.
 
 **Rain and snowmelt get in through bad caps.** A cracked fill cap gasket, a missing vent cap, or a loose fitting gives rainwater a straight path into the tank. It doesn't take much. One driving rainstorm off the Northumberland Strait can push a surprising amount of water through a gap the width of a toonie.
 
@@ -55,7 +55,7 @@ Water doesn't announce itself. It builds up for months or years, then shows up a
 
 **A frozen fuel line in winter.** Heating oil doesn't freeze at any temperature New Brunswick can throw at it. Water does. If your furnace dies on a bitter night and the line is blocked, there's a decent chance you're looking at an ice plug.
 
-That's exactly what happened to Diane in Riverview last January. It was minus 18, her furnace locked out at 5 a.m., and the house was down to 14 degrees by the time she called. Our tech found ice right where the fuel line left the outdoor tank. Thawing the line and bleeding the system cost $375 on an emergency call, and pumping out the litre and a half of water that caused it added another $210. A ten-dollar tube of test paste in the fall would have caught it. If you're in that spot right now with no heat, our [emergency oil tank service](/emergency-oil-tank-service-moncton/) runs 24/7.
+A furnace that locks out on a bitter night is often an ice plug right where the fuel line leaves an outdoor tank. A ten-dollar tube of test paste in the fall can catch the water before it freezes. If you're in that spot right now with no heat, see our [emergency oil tank service](/emergency-oil-tank-service-moncton/) page and call (506) 806-0900.
 
 ## How to Check for Water in Your Oil Tank
 
@@ -74,7 +74,7 @@ A trace, meaning a few millimetres, is common and worth rechecking in a month. A
 
 A few safety rules. Don't open any fitting other than the fill cap. Don't touch the drain valve or the fuel line connections, because a stuck or corroded valve can turn a check-up into a spill. Don't smoke or use open flame anywhere near the tank. And if you smell oil strongly, see wet staining, or find sludge on the stick along with the water, stop there and get a professional in.
 
-Not sure where your fill pipe even is, or nervous about doing it wrong? No shame in that. [Request a free written estimate](/#contact) and we'll check the tank properly while we're there.
+Not sure where your fill pipe even is, or nervous about doing it wrong? No shame in that. [Request a free written estimate](/#contact) and have the tank checked properly.
 
 ## Getting Water Out of an Oil Tank
 
@@ -118,13 +118,13 @@ Prevention here is genuinely easy, and most of it costs nothing.
 
 **Check your caps and gaskets twice a year.** Make sure the fill cap seats tight, the gasket isn't cracked or missing, and the vent cap is in place with its screen intact. This is a thirty-second job.
 
-It's the check Paul in Memramcook wishes he'd done sooner. His fill cap gasket had split, probably years earlier, and every rainstorm sent a trickle straight into the tank. He caught it because he happened to test with paste after reading about it online. The fix was a $200 pump-out and about $35 in parts for a new cap and gasket. The same problem ignored for another two or three winters would likely have cost him the whole tank.
+A split gasket can go unnoticed for years while every rainstorm sends a trickle straight into the tank. A new cap and gasket is cheap, and the same problem ignored for a few winters can cost the whole tank.
 
 **Test with paste every fall.** Ten minutes in October beats an emergency call in January. It pairs well with the rest of a pre-winter routine, and the [U.S. Department of Energy's home heating guidance](https://www.energy.gov/energysaver/home-heating-systems) backs up what every local tech will tell you: regular maintenance is the cheapest heat you'll ever buy.
 
 **Get eyes on an aging tank.** If your tank is past 15 years old, has visible rust at the seams, or has failed a paste test more than once, have it assessed before winter, not during it.
 
-Water in an oil tank is one of those problems that's cheap when you catch it and brutal when you don't. If you found water on the stick this week, or your furnace is doing something strange and you suspect the tank, call us at [(506) 806-0900](tel:+15068060900). We serve Moncton, Dieppe, Riverview, and the surrounding communities with free written estimates, and the emergency line answers around the clock.
+Water in an oil tank is one of those problems that's cheap when you catch it and brutal when you don't. If you found water on the stick this week, or your furnace is doing something strange and you suspect the tank, call [(506) 806-0900](tel:+15068060900). Free written estimates are available in Moncton, Dieppe, Riverview, and the surrounding communities.
 
 ## Frequently Asked Questions
 

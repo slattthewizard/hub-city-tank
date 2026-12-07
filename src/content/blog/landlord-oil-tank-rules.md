@@ -35,7 +35,7 @@ So here's the clean rule of thumb. Fuel: tenant, if the lease says so. Tank, lin
 
 There's one more layer on top of the tenancy rules, and it's the heavy one. Environmental law doesn't care who was renting the place when a tank let go. If oil escapes into the ground, you're the property owner, and the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html) deals with you, not your tenant.
 
-If you honestly can't remember the last time anyone looked at the tank behind your rental, that's your sign. [Call us at (506) 806-0900](tel:+15068060900) and we'll give you a free written estimate on an inspection or replacement, no pressure and no surprises.
+If you honestly can't remember the last time anyone looked at the tank behind your rental, that's your sign. [Call (506) 806-0900](tel:+15068060900) to ask about an inspection or replacement.
 
 ## The Insurance Letter Every Oil-Heat Landlord Eventually Gets
 
@@ -43,15 +43,15 @@ If you insure a rental with oil heat long enough, a letter shows up. It usually 
 
 Rental properties get flagged harder than owner-occupied homes, and the reason is simple. The person living beside the tank isn't the person who owns it, so problems get noticed later, and later means more expensive. Insurers price that gap, and some just walk away from it.
 
-Marc owns a side-by-side duplex in Riverview, and his letter arrived in February. His tank had no readable label, no paperwork, and by the rust on the legs it was probably older than his tenants. His insurer gave him until the end of March, and no proof of age gets treated the same as too old. We swapped in a new tank for $3,300, handed him the installation certificate the same day, and his broker renewed the policy without another word.
+A typical version: the letter arrives in winter, the tank has no readable label and no paperwork, and the insurer sets a deadline. No proof of age gets treated the same as too old.
 
-The lesson from Marc's story is that the tank's paperwork matters almost as much as the tank. Keep the installation certificate, the invoice, and photos of the nameplate in your rental file. We've covered how insurers judge tank age in [oil tank age and insurance](/blog/oil-tank-age-insurance/), and what actually gets paid out in [does insurance cover oil tank leaks](/blog/does-insurance-cover-oil-tank-leaks/). Short version: a leak from a tank you neglected is very often not covered at all.
+The lesson is that the tank's paperwork matters almost as much as the tank. Keep the installation certificate, the invoice, and photos of the nameplate in your rental file. How insurers judge tank age is covered in [oil tank age and insurance](/blog/oil-tank-age-insurance/), and what actually gets paid out in [does insurance cover oil tank leaks](/blog/does-insurance-cover-oil-tank-leaks/). Short version: a leak from a tank you neglected is very often not covered at all.
 
 That last point deserves a plain statement. If a 30-year-old tank at your rental fails and your insurer walks away, the cleanup bill is yours personally. On a rental property, that's not a risk, that's a countdown.
 
 ## What an Oil Tank Problem Costs a Landlord in Real Dollars
 
-Landlords make better decisions with real figures in front of them, so let's put numbers on the table. These are typical ranges for our corner of Southeast New Brunswick, in Canadian dollars, and every property is a little different.
+Landlords make better decisions with real figures in front of them, so let's put numbers on the table. These are typical ranges for Southeast New Brunswick, in Canadian dollars, and every property is a little different.
 
 | Expense | Typical cost (CAD) | Who usually pays |
 |---|---|---|
@@ -65,9 +65,7 @@ Landlords make better decisions with real figures in front of them, so let's put
 
 Read that table from top to bottom and the strategy writes itself. Every cheap item at the top exists to prevent the catastrophic items at the bottom.
 
-Heather rents a four-bedroom house to students near the university in Sackville. Her outdoor tank was weeping from a rust spot on the bottom seam, and one of her tenants happened to mention "a wet patch that smells funny" while texting about something else entirely. Because it was caught early, she got away with a $9,800 bill covering the emergency response, a new tank, and a small dig. Her environmental consultant told her that six more months of that slow drip creeping toward the neighbour's well could have pushed the file past $100,000.
-
-Heather's tank looked fine from the driveway, by the way. Steel tanks almost always rust from the inside out, so a tank that "looks okay" means very little. Our [oil tank inspection checklist](/blog/oil-tank-inspection-checklist/) walks you through the six spots to actually check twice a year, and it takes about fifteen minutes.
+A slow weep from a rust spot on the bottom seam, caught early, is a far smaller problem than the same drip left for months creeping toward a neighbour's well. Steel tanks almost always rust from the inside out, so a tank that "looks okay" from the driveway means very little. The [oil tank inspection checklist](/blog/oil-tank-inspection-checklist/) walks you through the six spots to actually check twice a year, and it takes about fifteen minutes.
 
 ## Landlord Oil Tank Responsibilities Before and During Winter
 
@@ -77,17 +75,15 @@ Your pre-winter job list is short. Have the tank, line, and filter inspected in 
 
 Then there's the run-out problem, which is unique to rentals. When tenants buy their own oil, some of them ride the gauge right down to empty to stretch a paycheque. A run-out in a cold snap can pull sludge into the line, kill the burner, and leave the unit without heat until someone bleeds the system. Put a clause in your lease requiring the tenant to keep the tank above a quarter full, and consider automatic delivery so nobody's guessing.
 
-One thing we tell every landlord in Moncton, Dieppe, and Riverview: make it dead easy for tenants to report problems. A tenant who's afraid of being blamed will sit on an oil smell for weeks. A tenant who texts you the same day just saved you tens of thousands of dollars. Treat those reports like gold and respond the day they come in.
+One thing every landlord in Moncton, Dieppe, and Riverview should do: make it dead easy for tenants to report problems. A tenant who's afraid of being blamed will sit on an oil smell for weeks. A tenant who texts you the same day just saved you tens of thousands of dollars. Treat those reports like gold and respond the day they come in.
 
 ## When a Tenant Reports a Smell, a Drip, or No Heat
 
 Take every report seriously and move the same day. Ask the tenant to snap photos, keep kids and pets away from the area, and shut the furnace off if there's visible oil. Then get a professional in. Telling a weeping fitting apart from a failing seam is not a job for a landlord with a flashlight and a hopeful attitude, and improvised patches can void your coverage.
 
-Denise rents out a converted cottage in Shediac, a few blocks back from the water. Her tenant called on a Friday night about an oil smell in the utility room, and Denise called our emergency line instead of waiting for Monday. The culprit was a weeping compression fitting on the oil line, a $450 same-night fix. The salt air had also been chewing on her 20-year-old tank, so she booked a replacement for the following week and slept fine that weekend.
-
 If oil has actually spilled, you have a legal duty to report it. In New Brunswick, that means calling the 24-hour environmental emergency line at 1-800-565-1633, whether the spill is four litres or forty. Reporting promptly and acting fast is also your best protection later, when insurers or regulators ask what you did and when you did it.
 
-For a leaking tank at a rental, day or night, call our [emergency oil tank service](/emergency-oil-tank-service-moncton/) line at [(506) 806-0900](tel:+15068060900). We answer 24/7 for exactly this situation, and getting a licensed pro on site quickly is usually what separates a repair bill from a remediation file.
+For a leaking tank at a rental, call [(506) 806-0900](tel:+15068060900) ([leaking oil tank help](/emergency-oil-tank-service-moncton/)). Getting a licensed pro on site quickly is usually what separates a repair bill from a remediation file.
 
 ## Smart Moves Before Your Next Lease Turnover
 
@@ -97,7 +93,7 @@ While you're at it, deal with any dead equipment sitting on the property. An old
 
 Update your lease language at the same time. Spell out that the tenant supplies fuel and keeps the tank above a quarter full, that they must report smells, drips, or gauge problems within 24 hours, and that you or your contractor get access for annual servicing. Clear expectations protect both sides, and they turn your tenants into your early-warning system.
 
-Some landlords use turnover to leave oil behind entirely and switch to electric or a heat pump, which can be a fair call for smaller units. Just remember the old tank still has to come out properly, and the removal paperwork is worth keeping forever. Whatever direction you take, [get a free written estimate](/#contact) first so you're comparing real numbers instead of guesses.
+Some landlords use turnover to leave oil behind entirely and switch to electric or a heat pump, which can be a fair call for smaller units. Just remember the old tank still has to come out properly, and the removal paperwork is worth keeping forever. Whatever direction you take, [get a written estimate](/#contact) first so you're comparing real numbers instead of guesses.
 
 Run your rentals the way the best landlords around here do. Know your tank's age, inspect it every fall, replace it on your schedule instead of the tank's, and answer tenant reports the same day. Do that, and landlord oil tank responsibility stops being a scary phrase and becomes just another line item you've already handled.
 

@@ -23,7 +23,7 @@ Ask a furnace tech in Toronto how many oil tanks he sees in a month and you'll g
 
 If you own one of those homes, you've probably felt a little pressure lately. Maybe a neighbour switched to heat pumps. Maybe your insurance company sent a letter asking how old your tank is. Maybe you're just tired of watching the price per litre bounce around.
 
-This article walks through why oil heat is still everywhere in Moncton, what it actually costs in 2026, and how to decide whether to keep it, upgrade it, or move away from it. We install and remove oil tanks for a living, so we'll be straight with you about all three options.
+This article walks through why oil heat is still everywhere in Moncton, what it actually costs in 2026, and how to decide whether to keep it, upgrade it, or move away from it. Here's a straight look at all three options.
 
 ## Oil Heat in Moncton Never Really Went Away
 
@@ -39,7 +39,7 @@ If your tank is pushing 15 years or you honestly don't know its age, that's the 
 
 ## Four Honest Reasons Moncton Homes Kept the Furnace
 
-There's a story people tell about oil heat, that it only survives because folks can't afford to switch. Spend a week doing tank work around Greater Moncton and you'll hear four better explanations.
+There's a story people tell about oil heat, that it only survives because folks can't afford to switch. There are four better explanations.
 
 **1. It works when the power doesn't.** Plenty of homeowners in Salisbury and Memramcook remember multi-day outages after ice storms. A heat pump is a paperweight without electricity. An oil furnace needs power too, but many households pair it with a generator or wood stove, and the fuel itself is sitting right there in the tank, already paid for.
 
@@ -66,8 +66,6 @@ Here's how the common options stack up for an average older home in our area:
 
 A few honest notes on that table. The annual costs swing with weather and fuel prices, so treat them as ranges, not promises. The full conversion number includes [removing the old oil tank](/oil-tank-removal-moncton/) properly, which too many quotes conveniently leave out. And provincial and federal rebate programs can knock thousands off a conversion. We cover those in detail in our guide to [oil-to-heat-pump grants in New Brunswick](/blog/oil-to-heat-pump-grants-nb/).
 
-Gilles in Memramcook ran this exact math last fall. His conversion quote came in at $19,500 before rebates, and his panel needed work on top of that. Instead, he put in a new Roth double-wall tank for $3,100 and added a single mini-split for the shoulder seasons at $4,200. His oil use dropped by about a third, and he kept the furnace for deep winter. Total spent: $7,300 instead of $19,500. That's not the right answer for everyone, but it was the right answer for him.
-
 For a deeper side-by-side, see our full breakdown of [oil heat versus heat pump costs](/blog/oil-heat-vs-heat-pump-cost/).
 
 ## The Insurance Letter That Changes Everything
@@ -76,15 +74,13 @@ If there's one thing pushing Moncton homeowners off oil, it isn't the fuel price
 
 Insurers across New Brunswick have tightened up on oil tanks. Many now refuse to renew policies on tanks older than 15 to 25 years, depending on the company and whether the tank sits inside or outside. Some demand an inspection, photos, or proof of age before renewal. A leaking tank can mean a cleanup bill in the tens of thousands, and spills must be reported to the [Province of New Brunswick](https://www2.gnb.ca/content/gnb/en/departments/elg.html), so you can understand why they're nervous.
 
-Doreen in Riverview got that letter in March. Her indoor tank dated to 2002, and her insurer gave her 30 days to replace it or lose coverage at renewal. She called us in a panic, convinced she was looking at a five-figure emergency. The real number: $2,850 for a new tank, installed and inspected, with paperwork her broker accepted the same week. Her premium didn't budge.
-
-That's the typical shape of these stories. The letter feels like a crisis, but the fix is usually a one-day job at a knowable price. The homeowners who end up in real trouble are the ones who ignore the letter, or worse, ignore the tank until it weeps oil onto the basement floor. If you're not sure how old your tank is or what condition it's in, our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) will help you read the warning signs.
+The letter can feel like a crisis, but replacing an aging tank is usually a planned job at a knowable price. The homeowners who end up in real trouble are the ones who ignore the letter, or worse, ignore the tank until it weeps oil onto the basement floor. If you're not sure how old your tank is or what condition it's in, our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) will help you read the warning signs.
 
 One more thing worth saying plainly: if you ever smell oil or see a wet spot under your tank, stop reading blog posts and get a professional in. A slow leak is not a DIY project, and catching it early is the difference between a repair and an environmental cleanup.
 
 ## When Keeping Oil Makes Sense, and When It Doesn't
 
-We remove oil tanks every week, so we've got no incentive to talk you out of switching. Here's the honest decision framework we give our own neighbours.
+Here's an honest decision framework.
 
 **Keeping oil heat makes sense when:**
 
@@ -103,8 +99,6 @@ We remove oil tanks every week, so we've got no incentive to talk you out of swi
 
 There's also a middle path that a lot of Greater Moncton homes are quietly taking: keep the oil furnace as backup, add a mini-split or two for the milder months, and replace the tank so the whole setup stays insurable. You burn less oil, you keep your storm insurance, and you spread the spending out over years instead of one big cheque.
 
-Tanya in Shediac landed there after watching salt air chew through her outdoor tank's paint and start rusting the seams. She replaced it with a double-wall unit for $3,400, added a mini-split the following spring, and now burns about 1,700 litres a year instead of 2,600. Her words: "I didn't want to bet the house on one system either way."
-
 Whatever direction you lean, get real numbers before you decide. [Request a free written estimate](/#contact) and we'll look at your tank, your setup, and your timeline, then tell you what we'd do in your shoes. If the right answer is a heat pump conversion, we'll say so and quote the tank removal side of it honestly.
 
 ## Staying With Oil? Protect the Tank Like It Matters
@@ -121,7 +115,7 @@ A few habits will save you money and stress:
 
 None of this is complicated, but skipping it is how a $3,000 tank replacement turns into a $40,000 spill cleanup. And to be clear about the limits of DIY: checking, looking, and smelling are homeowner jobs. Moving a tank, repairing fittings, or dealing with any actual leak is licensed-professional territory, full stop.
 
-Oil heat has kept Moncton warm for three generations, and for plenty of homes it still makes sense. The trick is treating the tank like the serious piece of equipment it is. Whether yours needs replacing, removing, or just a second opinion, call Hub City Tank at [(506) 806-0900](tel:+15068060900). Free written estimates and a 24/7 line if a leak ever turns your evening upside down.
+Oil heat has kept Moncton warm for three generations, and for plenty of homes it still makes sense. The trick is treating the tank like the serious piece of equipment it is. Whether yours needs replacing, removing, or just a second opinion, call Hub City Tank at [(506) 806-0900](tel:+15068060900). Free written estimates. If you ever find a leak, call right away.
 
 ## Frequently Asked Questions
 

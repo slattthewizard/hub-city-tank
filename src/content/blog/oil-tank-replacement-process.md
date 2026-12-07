@@ -2,7 +2,7 @@
 title: "The Oil Tank Replacement Process: What Happens Step by Step"
 navTitle: "The Oil Tank Replacement"
 metaTitle: "Oil Tank Replacement Process: Step by Step Guide | Moncton"
-metaDescription: "Wondering what happens during an oil tank replacement? Our Moncton pros walk you through the full process, timeline, and costs so there are no surprises."
+metaDescription: "Wondering what happens during an oil tank replacement? Here is the full process, timeline, and costs so there are no surprises."
 primaryKeyword: "oil tank replacement process"
 secondaryKeywords: "oil tank replacement steps, how oil tank replacement works, replacing a home heating oil tank, oil tank swap timeline, new oil tank installation"
 publishedDate: "2026-08-10"
@@ -13,13 +13,13 @@ faq:
   - question: "How long does the oil tank replacement process take?"
     answer: "Most residential swaps take three to six hours from arrival to a running furnace. Basement tanks with tight access can push toward seven hours if the old tank has to be cut apart. Booking the estimate and getting on the schedule usually adds a few days to a week."
   - question: "Will I be without heat during the swap?"
-    answer: "Yes, but only for a few hours while the tanks are switched over. We schedule morning starts so your home is heating again the same day, and in winter we never leave a house without heat overnight. Plan for the furnace to be off from roughly mid-morning to mid-afternoon."
+    answer: "Yes, but only for a few hours while the tanks are switched over. Ask for a morning start so your home is heating again the same day, and in winter no house should be left without heat overnight. Plan for the furnace to be off from roughly mid-morning to mid-afternoon."
   - question: "Can the oil from my old tank go into the new one?"
-    answer: "Usually, yes. Clean oil gets pumped out, held in drums, and returned to the new tank through a filter. The sludgy bottom layer stays out and goes for proper disposal. If your old oil is badly contaminated with water or sediment, we'll tell you before disposal so there are no surprise charges."
+    answer: "Usually, yes. Clean oil gets pumped out, held in drums, and returned to the new tank through a filter. The sludgy bottom layer stays out and goes for proper disposal. If your old oil is badly contaminated with water or sediment, a good contractor will tell you before disposal so there are no surprise charges."
   - question: "Do I need a permit or inspection for a new oil tank in New Brunswick?"
     answer: "Oil tank installations must meet the CSA B139 installation code, and your insurer will want proof the work was done by a licensed installer. A good contractor handles the compliance details and gives you dated documentation for the new tank. Keep that paperwork with your insurance file, because you'll be asked for it at renewal time."
 ---
-Your insurance company gives you 30 days to replace your oil tank, and you've never watched anyone do it. Sound familiar? Every fall, homeowners across Greater Moncton call us holding a renewal letter and wondering exactly what they've signed up for.
+Your insurance company gives you 30 days to replace your oil tank, and you've never watched anyone do it. Sound familiar? Every fall, homeowners across Greater Moncton get a renewal letter and wonder exactly what they've signed up for.
 
 Here's the good news. The oil tank replacement process is faster and less disruptive than most people expect. A standard swap takes about half a day, your heat is off for only a few hours, and a good crew leaves your basement or yard tidier than they found it.
 
@@ -41,9 +41,9 @@ That last point matters more than people think. A standard 910 litre steel tank 
 
 You'll also talk tank options during this visit. Most homes in our area run a standard 910 litre steel tank, but double-bottom steel tanks and double-wall models are worth a serious look, especially for outdoor installs near the coast. They cost more up front and buy you a lot of peace of mind.
 
-Then you get a written estimate. Insist on written. It should list the tank model, the stand or pad, the oil line, filter, fittings, vent whistle, labour, oil transfer, disposal of the old tank, and taxes. If a company throws out one round number over the phone without seeing the job, be careful. Our [oil tank replacement service in Moncton](/oil-tank-replacement-moncton/) always starts with eyes on the actual tank.
+Then you get a written estimate. Insist on written. It should list the tank model, the stand or pad, the oil line, filter, fittings, vent whistle, labour, oil transfer, disposal of the old tank, and taxes. If a company throws out one round number over the phone without seeing the job, be careful. A proper [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) quote starts with eyes on the actual tank.
 
-Here's how that played out for Diane in Riverview last October. Her insurer gave her 30 days to replace her 1996 single-wall tank or lose coverage. We did the site visit on a Tuesday, had a written quote in her inbox that evening, and swapped the tank the following week for $3,150 all in. Her broker had the compliance paperwork before our truck left the driveway. If tank age is what triggered your letter, our post on [oil tank age and insurance](/blog/oil-tank-age-insurance/) explains what New Brunswick insurers actually look for.
+If tank age is what triggered your letter, our post on [oil tank age and insurance](/blog/oil-tank-age-insurance/) explains what New Brunswick insurers actually look for.
 
 ## Replacement Day, Step by Step
 
@@ -99,17 +99,17 @@ Most residential replacements in our area land between $3,500 and $6,400 CAD. Wh
 | Basement tank, standard access | $3,900 to $5,100 | 4 to 6 hours |
 | Basement tank that must be cut out | $4,400 to $5,700 | 5 to 7 hours |
 | Double-wall upgrade with new stand and line | $4,900 to $6,400 | 4 to 6 hours |
-| Emergency swap on a leaking tank | Add $300 to $600 | Same day where possible |
+| Emergency swap on a leaking tank | Add $300 to $600 | Varies |
 
-Two real examples from this past year. Marc in Shediac had an outdoor tank where salt air off the strait had rusted the bottom seam. He went with a double-bottom tank on a new stand with a fresh line, $3,850 all in, and the crew was gone in five hours. Salt exposure ages coastal tanks faster than inland ones, so Shediac and Pointe-du-Chene owners should budget for earlier replacement.
+Salt exposure ages coastal tanks faster than inland ones, so Shediac and Pointe-du-Chene owners should budget for earlier replacement.
 
-Then there were the Melansons in Memramcook, who found a wet spot under their basement tank on a Friday night in January. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) pumped the remaining oil that night and installed the new tank Saturday morning, $3,700 including the after-hours call. If you ever spot a [wet spot under your oil tank](/blog/wet-spot-under-oil-tank/), treat it as urgent. A slow weep becomes a floor-staining leak fast, and cleanup costs dwarf replacement costs.
+If you ever spot a [wet spot under your oil tank](/blog/wet-spot-under-oil-tank/), treat it as urgent and call (506) 806-0900, or see [leaking oil tank help](/emergency-oil-tank-service-moncton/). A slow weep becomes a floor-staining leak fast, and cleanup costs dwarf replacement costs.
 
-For a full breakdown of what drives the price up or down, see our [oil tank replacement cost guide](/oil-tank-replacement-cost/). Want a number for your exact setup? [Request a free written estimate](/#contact) and we'll come take a look, no obligation.
+For a full breakdown of what drives the price up or down, see our [oil tank replacement cost guide](/oil-tank-replacement-cost/). Want a number for your exact setup? [Request a free written estimate](/#contact) for a no-obligation look at your setup.
 
 ## How Long Does the Whole Job Take?
 
-For most homes, replacement day is half a day. Your heat is typically off for three to five hours, and we schedule morning starts so everything is warm again well before supper.
+For most homes, replacement day is half a day. Your heat is typically off for three to five hours, and a morning start usually means everything is warm again before supper.
 
 A few things stretch the timeline:
 
@@ -118,7 +118,7 @@ A few things stretch the timeline:
 - Winter conditions, where snow and ice slow down outdoor work
 - Rot or rust on fill and vent pipes that need replacing along the way
 
-In winter we plan jobs so no home sits without heat overnight, full stop. And if your tank is already 15 years or older, don't wait for a failure to force an emergency timeline on you. Our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) will help you judge how much runway you've got.
+In winter, no home should sit without heat overnight, so ask about timing when you book. And if your tank is already 15 years or older, don't wait for a failure to force an emergency timeline on you. Our guide on [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) will help you judge how much runway you've got.
 
 One more wrinkle worth knowing: if your property has an old buried tank from decades past, that's a different job entirely, with its own excavation and testing steps. Underground leaks can quietly contaminate soil and groundwater for years, which is why the [U.S. EPA runs an entire program](https://www.epa.gov/ust) on underground storage tanks.
 
@@ -136,21 +136,20 @@ Now the other side of it. Do not drain the tank yourself, and don't loosen a sin
 
 Same goes for moving a partly full tank, cutting up an old one, or reusing the old oil line to save a few dollars. The tools are cheap. The mistakes aren't. This is one of those jobs where paying a licensed and insured crew is genuinely the frugal choice.
 
-When you're ready, call [(506) 806-0900](tel:+15068060900). Free written estimates and a 24/7 emergency line if your tank is leaking right now. We cover Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville.
+When you're ready, call [(506) 806-0900](tel:+15068060900). Free written estimates, and call right away if your tank is leaking. We cover Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook, and Sackville.
 
 ## Frequently Asked Questions
 
 ### How long does the oil tank replacement process take?
 
-Most residential swaps take three to six hours from arrival to a running furnace. Basement tanks with tight access can push toward seven hours if the old tank has to be cut apart. Booking the estimate and getting on the schedule usually adds a few days to a week.
-
+Most residential swaps take three to six hours from arrival to a running furnace. Basement tanks with tight access can push toward seven hours if the old tank has to be cut apart.
 ### Will I be without heat during the swap?
 
-Yes, but only for a few hours while the tanks are switched over. We schedule morning starts so your home is heating again the same day, and in winter we never leave a house without heat overnight. Plan for the furnace to be off from roughly mid-morning to mid-afternoon.
+Yes, but only for a few hours while the tanks are switched over. Ask for a morning start so your home is heating again the same day, and in winter no house should be left without heat overnight. Plan for the furnace to be off from roughly mid-morning to mid-afternoon.
 
 ### Can the oil from my old tank go into the new one?
 
-Usually, yes. Clean oil gets pumped out, held in drums, and returned to the new tank through a filter. The sludgy bottom layer stays out and goes for proper disposal. If your old oil is badly contaminated with water or sediment, we'll tell you before disposal so there are no surprise charges.
+Usually, yes. Clean oil gets pumped out, held in drums, and returned to the new tank through a filter. The sludgy bottom layer stays out and goes for proper disposal. If your old oil is badly contaminated with water or sediment, a good contractor will tell you before disposal so there are no surprise charges.
 
 ### Do I need a permit or inspection for a new oil tank in New Brunswick?
 

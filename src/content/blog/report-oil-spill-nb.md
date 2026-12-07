@@ -23,7 +23,7 @@ Yes, you do. Even if it's a few litres on the basement floor. Even if you alread
 
 That answer surprises a lot of homeowners around Moncton. A slow drip under the filter doesn't feel like an "environmental emergency." But heating oil doesn't stay put. It soaks into concrete, finds floor drains, creeps toward sump pits and wells, and the farther it travels, the more the cleanup costs.
 
-So let's walk through it properly. This guide covers who to call, what actually happens after you report, what spills have cost real families around Greater Moncton, and how to make sure you never need the spill line again.
+So let's walk through it properly. This guide covers who to call, what actually happens after you report, what spills can cost, and how to make sure you never need the spill line again.
 
 ## Yes, You Have to Report an Oil Spill in New Brunswick
 
@@ -37,7 +37,7 @@ Think of the report as your paper trail. It proves you acted responsibly the day
 
 For any spill in New Brunswick, the reporting number is 1-800-565-1633. It's answered 24 hours a day by the [Canadian Coast Guard](https://www.ccg-gcc.gc.ca/) regional operations centre, which takes spill reports for the Maritimes and notifies the New Brunswick [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html). One call covers your provincial reporting duty.
 
-And if oil is on the floor right now, deal with the tank at the same time you make that call. We take leaking-tank calls across Greater Moncton around the clock. Call [(506) 806-0900](tel:+15068060900) and we'll talk you through the first steps, then get a truck moving. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) page explains how those calls work.
+And if oil is on the floor right now, deal with the tank at the same time you make that call. Call [(506) 806-0900](tel:+15068060900) about the tank. Our [leaking oil tank help](/emergency-oil-tank-service-moncton/) page explains the next steps.
 
 When you dial the spill line, have a few basics ready:
 
@@ -63,13 +63,7 @@ While everything is fresh, take photos of the tank, the spill, and the room. Dig
 
 ## What Oil Spills Actually Cost Around Greater Moncton
 
-Numbers make this real, so here are three situations we've seen play out in our service area, with names changed for privacy.
-
-Denise in Riverview spotted a wet ring under her indoor tank on a Saturday morning, maybe 15 litres that had seeped out over a couple of weeks. She called the spill line, then called us. Professional cleanup of the concrete ran $1,600, and a new tank installed came to $3,200. Her insurer covered the cleanup because she reported the same day, so her out of pocket cost was mostly the tank.
-
-Marc in Salisbury wasn't as lucky. A rusted tank leg buckled during the spring thaw and strained the fuel line, and close to 100 litres soaked into the flowerbed before he noticed. He called the spill line within the hour and his insurer the same afternoon. The excavation, soil testing, and disposal came to $24,500, and because he'd reported promptly, insurance paid everything but his $1,000 deductible.
-
-Paulette and Gérard in Shediac found out the expensive way what an unreported spill does. When they listed their house, the buyer's inspector flagged staining near the old tank location, and testing revealed a leak from years earlier that nobody had ever reported. The remediation bill hit $61,000, their insurer denied the claim, and the sale stalled for five months.
+Reporting promptly matters for the bill as well as the paperwork. A spill that is reported and cleaned up quickly sits at the cheap end of the range, while an old leak that surfaces during a house sale can mean a large remediation bill and a denied insurance claim.
 
 Here's how the ranges typically shake out:
 
@@ -101,15 +95,15 @@ Keep kids and pets out of the area until it's cleaned and aired out. Soaked rags
 
 ## How to Stay Off the Spill Line for Good
 
-Almost every spill call we take traces back to the same root cause: a steel tank that was quietly rusting past the end of its service life. Single-wall steel tanks in our climate typically last 15 to 25 years, and the ones near the coast, in Shediac or anywhere the salt air reaches, often sit at the short end of that range.
+Many spills trace back to the same root cause: a steel tank that was quietly rusting past the end of its service life. Single-wall steel tanks in our climate typically last 15 to 25 years, and the ones near the coast, in Shediac or anywhere the salt air reaches, often sit at the short end of that range.
 
 A five-minute look each season goes a long way. Check the legs for rust and settling, run a hand under the bottom seam feeling for dampness, and look for blistered paint, weeping around fittings, and any oil smell that wasn't there before. The bottom of the tank rusts from the inside out, so by the time you see a wet spot outside, the steel is already thin.
 
 Outdoor tanks deserve extra attention in our climate. Snow sliding off a roof can shear a fill pipe, ice can heave a tank off its stand, and freeze-thaw cycles work on rusted legs all winter long. If your tank sits under a roofline, a simple snow deflector or a relocated tank can prevent the exact failure that fills the spill line every March.
 
-If your tank is past 15 years, showing rust, or you simply don't know its age, replacing it on your schedule beats replacing it during an emergency in February. A planned [oil tank replacement](/oil-tank-replacement-moncton/) is a half-day job at a known price. A failure is a spill report, a cleanup bill, and a cold house all at once.
+If your tank is past 15 years, showing rust, or you simply don't know its age, replacing it on your schedule beats replacing it during an emergency in February. A planned [oil tank replacement](/oil-tank-replacement-moncton/) lets you set the schedule and get a price first. A failure is a spill report, a cleanup bill, and a cold house all at once.
 
-We give free written estimates across Moncton, Dieppe, Riverview, and the surrounding communities, and we'll give you an honest read on whether your tank has years left or is living on borrowed time. Call [(506) 806-0900](tel:+15068060900) or [request your free written estimate](/#contact) and get the answer before your tank picks the timing for you.
+Call [(506) 806-0900](tel:+15068060900) or [request an estimate](/#contact) to find out whether your tank has years left, before it picks the timing for you.
 
 ## Frequently Asked Questions
 

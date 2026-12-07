@@ -59,7 +59,7 @@ Stove oil is the lighter No. 1 cut, sitting in the kerosene family. It burns cle
 
 The catch is supply. Fewer and fewer trucks carry it, and you pay for that scarcity.
 
-Diane Cormier heats her cottage outside Shediac with an oil range her parents installed decades ago. Last winter, only one supplier in her area would still deliver stove oil, and it ran 22 cents per litre more than furnace oil. On a 500 litre top-up, that was about $110 extra, every single fill. She's now pricing out a conversion, because the fuel her stove needs is slowly disappearing from the market.
+Where only one supplier still delivers stove oil, you pay for that scarcity on every fill, and some owners end up pricing out a conversion because the fuel their stove needs is slowly disappearing from the market.
 
 If you're in the same boat, don't just switch fuels and hope. Pot burner stoves are designed for the lighter oil, and heavier furnace oil can smoke, soot, and burn poorly in them. Talk to your oil burner technician before changing anything, and talk to us if the change means the tank needs to move or be replaced.
 
@@ -86,7 +86,7 @@ The one-way rule is worth repeating. Diesel in your oil tank is legal, you're ju
 
 Yes, and for a lot of Moncton families, it has saved a frozen weekend.
 
-Marc LeBlanc in Riverview found his tank empty during a cold snap last January, at suppertime on a Friday. His supplier's next regular delivery was Monday, and a weekend emergency run carried about a $200 premium. Instead, he bought two 20 litre jerry cans of clear winter diesel at roughly $1.80 per litre, about $72 total, poured them into the fill pipe, and kept the house warm until the truck arrived.
+If your tank runs dry on a weekend and your supplier's next regular delivery is days away, a couple of 20 litre jerry cans of clear winter diesel poured into the fill pipe can keep the house warm until the truck arrives.
 
 If you try the same thing, do it the safe way:
 
@@ -95,17 +95,17 @@ If you try the same thing, do it the safe way:
 3. **Wait 15 to 30 minutes** so any stirred-up sediment can settle before the burner draws fuel.
 4. **Press the burner reset button once.** Once only. Repeated resets can flood the chamber with unburned oil and create a dangerous restart.
 
-If the furnace won't fire after one reset, if you smell oil strongly, or if you see any wet spots near the tank or lines, stop there and call a professional. And if the tank drained faster than your usage explains, you may not have run out at all. You may have a leak, which is a different animal entirely. Our [emergency oil tank service](/emergency-oil-tank-service-moncton/) line runs 24/7 for exactly that situation: [(506) 806-0900](tel:+15068060900).
+If the furnace won't fire after one reset, if you smell oil strongly, or if you see any wet spots near the tank or lines, stop there and call a professional. And if the tank drained faster than your usage explains, you may not have run out at all. You may have a leak, which is a different animal entirely. For [leaking oil tank help](/emergency-oil-tank-service-moncton/), call [(506) 806-0900](tel:+15068060900).
 
 For the full playbook on empty-tank recovery, including bleeding the fuel line, see our guide on [what to do when you run out of heating oil](/blog/ran-out-of-heating-oil/).
 
 ## What Fuel Switching Does to an Older Tank
 
-Here's the part most fuel articles skip, and the part we see up close every week.
+Here's the part most fuel articles skip, and the part that matters most.
 
 Any time you dump fuel into a tank through jerry cans, you churn up what's sitting on the bottom. In an older tank, that bottom layer is sludge: years of rust flakes, condensation water, and broken-down oil. Stir it up and it heads straight for your filter and nozzle.
 
-Kevin Melanson in Salisbury learned that the expensive way. He topped up his 24-year-old tank with diesel during a cold stretch, and within a day the burner starved and locked out. The service call to swap the clogged filter and nozzle ran $190. While he was under there, the technician spotted weeping rust along the tank's bottom seam. The tank was rotting from the inside out, and the stirred-up sludge was the tip-off. A new tank, installed and inspected, came to about $3,100. Not fun, but a fraction of what an oil spill cleanup would have cost him.
+A burner that starves and locks out soon after a diesel top-up, with a clogged filter and nozzle, can be the first sign of an old tank. Weeping rust along the bottom seam alongside stirred-up sludge means the tank is rotting from the inside out, and replacing it is a fraction of what an oil spill cleanup would cost.
 
 Two things feed that bottom layer. The first is [sludge buildup](/blog/oil-tank-sludge/), which every steel tank grows with age. The second is [water in the tank](/blog/water-in-oil-tank/), mostly from condensation, which sits under the oil and quietly rusts the steel where you can't see it. Fuel type matters far less than tank condition. A clean, sound tank shrugs off a weekend of diesel. A corroded 25-year-old tank can be pushed over the edge by any disturbance.
 

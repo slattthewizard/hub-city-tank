@@ -23,7 +23,7 @@ faq:
 ---
 Soil remediation is the assessment, excavation, testing, and disposal work that happens once heating oil has reached the ground around a home, not just the tank or the floor above it. It's a different job from pumping out a tank or hauling one away, and in New Brunswick it follows a provincial process with its own paperwork, its own deadlines, and its own price tag.
 
-If you're reading this because a contractor, a home inspector, or an insurance letter just used the word "remediation," here is what that word means in Southeast New Brunswick, what the process looks like from the first shovel to the closed file, and what tends to trigger it in the first place. If you'd rather talk it through than read it, call us at [(506) 806-0900](tel:+15068060900) and we'll tell you straight if what we see looks like a tank problem, a soil problem, or both.
+If you're reading this because a contractor, a home inspector, or an insurance letter just used the word "remediation," here is what that word means in Southeast New Brunswick, what the process looks like from the first shovel to the closed file, and what tends to trigger it in the first place. If you'd rather talk it through than read it, call [(506) 806-0900](tel:+15068060900) to talk through whether it looks like a tank problem, a soil problem, or both.
 
 ## What Soil Remediation Means
 
@@ -33,7 +33,7 @@ A contained spill on a concrete floor or a driveway gets absorbed, scraped up, a
 
 The testing, the reporting, and getting the file closed cleanly are what drag a soil job out and push the price up.
 
-Two situations lead to a lot of residential soil work: a buried steel tank that has been leaking quietly for years before anyone notices, and an outdoor above-ground tank that weeps into the ground beside the foundation over a winter nobody was watching closely. We cover the buried side in [buried oil tank removal cost](/blog/buried-oil-tank-removal-cost/) and the spill side more broadly in [the real oil spill cleanup cost](/blog/oil-spill-cleanup-cost/). This article is about what happens once soil, not just a tank or a floor, is the problem.
+Two situations lead to a lot of residential soil work: a buried steel tank that has been leaking quietly for years before anyone notices, and an outdoor above-ground tank that weeps into the ground beside the foundation over a winter nobody was watching closely. We cover the buried side in [buried oil tank removal cost](/buried-oil-tank-removal-moncton/) and the spill side more broadly in [the real oil spill cleanup cost](/blog/oil-spill-cleanup-cost/). This article is about what happens once soil, not just a tank or a floor, is the problem.
 
 ## The Remediation Process, Step by Step
 
@@ -98,7 +98,7 @@ Residential soil remediation usually traces back to a tank problem: a buried tan
 
 That means two things worth acting on now. If you have a buried tank still in the ground, especially at an older Riverview, Dieppe, or Memramcook property, get it located and dealt with before it becomes a source of contamination. Our [buried oil tank removal](/buried-oil-tank-removal-moncton/) service starts with exactly that step. And if your above-ground tank is aging, showing rust, or sitting on a lean, replacing it now costs a fraction of what a soil file can.
 
-Call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate on the tank itself, and we'll tell you honestly whether what we see points to a job for an environmental consultant as well. Knowing where you stand costs nothing. Finding out from a shovel does not.
+Call Hub City Tank Co at [(506) 806-0900](tel:+15068060900) for a free written estimate on the tank itself. An environmental consultant may be needed as well if oil has reached the soil. Knowing where you stand costs nothing. Finding out from a shovel does not.
 
 ## Frequently Asked Questions
 

@@ -17,13 +17,13 @@ faq:
   - question: "Will my insurance cover a leaking oil tank in New Brunswick?"
     answer: "It depends on your policy and, heavily, on the age and condition of the tank. Many policies exclude leaks from tanks past a certain age, and a known drip you ignored can void coverage entirely. Cleanup from oil that escapes into soil is exactly the scenario insurers scrutinize hardest. Our guide on whether insurance covers oil tank leaks walks through the fine print."
   - question: "Who do I call if oil is actively leaking right now?"
-    answer: "Call Hub City Tank Co's 24/7 emergency line at (506) 806-0900 right away, and put a tray and absorbent material under the drip if you can do so safely. If oil has reached soil, a floor drain, or water, also call New Brunswick's environmental emergencies line at 1-800-565-1633. We serve Moncton, Dieppe, Riverview, and communities across Westmorland, Albert, and Kent counties."
+    answer: "Call (506) 806-0900 right away, and put a tray and absorbent material under the drip if you can do so safely. If oil has reached soil, a floor drain, or water, also call New Brunswick's environmental emergencies line at 1-800-565-1633. The site covers Moncton, Dieppe, Riverview, and communities across Westmorland, Albert, and Kent counties."
 ---
 You went downstairs to grab something from the freezer, glanced over at the corner where the furnace lives, and there it is. A dark, wet patch on the concrete under your oil tank. If your first thought was "how much is this going to cost me," you're in good company. A wet spot under an oil tank is one of the most common reasons homeowners across Greater Moncton pick up the phone and call us, and here's the honest answer up front: it's not always a leak.
 
 Sometimes it's condensation. Sometimes it's a drip from a loose fitting that costs a couple hundred dollars to sort out. And yes, sometimes it's the first visible sign of a tank that's been rusting from the inside for years. The trick is figuring out which one you're looking at, because the gap between catching a leak early and catching it late can be tens of thousands of dollars.
 
-Let's walk through it the same way we would if we were standing in your basement with you.
+Let's walk through it step by step.
 
 ## Don't Panic Yet: A Wet Spot Has More Than One Explanation
 
@@ -33,11 +33,11 @@ The three broad possibilities are water, a minor oil drip, and a genuine tank le
 
 Only one of those three is an emergency. The other two are maintenance. So your first job isn't to panic, it's to identify what's actually on your floor.
 
-One safety note before we go further. If oil is visibly running or pooling, or you can smell it strongly through the house, skip the detective work. Slide an old bin or tray under the drip if you can do it without touching the tank, and call our 24/7 emergency line at [(506) 806-0900](tel:+15068060900). A leaking tank is not a wait-until-Monday problem, and our [emergency oil tank service](/emergency-oil-tank-service-moncton/) exists for exactly this situation.
+One safety note before we go further. If oil is visibly running or pooling, or you can smell it strongly through the house, skip the detective work. Slide an old bin or tray under the drip if you can do it without touching the tank, and call [(506) 806-0900](tel:+15068060900). A leaking tank is not a wait-until-Monday problem, and our [leaking oil tank help](/emergency-oil-tank-service-moncton/) page covers exactly this situation.
 
 ## How to Tell If the Wet Spot Under Your Oil Tank Is Oil or Water
 
-Here's the test we teach every homeowner, and all it takes is a paper towel.
+Here's a simple test, and all it takes is a paper towel.
 
 Press a clean white paper towel into the wet spot and look at what comes up. Water soaks in clear and dries without a trace. Heating oil leaves a yellowish or brownish stain with a distinct petroleum smell, a bit like diesel, and it won't evaporate. If you're still not sure, leave the towel on a shelf for an hour. Water disappears. Oil doesn't.
 
@@ -72,13 +72,13 @@ Here's the part that surprises people: steel oil tanks almost always fail from t
 
 ## What a Wet Spot Can Cost: Three Greater Moncton Outcomes
 
-The same symptom can end three very different ways. These are the kinds of calls we take every month.
+The same symptom can end three very different ways.
 
-**Riverview, caught early.** Denise in Riverview found a damp ring under her 1998 steel tank in March and did the paper towel test that night. Oily. She called the next morning, we confirmed a weeping bottom seam, and we swapped the tank for a new double-bottom Granby before it dripped a single full drop. Total cost: $3,450 installed, old tank hauled away. No cleanup, no insurance claim, no drama.
+**Caught early.** A damp ring under an older steel tank, tested with a paper towel the same night, can mean a weeping bottom seam found before it drips in earnest. Replacing the tank then means no cleanup and no insurance claim.
 
-**Shediac, false alarm.** Marc near Pointe-du-Chene was sure his outdoor tank was finished when he found water pooled under it in June. The towel came up clear. It was condensation plus a clogged downspout soaking the pad. His cost for the diagnosis was $0, since our written estimates are free, and about $220 to replace a corroded filter assembly we spotted while we were there.
+**A false alarm.** Water pooled under an outdoor tank in June may be condensation plus a clogged downspout soaking the pad. The towel comes up clear, and the only repair is a corroded filter assembly.
 
-**Memramcook, caught late.** The hard one. A family in Memramcook noticed a faint smell and a stain in the fall, figured it could wait until after the holidays, and by January the tank had let go into the soil beside the foundation. Environmental cleanup, soil testing, and remediation ran past $28,000, and the insurance back-and-forth added months of stress. The new tank was the cheapest line on the whole invoice at $3,200.
+**Caught late.** A faint smell and a stain that are put off until after the holidays can turn into a tank that lets go into the soil beside the foundation. Environmental cleanup, soil testing, and remediation can run far past the cost of the tank, and the insurance back-and-forth can add months of stress.
 
 Same starting point, three different endings. Here's the honest range of where a wet spot can lead:
 
@@ -102,7 +102,7 @@ If the towel test says oil, here's your order of operations.
 5. **Call a professional.** This is where DIY ends. A licensed technician can check the fittings, inspect the shell, and tell you in one visit whether you're looking at a $200 fix or a tank replacement.
 6. **If oil has reached soil, a drain, or water, report it.** In New Brunswick, spills must be reported to the 24-hour environmental emergencies line at 1-800-565-1633, coordinated through the [Department of Environment and Local Government](https://www2.gnb.ca/content/gnb/en/departments/elg.html). Reporting promptly protects you legally and usually keeps the cleanup smaller.
 
-If oil is actively leaking, our [step-by-step leaking tank guide](/blog/oil-tank-leaking-what-to-do/) covers the first hour in more detail. And whether it's a drip or a gusher, you can reach us around the clock at [(506) 806-0900](tel:+15068060900).
+If oil is actively leaking, our [step-by-step leaking tank guide](/blog/oil-tank-leaking-what-to-do/) covers the first hour in more detail. And whether it's a drip or a gusher, call [(506) 806-0900](tel:+15068060900).
 
 ## Repair or Replace? How to Make the Call
 
@@ -112,7 +112,7 @@ Once a technician confirms where the oil is coming from, the decision usually ma
 
 **Replacement is the only smart call** when oil is coming through the tank shell itself. There's no safe, code-compliant patch for a weeping steel tank, because the corrosion you can see is never the only corrosion there is. Age matters too. If your tank is past 15 years old, or you can't prove its age at all, many insurers in New Brunswick will force the issue anyway. If you've already had one of those letters in the mail, you know exactly the pressure we mean.
 
-A straightforward [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) typically runs $2,800 to $4,500 installed, including removal and disposal of the old tank, and most swaps are finished in a single day. Modern double-bottom and fibreglass tanks carry warranties of 10 to 25 years, which your insurer will like as much as you do.
+A straightforward [oil tank replacement in Moncton](/oil-tank-replacement-moncton/) typically runs $2,800 to $4,500 installed, including removal and disposal of the old tank, and many swaps can be finished in a single day. Modern double-bottom and fibreglass tanks carry warranties of 10 to 25 years, which your insurer will like as much as you do.
 
 If you're staring at a wet spot right now and want a straight answer instead of a guess, [request a free written estimate](/#contact). We'll tell you plainly whether it's condensation, a cheap fix, or time for a new tank, and we'll put it in writing either way.
 
@@ -132,4 +132,4 @@ It depends on your policy and, heavily, on the age and condition of the tank. Ma
 
 ### Who do I call if oil is actively leaking right now?
 
-Call Hub City Tank Co's 24/7 emergency line at (506) 806-0900 right away, and put a tray and absorbent material under the drip if you can do so safely. If oil has reached soil, a floor drain, or water, also call New Brunswick's environmental emergencies line at 1-800-565-1633. We serve Moncton, Dieppe, Riverview, and communities across Westmorland, Albert, and Kent counties.
+Call (506) 806-0900 right away, and put a tray and absorbent material under the drip if you can do so safely. If oil has reached soil, a floor drain, or water, also call New Brunswick's environmental emergencies line at 1-800-565-1633. Moncton, Dieppe, Riverview, and communities across Westmorland, Albert, and Kent counties are covered.

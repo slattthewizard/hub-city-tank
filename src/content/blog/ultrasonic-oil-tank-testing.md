@@ -91,7 +91,7 @@ The result should lead somewhere. Here's how we'd read it.
 
 **Replace it.** The readings are thin, the tank has a wet spot, the insurer won't accept a test and has a hard age limit, or you simply don't want to depend on a few readings from a tank near the end of its life. This is the cheapest choice you can still make on your own schedule. Replacing before a leak means no cleanup bill and no emergency premium. The published ranges are on our [oil tank replacement cost](/oil-tank-replacement-cost/) page, and our [oil tank replacement](/oil-tank-replacement-moncton/) service covers Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook and Sackville.
 
-If you can't decide, or the test and the insurer don't line up, call [(506) 806-0900](tel:+15068060900). We'll give you a free written estimate, and someone can look at the tank with you. An estimate in hand means that if a result goes the wrong way, you already know what the replacement involves.
+If you can't decide, or the test and the insurer don't line up, call [(506) 806-0900](tel:+15068060900). Ask for a free written estimate. An estimate in hand means that if a result goes the wrong way, you already know what the replacement involves.
 
 ## Frequently Asked Questions
 

@@ -17,7 +17,7 @@ faq:
   - question: "My tank sits in a spot that floods every few years. Should I just move it?"
     answer: "Usually, yes. Repeated shallow flooding keeps stressing the supports and the line, and each event is another roll of the dice. Relocating a tank to higher ground, or indoors where code allows, typically runs $900 to $1,800 and ends the annual worry. We can tell you during a free estimate whether relocation or a raised anchored pad makes more sense for your lot."
   - question: "What should I do if my tank tipped over or is leaking after a flood?"
-    answer: "Stay out of the water around it, keep ignition sources away, and close the shutoff valve only if you can reach it without wading. Then call for help right away, because leaked oil spreads fast in wet ground. In New Brunswick, spills must also be reported to the 24-hour environmental emergency line. Call us at (506) 806-0900 any time, day or night, and we'll walk you through it and get someone out."
+    answer: "Stay out of the water around it, keep ignition sources away, and close the shutoff valve only if you can reach it without wading. Then call for help right away, because leaked oil spreads fast in wet ground. In New Brunswick, spills must also be reported to the 24-hour environmental emergency line. Call (506) 806-0900."
 ---
 An empty 910 litre oil tank weighs roughly 100 kilograms. Put half a metre of flood water around it and that same tank becomes a boat. It lifts, tips, snaps its own oil line, and starts feeding heating oil into the water swirling around your foundation.
 
@@ -47,7 +47,7 @@ Flood damage to a tank rarely looks dramatic while it's happening. The damage co
 
 **It hides the evidence.** While everything is underwater, you can't see the sheen from a slow leak. Plenty of flood spills are only discovered when the water drops and the smell arrives.
 
-Here's how that plays out in real life. A few springs back, Marc in Salisbury had a quarter-full tank sitting on cinder blocks behind his house, maybe thirty metres from a creek that had never given him trouble. A fast melt put about sixty centimetres of water through his yard overnight. The tank floated off the blocks, the line sheared, and close to 200 litres of oil went into the flood water. The remediation bill came to just over $21,000, most of it soil testing and excavation, and his insurer spent months deciding what it would cover. The fix that would have prevented it, a proper anchored pad, would have cost him well under $1,000.
+A quarter-full tank sitting on cinder blocks can float off them in a fast melt, shear its oil line and release oil into the flood water. Remediation is mostly soil testing and excavation, and it costs far more than the anchored pad that would have prevented it.
 
 ## Oil Tank Flood Protection Steps That Actually Work
 
@@ -66,8 +66,6 @@ You don't need to do all of these. Most homes in flood-prone spots need two or t
 **6. Protect the oil line.** Have a technician check that the line is sleeved, supported and not under strain. A shutoff valve at the tank that actually turns is worth its weight in gold on a bad day.
 
 **7. Know your risk and watch the warnings.** The Government of Canada's flood preparedness page at [getprepared.gc.ca](https://www.getprepared.gc.ca/cnt/hzd/flds-en.aspx) is a solid primer on getting a home ready. Locally, provincial flood updates tell you when the melt is turning dangerous.
-
-Heather in Memramcook is the counterexample to Marc's story. Her place backs onto marshy ground near the river, and after one close call she had us replace her aging tank, pour a raised pad and strap the new tank down. All in, she spent about $3,600. Two springs later, water came within a hand's width of the top of that pad. The tank never moved, and her only flood expense that year was a wet shop vac.
 
 ## What Oil Tank Flood Protection Costs in Southeast New Brunswick
 
@@ -100,7 +98,7 @@ Sometimes the forecast doesn't give you weeks. If flooding is expected within da
 
 **Shut down the furnace before water reaches it.** A flooded burner is a repair job. A running burner hit by water can be worse.
 
-**Do not try to hold, brace or rope a floating tank during a flood.** A moving tank full of oil in moving water is a machine for breaking bones. Stay out of flood water around a tank, full stop. If the tank is leaking, get clear and call our 24/7 emergency line at [(506) 806-0900](tel:+15068060900).
+**Do not try to hold, brace or rope a floating tank during a flood.** A moving tank full of oil in moving water is a machine for breaking bones. Stay out of flood water around a tank, full stop. If the tank is leaking, get clear and call [(506) 806-0900](tel:+15068060900).
 
 ## After the Water Drops: Check Before You Fire the Furnace
 
@@ -110,9 +108,9 @@ Walk around the tank and look for a changed lean, legs that have sunk, a rust wa
 
 Do not restart the furnace until the tank, line and burner have been checked. If flood water reached the burner or controls, they need professional attention before they run. If water got into the tank, it needs to be pumped or treated before it wrecks your filter and nozzle mid-winter.
 
-Some of this is homeowner territory, and some of it isn't. Looking and smelling is DIY. Anything involving a leaning tank, a suspected leak, water inside the tank, or a flooded burner is where you stop and bring in a professional, both for safety and because a licensed assessment creates the paper trail your insurance claim will need. That's exactly what our [emergency oil tank service in Moncton](/emergency-oil-tank-service-moncton/) is for, and it covers Dieppe, Riverview, Shediac, Salisbury, Memramcook and Sackville too.
+Some of this is homeowner territory, and some of it isn't. Looking and smelling is DIY. Anything involving a leaning tank, a suspected leak, water inside the tank, or a flooded burner is where you stop and bring in a professional, both for safety and because a licensed assessment creates the paper trail your insurance claim will need. For that, see [leaking oil tank help](/emergency-oil-tank-service-moncton/) in Moncton, Dieppe, Riverview, Shediac, Salisbury, Memramcook and Sackville.
 
-One last story, because it's the cheap kind of lesson. After a wet spring, Denise in Riverview noticed her furnace short-cycling and called it in rather than ignoring it. Flood water had pushed about 20 litres of water into her tank through a cracked vent cap. Pumping the water, replacing the cap and changing the filter cost her $340. The same water left alone through a winter would have meant a corroded tank and a likely replacement north of $3,000. Finding problems early is the whole game.
+After a wet spring, a furnace that starts short-cycling can mean water got into the tank, for example through a cracked vent cap. Pumping the water, replacing the cap and changing the filter is far cheaper than the corroded tank that water causes if it sits through a winter. Finding problems early is the whole game.
 
 ## Frequently Asked Questions
 
@@ -130,4 +128,4 @@ Usually, yes. Repeated shallow flooding keeps stressing the supports and the lin
 
 ### What should I do if my tank tipped over or is leaking after a flood?
 
-Stay out of the water around it, keep ignition sources away, and close the shutoff valve only if you can reach it without wading. Then call for help right away, because leaked oil spreads fast in wet ground. In New Brunswick, spills must also be reported to the 24-hour environmental emergency line. Call us at (506) 806-0900 any time, day or night, and we'll walk you through it and get someone out.
+Stay out of the water around it, keep ignition sources away, and close the shutoff valve only if you can reach it without wading. Then call for help right away, because leaked oil spreads fast in wet ground. In New Brunswick, spills must also be reported to the 24-hour environmental emergency line. Call (506) 806-0900.
