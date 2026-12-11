@@ -581,7 +581,8 @@
   },
   {
     "draft": "drafts/oil-tank-leak-detector-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:22:40.745102Z"
   },
   {
     "draft": "drafts/oil-tank-containment-tray-2026-11-23.md",
