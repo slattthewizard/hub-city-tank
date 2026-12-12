@@ -586,7 +586,8 @@
   },
   {
     "draft": "drafts/oil-tank-containment-tray-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-12T07:18:58.866802Z"
   },
   {
     "draft": "drafts/monitor-heater-oil-tank-2026-11-23.md",
