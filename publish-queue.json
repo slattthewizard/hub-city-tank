@@ -591,7 +591,8 @@
   },
   {
     "draft": "drafts/monitor-heater-oil-tank-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-13T05:45:26.779067Z"
   },
   {
     "draft": "drafts/painting-oil-tank-2026-11-23.md",
